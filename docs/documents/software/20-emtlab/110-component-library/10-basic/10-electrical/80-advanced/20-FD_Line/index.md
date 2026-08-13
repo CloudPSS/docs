@@ -5,10 +5,6 @@ sidebar_position: 11
 tags:
   - emtlab
   - components
-  - transmission-line
-  - frequency-dependent
-  - cable
-  - advanced
 ---
 
 # 频率相关传输线

@@ -5,11 +5,6 @@ sidebar_position: 11
 tags:
   - emtlab
   - components
-  - transmission-line
-  - frequency-dependent
-  - overhead-line
-  - advanced
----
 
 # 频率相关架空线
 
