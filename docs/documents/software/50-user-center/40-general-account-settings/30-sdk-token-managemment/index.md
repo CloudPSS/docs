@@ -24,7 +24,6 @@ tags:
 
 ![新建token](./新建token.png "新建token")
 
-
 ![密码验证](./密码验证.png "密码验证")
 
 

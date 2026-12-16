@@ -53,25 +53,59 @@ import TabItem from '@theme/TabItem';
 
 **添加 MCP 服务器**
 
-  在 Claude 命令行中执行以下命令：
+方式一： CLI
+
+在 Claude 命令行中执行以下命令：
 
 ```bash
-claude mcp add-json cloudpss-mcp '{ "type": "http", "url": "https://cloudpss.net/api/mcp" }'
+claude mcp add --transport http cloudpss-mcp https://cloudpss.net/api/mcp
+```
+
+方式二：配置文件
+
+```json
+{
+  "mcpServers": {
+    "cloudpss-mcp": {
+      "type": "http",
+      "url": "https://cloudpss.net/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MY_SERVICE_TOKEN}"
+      }
+    }
+  }
+}
 ```
 
 **查看与认证**
 
-  进入 Claude 控制台，使用 `/mcp` 命令查看已添加的 MCP 服务器。选择 `cloudpss-mcp` 服务器，点击 `authenticate` 选项完成认证。
+```bash
+claude mcp list：列出所有 MCP 服务及连接状态
+claude mcp get：查看单个服务配置与状态
+claude mcp remove：移除服务
+claude mcp login / claude mcp logout：远程 OAuth 登录/清除凭据
+claude mcp reset-project-choices：重置项目 .mcp.json 的信任确认
+```
+
+在 Claude Code 会话内输入 /mcp：查看状态、完成 OAuth 授权、启停服务或重连（如 /mcp reconnect all）
 
 </TabItem>
 
 <TabItem value="case2" label="OpenCode 中接入 MCP 服务器">
 
-**配置文件**
+**配置 MCP 服务器**
 
-  在 OpenCode 配置文件（opencode.json/opencode.jsonc）的 `mcp` 字段下定义 MCP 服务器。为每个 MCP 指定一个唯一名称，后续可在提示词中通过该名称引用。
+方式一： CLI
 
-```json
+```bash
+opencode mcp add cloudpss-mcp --url https://cloudpss.net/api/mcp
+```
+
+方式二：配置文件
+
+在 OpenCode V1 配置文件（opencode.json/opencode.jsonc）的 `mcp` 字段下定义 MCP 服务器。为每个 MCP 指定一个唯一名称，后续可在提示词中通过该名称引用。
+
+```json v1 版本
 {
   "$schema": "https://opencode.ai/config.json",
   "mcp": {
@@ -84,47 +118,73 @@ claude mcp add-json cloudpss-mcp '{ "type": "http", "url": "https://cloudpss.net
 }
 ```
 
-**触发认证**
+在 OpenCode V2 配置文件（opencode.json/opencode.jsonc）的 `mcp.servers` 字段下定义 MCP 服务器，而且没有 enabled 字段（用 disabled 反过来控制）
 
-  如果服务器需要身份验证，OpenCode 会在首次使用时提示进行认证。也可以使用以下命令手动触发：
+
+```json v2 版本
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "cloudpss-mcp": {
+        "type": "remote",
+        "url": "https://cloudpss.net/api/mcp",
+        "disabled": false
+      }
+    }
+  }
+}
+```
+
+**OAuth 认证**
+
+OpenCode 会在首次使用 MCP 时提示进行认证，在 OpenCode **设置/扩展/MCP** 中找到 **cloudpss-mcp** 然后点击登录按钮。也可以使用以下命令手动触发：
 
 ```bash
 opencode mcp auth cloudpss-mcp
 ```
 
+![OpenCode 扩展 MCP](opencode-config.png)
+
 ![OpenCode 认证](opencode-authorization.png)
 
-  进入授权页面，点击**授权并继续**
+进入授权页面，点击**允许访问**
 
-![授权并继续](cloudpss-mcp-authorization.png)
+![允许访问](cloudpss-mcp-opencode-authorization.png)
+
 
 </TabItem>
 
-<TabItem value="case3" label="Codex 中接入 MCP 服务器">
+<TabItem value="case3" label="ChatGPT 中接入 MCP 服务器">
 
 **配置 MCP 服务器**
 
-配置文件默认位于：
+方式一：CLI
 
-```bash
-~/.codex/config.toml
+如果安装了 Codex CLI，可以直接执行以下命令：
+```bash 
+codex mcp add cloudpss-mcp --url https://cloudpss.net/api/mcp
 ```
 
-也可以在项目目录下创建（以限制 MCP 配置仅作用于当前项目）：
-```bash
-.codex/config.toml
-```
+方式二：配置文件
 
-在 Codex 配置文件中添加 **CloudPSS MCP** 服务：
+在 ChatGPT 配置文件中添加 **CloudPSS MCP** 服务：
 
 ```bash
 [mcp_servers.cloudpss-mcp]
 url = "https://cloudpss.net/api/mcp"
+http_headers = { "Authorization" = "Bearer 你的 SDK_TOKEN" }
 ```
+
+方式三：手动配置
+
+![手动添加 mcp 插件](add-codex-mcp-config.png)
+
+![手动配置 mcp 插件](codex-mcp-config.png)
 
 **OAuth 认证**
 
-**CloudPSS MCP**服务器支持 OAuth 认证。在 Codex 命令行中执行以下命令完成登录授权
+**CloudPSS MCP**服务器支持 OAuth 认证。在 ChatGPT 命令行中执行以下命令完成登录授权
 
 ```bash
 codex mcp login cloudpss-mcp
@@ -133,14 +193,15 @@ codex mcp login cloudpss-mcp
 ![Codex 认证](codex-authorization.png)
 
 
+进入授权页面，点击**允许访问**
 
-进入授权页面，点击**授权并继续**
-
-![授权并继续](cloudpss-mcp-authorization.png)
+![允许访问](cloudpss-mcp-codex-authorization.png)
 
 </TabItem>
 
 <TabItem value="case4" label="WorkBuddy 中接入 MCP 服务">
+
+**添加 MCP 服务器**
 
 1. 点击**专家·技能·连接器**
 2. 点击**连接器**
@@ -164,17 +225,39 @@ codex mcp login cloudpss-mcp
 
 ![配置 CloudPSS MCP](workbuddy-mcp-conifg.png)
 
+**OAuth 认证**
+
 首次配置需要认证：
 
 ![WorkBuddy 认证](workbuddy-authorization.png)
 
-进入授权页面，点击**授权并继续**
+进入授权页面，点击**允许访问**
 
-![授权并继续](cloudpss-mcp-authorization.png)
+![允许访问](cloudpss-mcp-workbuddy-authorization.png)
 
 </TabItem>
 
-<TabItem value="case5" label="不支持 OpenAuth 接入">
+<TabItem value="case5" label="ZCode 中接入 MCP 服务器">
+
+**添加 MCP 服务器**
+
+1. 打开 ZCode 客户端的 Settings → MCP（设置 → MCP）。
+2. 在该页面中直接新增、编辑、启用/禁用 MCP 服务。
+
+![Zcode 手动配置](zcode-mcp-add.png)
+
+**OAuth 认证**
+
+首次配置需要认证：
+
+![Zcode 授权](zcode-mcp-config.png)
+
+进入授权页面，点击**允许访问**
+![允许访问](cloudpss-mcp-zcode-authorization.png)
+
+</TabItem>
+
+<TabItem value="case6" label="不支持 OpenAuth 接入">
 
 **CloudPSS MCP** 服务支持通过身份认证流程完成登录授权。如果当前智能体不支持该认证流程，可使用 [SDK Token](../../software/50-user-center/40-general-account-settings/30-sdk-token-managemment/index.md) 方式进行认证。
 
@@ -182,7 +265,7 @@ codex mcp login cloudpss-mcp
 
 - 登录 **CloudPSS** 用户中心。
 - 进入 **设置** → **SDK Token 管理**。
-- 申请并获取 Token。
+- 勾选上对应的 MCP 权限，申请并获取 Token。
 
 :::info
 如何申请 SDK Token，详情参考 [SDK Token 管理](../../software/50-user-center/40-general-account-settings/30-sdk-token-managemment/index.md)页面
@@ -210,23 +293,23 @@ Token 具有访问权限，请妥善保管，避免泄露。
 </TabItem>
 
 
+
 </Tabs>
 
 ## 工作流程
 
+
 MCP 配置成功后，打开 **SimStudio** 界面，鼠标单击右下角按钮。
 
-![复制当前连接的 ID](copy-id.png)
+![复制当前连接的 ID](copy-id.png )
 
 **CloudPSS MCP** 连接管理工具：
 - **`list_connections`** — 列出当前可用的 RPC 客户端连接。
-- **`use_connection`** — 切换到指定的连接 ID，后续操作均在该连接对应的 **CloudPSS** 项目上下文中执行。
 
 **工作流：**
 
 1. 如需确认可用连接，调用 `list_connections`。
-2. 使用 `use_connection` 切换到目标连接（如果当前连接已正确则跳过）。
-3. 后续所有 **CloudPSS** 操作直接调用对应工具。
+2. 后续所有 **CloudPSS** 操作直接调用对应工具。
 
 ##  常见问题
 
@@ -240,7 +323,8 @@ MCP 配置成功后，打开 **SimStudio** 界面，鼠标单击右下角按钮�
 
 ## 相关链接
 
-- [OpenCode 配置](https://opencode.ai/docs/zh-cn/mcp-servers/)
 - [Claude 配置](https://code.claude.com/docs/zh-CN/mcp)
-- [Codex 配置](https://mintlify.wiki/openai/codex/configuration/mcp-servers)
+- [OpenCode 配置](https://opencode.ai/docs/mcp-servers/)
+- [ChatGPT 配置](https://developers.openai.com/plugins/deploy/connect-chatgpt)
 - [WorkBuddy 配置](https://www.codebuddy.cn/docs/ide/User-guide/MCP)
+- [ZCode 配置](https://zcode.z.ai/cn/docs/mcp-services)
