@@ -257,7 +257,31 @@ codex mcp login cloudpss-mcp
 
 </TabItem>
 
-<TabItem value="case6" label="不支持 OpenAuth 接入">
+<TabItem value="case6" label="Deepseek Harness 中接入 MCP 服务器">
+
+**添加 MCP 服务器**
+
+1. 打开左侧 插件，在 实验性插件 下找到 连接器 并启用。
+2. 切到新出现的 连接器 标签，在「官方连接器」下方找到 自定义 MCP 服务器，点 添加 MCP 服务器。
+3. 填写：
+  - 名称：工具命名空间。
+  - 连接方式：选 URL（远程服务器走 Streamable HTTP）。
+  - URL：填 MCP 服务端点，例如 `https://cloudpss.net/api/mcp`。
+  - 认证：根据服务选择 无、Bearer 令牌（填令牌）或 OAuth；OAuth 保存后在页面账号区块点 连接 完成授权。需要额外请求头可点 添加请求头。
+4. 保存，再点测试连接。成功会显示「连接成功，共 N 个工具」。
+
+![启用连接器](open-connectors.png)
+
+![添加 MCP 服务器](deepseek-mcp-add.png)
+
+![配置 MCP 服务器](deepseek-mcp-config.png)
+
+![允许访问](cloudpss-mcp-deepseek-authorization.png)
+
+
+</TabItem>
+
+<TabItem value="case7" label="不支持 OpenAuth 接入">
 
 **CloudPSS MCP** 服务支持通过身份认证流程完成登录授权。如果当前智能体不支持该认证流程，可使用 [SDK Token](../../software/50-user-center/40-general-account-settings/30-sdk-token-managemment/index.md) 方式进行认证。
 
@@ -305,6 +329,7 @@ MCP 配置成功后，打开 **SimStudio** 界面，鼠标单击右下角按钮�
 
 **CloudPSS MCP** 连接管理工具：
 - **`list_connections`** — 列出当前可用的 RPC 客户端连接。
+- **`get_connection`** - 查看指定连接的详细信息（在线状态、用户、产品、版本等）
 
 **工作流：**
 
