@@ -27,8 +27,11 @@ import Parameters from './_parameters.md'
 ### 引脚
 
 import Pins from './_pins.md'
+import DynamicPinId from '../../../_dynamic-pin-id.md'
 
 <Pins/>
+
+<DynamicPinId table="Out" />
 
 ### 使用说明
 此元件适用于电气场景，可作为多相分线器或多相集线器使用。

@@ -25,8 +25,11 @@ import Parameters from './_parameters.md'
 ### 引脚
 
 import Pins from './_pins.md'
+import DynamicPinId from '../../../_dynamic-pin-id.md'
 
 <Pins/>
+
+<DynamicPinId table="In" />
 
 ### 使用说明
 
