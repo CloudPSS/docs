@@ -194,8 +194,6 @@ Equivalent Circuit Modeling of Proton Exchange Membrane Electrolyzer Considering
 | 电解槽初始温度 | `Tini`  |  实数 [K]  |     327     | 仿真开始时槽体的温度；极化曲线验证算例取 327 K（约 54 ℃），热暂态验证算例取 293 K（约 20 ℃）                                           |
 | 热模块启用     | `mode`  |    选择    | 0（不启用） | 是否启用热模块：0 = 不启用（等温，不计算温度变化）；1 = 启用（按热力模型动态计算槽温）。极化验证与直流微电网算例取 0，热暂态验证算例取 1 |
 
-<Parameters/>
-
 ### 引脚
 
 从元件外观图可以看到 5 处接口标注，其中“电接口”包含 A、B 两个电气端子，因此平台引脚表共 6 个引脚，如下所示：
@@ -210,5 +208,3 @@ Equivalent Circuit Modeling of Proton Exchange Membrane Electrolyzer Considering
 |      温度      |   `T`   | 输出（实数） | 1×1 | 电解槽温度（K）                                                 |
 
 氢接口、氧接口输出的分别是氢气和氧气的摩尔流量（mol/s），在直流微电网算例中直接接入输出通道，可以看到产氢速率约为产氧速率的 2 倍，与电解水的化学计量比一致。
-
-<Pins/>
