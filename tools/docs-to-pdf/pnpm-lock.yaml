@@ -8,14 +8,14 @@ importers:
   .:
     devDependencies:
       '@puppeteer/browsers':
-        specifier: ^3.0.6
-        version: 3.0.6(yauzl@2.10.0)
+        specifier: ^3.3.3
+        version: 3.3.3
       pdf-lib:
         specifier: ^1.17.1
         version: 1.17.1
       puppeteer-core:
-        specifier: ^25.4.0
-        version: 25.4.0(yauzl@2.10.0)
+        specifier: ^26.3.0
+        version: 26.3.0
 
 packages:
   '@pdf-lib/standard-fonts@1.0.0':
@@ -26,9 +26,9 @@ packages:
     resolution:
       { integrity: sha512-dQK2FUMQtowVP00mtIksrlZhdFXQZPC+taih1q4CvPZ5vqdxR/LKBaFg0oAfzd1GlHZXXSPdQfzQnt+ViGvEIQ== }
 
-  '@puppeteer/browsers@3.0.6':
+  '@puppeteer/browsers@3.3.3':
     resolution:
-      { integrity: sha512-B/gKoqlFkzhvzsI6jo9K1cZz9o5ypviVv/xu8CwA4grZzyVwN+XfkT+tu8T1zrauuEXv6VhS2oGX+6NL95WcKA== }
+      { integrity: sha512-Spnk3z9f0kdpv2MDtrYKLBgfiOHZS8VpoSPUMRtvNSByTR6cwZqNoQkHebwKTfFiKhzYrFJs4TvEnegFjGAf2g== }
     engines: { node: '>=22.12.0' }
     hasBin: true
     peerDependencies:
@@ -50,13 +50,9 @@ packages:
       { integrity: sha512-4Dj6M28JB+oAH8kFkTLUo+a2jwOFkuqb3yucU0CANcRRUbxS0cP0nZYCGjcc3BNXwRIsUVmDGgzawme7zvJHvg== }
     engines: { node: '>=12' }
 
-  buffer-crc32@0.2.13:
+  chromium-bidi@157.0.8090-0:
     resolution:
-      { integrity: sha512-VO9Ht/+p3SN7SKWqcrgEzjGbRSJYTx+Q1pTQC0wrWqHx0vpJraQ6GtHx8tvcg1rlK1byhU5gccxgOgj7B0TDkQ== }
-
-  chromium-bidi@17.0.2:
-    resolution:
-      { integrity: sha512-5v9GQFhTktFvotn/OFNJBmKLKRAb6n9r0bVCwf7sHgWc3/JryK0bj1nn93L3pHFrfgcsu6Be6EWsDi+1XHTGDg== }
+      { integrity: sha512-KJw7IQgqXwxpJgJlEIPg5mr2ZoqA+jkTRtc5EABI7sUJ3bu3cpI7NuEBoj4Gn1AsF78CaT9So5WQWspK3/wYag== }
     engines: { node: '>=20.19.0 <22.0.0 || >=22.12.0' }
     peerDependencies:
       devtools-protocol: '*'
@@ -66,9 +62,9 @@ packages:
       { integrity: sha512-k7ndgKhwoQveBL+/1tqGJYNz097I7WOvwbmmU2AR5+magtbjPWQTS1C5vzGkBC8Ym8UWRzfKUzUUqFLypY4Q+w== }
     engines: { node: '>=20' }
 
-  devtools-protocol@0.0.1653615:
+  devtools-protocol@0.0.1756183:
     resolution:
-      { integrity: sha512-pGVkY3T/qXxAp2nFPodwYqOevk6ncNMSmvL8QfRCx5ZWGd6Vor7AFNmyaA8Zs6uJyP1QAfjuLandCgvSix1BNA== }
+      { integrity: sha512-ZRO5szxXXxeeNmZUfcbfsOan1hXrnluXbFxyYUDUeXrEGn1uUEgMueLfqzOPgWHHiMj0/j67OufnzNY366ccpQ== }
 
   emoji-regex@10.6.0:
     resolution:
@@ -78,10 +74,6 @@ packages:
     resolution:
       { integrity: sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA== }
     engines: { node: '>=6' }
-
-  fd-slicer@1.1.0:
-    resolution:
-      { integrity: sha512-cE1qsB/VwyQozZ+q1dGxR8LBYNZeofhEdUNGSMbQD3Gw2lAzX9Zb3uIU6Ebc/Fmyjo9AWWfnn0AUCHqtevs/8g== }
 
   get-caller-file@2.0.5:
     resolution:
@@ -97,9 +89,9 @@ packages:
     resolution:
       { integrity: sha512-vKivATfr97l2/QBCYAkXYDbrIWPM2IIKEl7YPhjCvKlG3kE2gm+uBo6nEXK3M5/Ffh/FLpKExzOQ3JJoJGFKBw== }
 
-  modern-tar@0.7.7:
+  modern-tar@0.8.7:
     resolution:
-      { integrity: sha512-t9VmxaqrmANnEOBhpSDI6HD192Ge48k8vmWqQQL7hSFEqHEYwZbbsu49+aKLWZeRvFs3j1pMhXOqqF4kPlvjkQ== }
+      { integrity: sha512-q17gyzLiCw2wf/Rcl5c3EA5ynB2hOHb5+qMpbaILOQBaTiBx9bumfXC5sMk0wQrVoLtlBhW77dJTnLArlczsGg== }
     engines: { node: '>=18.0.0' }
 
   pako@1.0.11:
@@ -110,13 +102,9 @@ packages:
     resolution:
       { integrity: sha512-V/mpyJAoTsN4cnP31vc0wfNA1+p20evqqnap0KLoRUN0Yk/p3wN52DOEsL4oBFcLdb76hlpKPtzJIgo67j/XLw== }
 
-  pend@1.2.0:
+  puppeteer-core@26.3.0:
     resolution:
-      { integrity: sha512-F3asv42UuXchdzt+xXqfW1OGlVBe+mxa2mqI0pg5yAHZPvFmY3Y6drSf/GQ1A86WgWEN9Kzh/WrgKa6iGcHXLg== }
-
-  puppeteer-core@25.4.0:
-    resolution:
-      { integrity: sha512-K1plkLOdeoUnGeT1OvdqF3qxl33v+Ra/uH5VyPEhXdMcpvGiEskHzxxEU3fgpccJpJLIipB/rPUsvkZRWeKqOA== }
+      { integrity: sha512-FUwJEAhsIpKZQ6OMI6TkoxLUqbBaxIb7wHgiZ4hmL5efv6IQY56NiIf7m3YWRvdoVn0KeTWXEGJQEnEreSo/ig== }
     engines: { node: '>=22.12.0' }
 
   string-width@7.2.0:
@@ -138,22 +126,22 @@ packages:
     resolution:
       { integrity: sha512-Xni35NKzjgMrwevysHTCArtLDpPvye8zV/0E4EyYn43P7/7qvQwPh9BGkHewbMulVntbigmcT7rdX3BNo9wRJg== }
 
-  typed-query-selector@2.12.2:
+  typed-query-selector@2.12.4:
     resolution:
-      { integrity: sha512-EOPFbyIub4ngnEdqi2yOcNeDLaX/0jcE1JoAXQDDMIthap7FoN795lc/SHfIq2d416VufXpM8z/lD+WRm2gfOQ== }
+      { integrity: sha512-lF6/OY655DSWZeuNovde8TZhju6QyC0Xtav57b07oZQ1EQvfSowA3+WfLEhvFJOc9sVfAtW5hie1lGIppOqbpQ== }
 
-  webdriver-bidi-protocol@0.4.2:
+  webdriver-bidi-protocol@1.0.2:
     resolution:
-      { integrity: sha512-VSV+fzfChirL3e7jay2yUC7B4HQCGtEWEg/MSSQbK+qWbqeGlRLlXTzPpYr3XGUvbpDHumWZBJxgesg4N7dbtA== }
+      { integrity: sha512-nghazPI+J5RrLZ+qb6vMjC6l1/tnwqr2muVEax4Ufd6eIdcjeqNnhLsAxTG9s+7Zf4umgf0DrEwDC8CoU91nAA== }
 
   wrap-ansi@9.0.2:
     resolution:
       { integrity: sha512-42AtmgqjV+X1VpdOfyTGOYRi0/zsoLqtXQckTmqTeybT+BDIbM/Guxo7x3pE2vtpr1ok6xRqM9OpBe+Jyoqyww== }
     engines: { node: '>=18' }
 
-  ws@8.21.1:
+  ws@8.23.4:
     resolution:
-      { integrity: sha512-+0NTnW77fFN/DjQi6k/Sq/Yvk4Sgajw7urW8V+asjXnRgDs9gyGkdb7EzgfhA4goXsRIZKE28fzIXBHEzhuiWw== }
+      { integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw== }
     engines: { node: '>=10.0.0' }
     peerDependencies:
       bufferutil: ^4.0.1
@@ -179,13 +167,9 @@ packages:
       { integrity: sha512-2rAgRKu54VsHkqI0/tYkmluGXHD4KW7yZoycuqDQ15QOTnc2VVfy0nN/1eMhnQLO00A+dwtK20xuCnc1YGeUyg== }
     engines: { node: ^20.19.0 || ^22.12.0 || >=23 }
 
-  yauzl@2.10.0:
+  zod@4.6.7:
     resolution:
-      { integrity: sha512-p4a9I6X6nu6IhoGmBqAcbJy1mlC4j27vEPZX9F4L4/vZT3Lyq1VkFHw/V/PUcB9Buo+DG3iHkT0x3Qya58zc3g== }
-
-  zod@3.25.76:
-    resolution:
-      { integrity: sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ== }
+      { integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg== }
 
 snapshots:
   '@pdf-lib/standard-fonts@1.0.0':
@@ -196,25 +180,20 @@ snapshots:
     dependencies:
       pako: 1.0.11
 
-  '@puppeteer/browsers@3.0.6(yauzl@2.10.0)':
+  '@puppeteer/browsers@3.3.3':
     dependencies:
-      modern-tar: 0.7.7
+      modern-tar: 0.8.7
       yargs: 18.1.0
-    optionalDependencies:
-      yauzl: 2.10.0
 
   ansi-regex@6.2.2: {}
 
   ansi-styles@6.2.3: {}
 
-  buffer-crc32@0.2.13:
-    optional: true
-
-  chromium-bidi@17.0.2(devtools-protocol@0.0.1653615):
+  chromium-bidi@157.0.8090-0(devtools-protocol@0.0.1756183):
     dependencies:
-      devtools-protocol: 0.0.1653615
+      devtools-protocol: 0.0.1756183
       mitt: 3.0.1
-      zod: 3.25.76
+      zod: 4.6.7
 
   cliui@9.0.1:
     dependencies:
@@ -222,16 +201,11 @@ snapshots:
       strip-ansi: 7.2.0
       wrap-ansi: 9.0.2
 
-  devtools-protocol@0.0.1653615: {}
+  devtools-protocol@0.0.1756183: {}
 
   emoji-regex@10.6.0: {}
 
   escalade@3.2.0: {}
-
-  fd-slicer@1.1.0:
-    dependencies:
-      pend: 1.2.0
-    optional: true
 
   get-caller-file@2.0.5: {}
 
@@ -239,7 +213,7 @@ snapshots:
 
   mitt@3.0.1: {}
 
-  modern-tar@0.7.7: {}
+  modern-tar@0.8.7: {}
 
   pako@1.0.11: {}
 
@@ -250,17 +224,14 @@ snapshots:
       pako: 1.0.11
       tslib: 1.14.1
 
-  pend@1.2.0:
-    optional: true
-
-  puppeteer-core@25.4.0(yauzl@2.10.0):
+  puppeteer-core@26.3.0:
     dependencies:
-      '@puppeteer/browsers': 3.0.6(yauzl@2.10.0)
-      chromium-bidi: 17.0.2(devtools-protocol@0.0.1653615)
-      devtools-protocol: 0.0.1653615
-      typed-query-selector: 2.12.2
-      webdriver-bidi-protocol: 0.4.2
-      ws: 8.21.1
+      '@puppeteer/browsers': 3.3.3
+      chromium-bidi: 157.0.8090-0(devtools-protocol@0.0.1756183)
+      devtools-protocol: 0.0.1756183
+      typed-query-selector: 2.12.4
+      webdriver-bidi-protocol: 1.0.2
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - proxy-agent
@@ -284,9 +255,9 @@ snapshots:
 
   tslib@1.14.1: {}
 
-  typed-query-selector@2.12.2: {}
+  typed-query-selector@2.12.4: {}
 
-  webdriver-bidi-protocol@0.4.2: {}
+  webdriver-bidi-protocol@1.0.2: {}
 
   wrap-ansi@9.0.2:
     dependencies:
@@ -294,7 +265,7 @@ snapshots:
       string-width: 7.2.0
       strip-ansi: 7.2.0
 
-  ws@8.21.1: {}
+  ws@8.23.4: {}
 
   y18n@5.0.8: {}
 
@@ -309,10 +280,4 @@ snapshots:
       y18n: 5.0.8
       yargs-parser: 22.0.0
 
-  yauzl@2.10.0:
-    dependencies:
-      buffer-crc32: 0.2.13
-      fd-slicer: 1.1.0
-    optional: true
-
-  zod@3.25.76: {}
+  zod@4.6.7: {}

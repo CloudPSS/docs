@@ -6,8 +6,8 @@
     "start": "node --experimental-strip-types ."
   },
   "devDependencies": {
-    "@puppeteer/browsers": "^3.0.6",
+    "@puppeteer/browsers": "^3.3.3",
     "pdf-lib": "^1.17.1",
-    "puppeteer-core": "^25.4.0"
+    "puppeteer-core": "^26.3.0"
   }
 }
