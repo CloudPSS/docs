@@ -1,3 +1,7 @@
+.tabs__print-label {
+  display: none;
+}
+
 @media print {
   .tabs-container {
     > .tabs {
@@ -8,8 +12,7 @@
       margin-top: 1rem;
       display: block !important;
 
-      &::before {
-        content: attr(label);
+      > .tabs__print-label {
         color: var(--ifm-tabs-color);
         display: flex;
         font-weight: var(--ifm-font-weight-bold);
@@ -22,7 +25,7 @@
     > .tabs--block {
       + * > [role='tabpanel'],
       + [role='tabpanel'] {
-        &::before {
+        > .tabs__print-label {
           justify-content: center;
         }
       }
