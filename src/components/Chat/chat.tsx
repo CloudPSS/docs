@@ -1,24 +1,33 @@
 import { useHistory } from '@docusaurus/router';
+import { useBaseUrlUtils } from '@docusaurus/useBaseUrl';
 import React, { useRef, useEffect, useState } from 'react';
 import type { Chat } from '../../js/chat';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import IconChat from './icon.svg';
 import styles from './chat.module.css';
 
-declare global {
+/** 聊天窗口请求打开的链接。 */
+type OpenLinkEvent = CustomEvent<{ data: string }>;
+
+declare module 'react' {
     namespace JSX {
         /** @inheritdoc */
         interface IntrinsicElements {
             /** 自定义聊天组件 */
-            'cwe-chat': Chat;
+            'cwe-chat': React.DetailedHTMLProps<React.HTMLAttributes<Chat>, Chat> &
+                Pick<Chat, 'src'> & {
+                    /** 对应自定义元素的 openLink 事件，事件名区分大小写。 */
+                    onopenLink?: (event: OpenLinkEvent) => void;
+                };
         }
     }
 }
 
 const ChatComponent = (): React.JSX.Element => {
     const history = useHistory();
+    const { withBaseUrl } = useBaseUrlUtils();
     const {
-        siteConfig: { customFields },
+        siteConfig: { customFields, url: siteUrl, baseUrl },
     } = useDocusaurusContext();
     const [isChatEnabled, setIsChatEnabled] = useState<boolean>(false);
     const homeUrl = (customFields?.['HOME_URL'] as string) ?? '/';
@@ -45,34 +54,32 @@ const ChatComponent = (): React.JSX.Element => {
         void checkChatEnabled();
     }, [homeUrl]);
 
-    const baseUrl = `${homeUrl}chat`;
     const chatRef = useRef<Chat>(null);
 
-    useEffect(() => {
-        const chatElement = chatRef.current;
-        if (chatElement) {
-            const handleOpenLink = (event: Event) => {
-                event.preventDefault();
-                // console.log('Chat openLink event received:', event);
-                const { data } = (event as unknown as { detail: { action: 'openLink'; data: string } }).detail;
-                if (data) {
-                    // 使用Docusaurus的history进行导航
-                    const url = new URL(data);
-                    history.push(url.pathname + url.search + url.hash);
-                }
-            };
+    if (!isChatEnabled) {
+        return <></>;
+    }
 
-            chatElement.addEventListener('openLink', handleOpenLink);
-
-            // 清理函数，组件卸载时移除事件监听器
-            return () => {
-                chatElement.removeEventListener('openLink', handleOpenLink);
-            };
+    const handleOpenLink = (event: OpenLinkEvent) => {
+        const data = event.detail?.data;
+        const { location } = globalThis;
+        if (typeof data !== 'string' || !data.trim()) {
+            event.preventDefault();
+            return;
         }
-        return () => {
-            //
-        };
-    }, [history]);
+        let url: URL;
+        try {
+            url = new URL(data, location.href);
+        } catch {
+            event.preventDefault();
+            return;
+        }
+        const isLocal = url.origin === location.origin && (url.pathname.startsWith(baseUrl) || url.pathname === baseUrl.slice(0, -1));
+        if (!isLocal && url.origin !== siteUrl) return;
+
+        event.preventDefault();
+        history.push(withBaseUrl(url.pathname) + url.search + url.hash);
+    };
 
     const handleButtonClick = () => {
         const chatElement = chatRef.current;
@@ -81,18 +88,12 @@ const ChatComponent = (): React.JSX.Element => {
         }
     };
 
-    const ChatButton = () => (
-        <button onClick={handleButtonClick} className={`cwe-chat-button ${styles['button']}`}>
-            <IconChat />
-        </button>
-    );
-    if (!isChatEnabled) {
-        return <></>;
-    }
     return (
         <>
-            <cwe-chat ref={chatRef} src={baseUrl} className={styles['view']} />
-            <ChatButton />
+            <cwe-chat ref={chatRef} src={`${homeUrl}chat`} className={styles['view']} onopenLink={handleOpenLink} />
+            <button onClick={handleButtonClick} className={`cwe-chat-button ${styles['button']}`}>
+                <IconChat />
+            </button>
         </>
     );
 };
