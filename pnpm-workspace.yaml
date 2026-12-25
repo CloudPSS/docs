@@ -1,6 +1,10 @@
 configDependencies:
   '@cloudpss/pnpm-plugin-config': ~4.1.10
 
+# 首次安装配置插件时，插件自身的发布时间豁免尚未生效。
+minimumReleaseAgeExclude:
+  - '@cloudpss/pnpm-plugin-config'
+
 catalog:
   katex: ^0.19.1
 
