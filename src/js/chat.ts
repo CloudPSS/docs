@@ -172,10 +172,8 @@ export class Chat extends HTMLElement {
                 composed: true,
             }),
         );
-        if (ok) {
-            if (data.action === 'openLink') {
-                window.open(data['data'], '_blank', 'noopener');
-            }
+        if (ok && data.action === 'openLink') {
+            window.open(data['data'], '_blank', 'noopener');
         }
     }
 

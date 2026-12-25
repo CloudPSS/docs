@@ -38,7 +38,7 @@ async function downloadBrowser(): Promise<InstalledBrowser> {
     };
     try {
         return await install(opt);
-    } catch (err) {
+    } catch {
         await uninstall(opt);
         return await install(opt);
     }
@@ -118,7 +118,7 @@ export async function printPage(
             document.body.insertAdjacentHTML('beforeend', `<style>${INJECT_CSS}</style>`);
 
             const title = (
-                document.querySelector<HTMLElement>(HEADER_SELECTOR)?.textContent ?? document.title.split(' | ')[0]
+                document.querySelector<HTMLElement>(HEADER_SELECTOR)?.textContent ?? document.title.split(' | ', 1)[0]
             )?.trim();
             const prev = document.querySelector<HTMLAnchorElement>(PREV_SELECTOR)?.href;
             const next = document.querySelector<HTMLAnchorElement>(NEXT_SELECTOR)?.href;

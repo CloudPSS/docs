@@ -30,7 +30,7 @@ export default function MinimalCard({
     isDarkInvert = false,
     hideOnError = false,
 }: MinimalCardProps): React.JSX.Element {
-    const displayDescription = description.length > 0 ? description : '\u00A0';
+    const displayDescription = description.length > 0 ? description : '\u{A0}';
 
     return (
         <Link to={href} className={styles['minimal-card-link']}>

@@ -82,7 +82,7 @@ export function dim(dim) {
  * @returns {string} 参数字符串
  */
 function genParam(param) {
-    let type = '';
+    let type;
     // const input = param?.input === 'variable' ? '变量' : '常量';
     switch (param.type) {
         case 'real':
@@ -127,7 +127,7 @@ function genParam(param) {
             break;
         }
     }
-    const name = param.name ? param.name : param.key;
+    const name = param.name || param.key;
 
     return `| ${escape(name)} | ${escapeCode(param.key)} | ${type ?? ''} | ${param.description ?? ''} |`;
 }
@@ -207,7 +207,7 @@ function connectionType(connection) {
  * @returns {string} 引脚字符串
  */
 function genPin(pin) {
-    const name = pin.name ? pin.name : pin.key;
+    const name = pin.name || pin.key;
     return `| ${escape(name)} | ${escapeCode(pin.key)} | ${connectionType(pin.connection)} | ${dim(pin.dim)} | ${pin.description ?? ''} |`;
 }
 
@@ -302,7 +302,7 @@ async function documentation(resource, dir) {
     await fs.mkdir(dir, { recursive: true });
     try {
         await fs.stat(path.join(dir, 'index.md'));
-    } catch (e) {
+    } catch {
         await fs.writeFile(
             path.join(dir, 'index.md'),
             `---

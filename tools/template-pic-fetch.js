@@ -165,7 +165,7 @@ async function main() {
         const picUrl = getTemplatePic(template);
         if (!picUrl) continue;
 
-        const ext = picUrl.split('.').pop()?.split('?')[0] || 'png';
+        const ext = picUrl.split('.').pop()?.split('?', 1)[0] || 'png';
         const ridFilename = rid.replaceAll('/', '_').toUpperCase();
         const filename = `${ridFilename}.${ext}`;
         const filepath = path.join(assetsDir, filename);

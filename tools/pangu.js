@@ -34,7 +34,7 @@ function formatLine(line) {
     const map = new Map();
     // Latex & code
     line = line.replaceAll(/(?<!\\)(?<p>(?<i>[$`])\k<i>*).+?\k<p>/g, (match) => {
-        const key = Math.random().toString().slice(2);
+        const key = String(map.size);
         map.set(key, match);
         return `${FENCE_BEGIN}${key}${FENCE_END}`;
     });
@@ -44,7 +44,7 @@ function formatLine(line) {
         (match, /** @type {string} */ text, /** @type {string} */ href) => {
             href = href.trim();
             const [l, ...t] = href.split(/\s+/g);
-            const key = Math.random().toString().slice(2);
+            const key = String(map.size);
             if (t.length) {
                 map.set(key, l);
                 return `[${text}](${FENCE_BEGIN}${key}${FENCE_END} ${t.join(' ')})`;
@@ -56,28 +56,32 @@ function formatLine(line) {
     );
     // 标点
     line = line.replaceAll('...', '…');
-    line = line.replaceAll(/([\u4E00-\u9FA5\u3040-\u30FF])\.($|\s*)/g, '$1。');
-    line = line.replaceAll(/([\u4E00-\u9FA5\u3040-\u30FF]),\s*/g, '$1，');
-    line = line.replaceAll(/([\u4E00-\u9FA5\u3040-\u30FF]);\s*/g, '$1；');
+    line = line.replaceAll(/([\u{4E00}-\u{9FA5}\u{3040}-\u{30FF}])\.($|\s*)/gu, '$1。');
+    line = line.replaceAll(/([\u{4E00}-\u{9FA5}\u{3040}-\u{30FF}]),\s*/gu, '$1，');
+    line = line.replaceAll(/([\u{4E00}-\u{9FA5}\u{3040}-\u{30FF}]);\s*/gu, '$1；');
     // MD 图片 特殊处理
-    line = line.replaceAll(/([\u4E00-\u9FA5\u3040-\u30FF])!\[\s*/g, '$1 ![');
-    line = line.replaceAll(/([\u4E00-\u9FA5\u3040-\u30FF])!\s*/g, '$1！');
-    line = line.replaceAll(/([\u4E00-\u9FA5\u3040-\u30FF]):\s*/g, '$1：');
-    line = line.replaceAll(/([\u4E00-\u9FA5\u3040-\u30FF])\?\s*/g, '$1？');
-    line = line.replaceAll(/([\u4E00-\u9FA5\u3040-\u30FF])\\\s*/g, '$1、');
-    line = line.replaceAll(/[(（]([\u4E00-\u9FA5\u3040-\u30FF。，；：、“”『』〖〗《》\s]+)[)）]/g, '（$1）');
+    line = line.replaceAll(/([\u{4E00}-\u{9FA5}\u{3040}-\u{30FF}])!\[\s*/gu, '$1 ![');
+    line = line.replaceAll(/([\u{4E00}-\u{9FA5}\u{3040}-\u{30FF}])!\s*/gu, '$1！');
+    line = line.replaceAll(/([\u{4E00}-\u{9FA5}\u{3040}-\u{30FF}]):\s*/gu, '$1：');
+    line = line.replaceAll(/([\u{4E00}-\u{9FA5}\u{3040}-\u{30FF}])\?\s*/gu, '$1？');
+    line = line.replaceAll(/([\u{4E00}-\u{9FA5}\u{3040}-\u{30FF}])\\\s*/gu, '$1、');
+    line = line.replaceAll(/[(（]([\u{4E00}-\u{9FA5}\u{3040}-\u{30FF}。，；：、“”『』〖〗《》\s]+)[)）]/gu, '（$1）');
     line = line.replaceAll(/。{3,}/g, '......');
     line = line.replaceAll(/([。，；：、“”『』〖〗《》])\1+/g, '$1');
     // 中文 + 英文
-    line = line.replaceAll(/([\u4E00-\u9FA5\u3040-\u30FF])([a-zA-Z0-9[(])/g, '$1 $2');
+    line = line.replaceAll(/([\u{4E00}-\u{9FA5}\u{3040}-\u{30FF}])([a-zA-Z0-9[(])/gu, '$1 $2');
     // 英文 + 中文
-    line = line.replaceAll(/([a-zA-Z0-9\]!;,.:?)])([\u4E00-\u9FA5\u3040-\u30FF])/g, '$1 $2');
+    line = line.replaceAll(/([a-zA-Z0-9\]!;,.:?)])([\u{4E00}-\u{9FA5}\u{3040}-\u{30FF}])/gu, '$1 $2');
 
     // replace back
     line = line.replaceAll(FENCE_RE, (match, /** @type {string} */ key, /** @type {number} */ pos) => {
         let value = map.get(key) || match;
-        if (line[pos - 1] && /[\u4E00-\u9FA5\u3040-\u30FFa-zA-Z0-9\]!;,.:?)]/.test(line[pos - 1])) value = ' ' + value;
-        if (line[pos + match.length] && /[\u4E00-\u9FA5\u3040-\u30FFa-zA-Z0-9[(]/.test(line[pos + match.length]))
+        if (line[pos - 1] && /[\u{4E00}-\u{9FA5}\u{3040}-\u{30FF}a-zA-Z0-9\]!;,.:?)]/u.test(line[pos - 1]))
+            value = ' ' + value;
+        if (
+            line[pos + match.length] &&
+            /[\u{4E00}-\u{9FA5}\u{3040}-\u{30FF}a-zA-Z0-9[(]/u.test(line[pos + match.length])
+        )
             value += ' ';
         return value;
     });
