@@ -4,6 +4,7 @@
     "noEmit": true,
     "allowJs": true,
     "checkJs": true,
+    "allowImportingTsExtensions": true,
     "target": "ES2022",
     "module": "NodeNext"
   },

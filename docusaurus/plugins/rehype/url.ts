@@ -36,10 +36,10 @@ export default function rehypeUrl() {
         if (DEBUG) void writeFile('tree.json', JSON.stringify(tree, null, 2));
 
         visit(tree, { type: 'element', tagName: 'a' }, (node, index, parent) => {
-            const href = normalizeUrl(node.properties?.['href']);
+            const href = normalizeUrl(node.properties?.href);
             if (!href) return;
-            node.properties['href'] = href;
-            node.properties['target'] = '_blank';
+            node.properties.href = href;
+            node.properties.target = '_blank';
             parent!.children.splice(index!, 1, {
                 type: 'mdxJsxTextElement',
                 name: 'a',
@@ -54,11 +54,11 @@ export default function rehypeUrl() {
             });
         });
         visit(tree, { type: 'element', tagName: 'img' }, (node, index, parent) => {
-            const src = normalizeUrl(node.properties?.['src']);
+            const src = normalizeUrl(node.properties?.src);
             if (!src) return;
-            node.properties['src'] = src;
-            node.properties['decoding'] = 'async';
-            node.properties['loading'] = 'lazy';
+            node.properties.src = src;
+            node.properties.decoding = 'async';
+            node.properties.loading = 'lazy';
             parent!.children.splice(index!, 1, {
                 type: 'mdxJsxTextElement',
                 name: 'img',

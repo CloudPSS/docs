@@ -7,7 +7,7 @@ import styles from './styles.module.css';
 /**
  * TabItem
  */
-export default function TabItem({ children, className, attributes: _, ...rest }: Props): JSX.Element {
+export default function TabItem({ children, className, attributes: _, ...rest }: Props): React.JSX.Element {
     return (
         <div role="tabpanel" className={clsx(styles['tabItem'], className)} {...rest}>
             {children}

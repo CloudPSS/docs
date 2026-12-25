@@ -16,7 +16,7 @@ const IMG_SIZE_REGEXP = /^(.*?)(?:\s+|^)=((\d*\.?\d+)?x(\d*\.?\d+)?)?$/;
 export default function rehypeFigure() {
     return (tree: Root): void => {
         visit(tree, { type: 'element', tagName: 'img' }, (node) => {
-            const alt = node.properties?.['alt'];
+            const alt = node.properties?.alt;
             if (!alt) return;
 
             const match = IMG_SIZE_REGEXP.exec(String(alt));
@@ -27,9 +27,9 @@ export default function rehypeFigure() {
             const newHeight = h ? Number.parseFloat(h) : undefined;
             if (!newWidth && !newHeight) return;
 
-            node.properties['alt'] = rest;
-            if (newWidth) node.properties['width'] = newWidth;
-            if (newHeight) node.properties['height'] = newHeight;
+            node.properties.alt = rest;
+            if (newWidth) node.properties.width = newWidth;
+            if (newHeight) node.properties.height = newHeight;
             node.properties['data-custom-size'] = size;
         });
         visit(tree, { type: 'mdxJsxTextElement', name: 'img' }, (node: RootContentMap['mdxJsxTextElement']) => {
@@ -94,9 +94,9 @@ function getOnlyImages({ children }: Element): [RootContentMap['mdxJsxTextElemen
         return [node, (alt?.value ?? '') as string];
     }
     if (node.type === 'element' && node.tagName === 'img') {
-        const alt = node.properties?.['alt'];
+        const alt = node.properties?.alt;
         const video = toVideoNode(node);
-        return [video ?? node, (alt ?? '') as string];
+        return [video ?? node, alt ?? ''];
     }
     return undefined;
 }

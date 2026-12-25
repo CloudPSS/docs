@@ -1,5 +1,12 @@
 configDependencies:
-  '@cloudpss/pnpm-plugin-config': ~4.0.7
+  '@cloudpss/pnpm-plugin-config': ~4.1.10
+
+catalog:
+  katex: ^0.19.1
+
+overrides:
+  # 公式生成器与站点加载的样式使用相同版本。
+  'rehype-katex>katex': 'catalog:'
 
 allowBuilds:
   '@cloudpss/zstd': true
