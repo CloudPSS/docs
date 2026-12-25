@@ -14,13 +14,12 @@
   flex: 1;
   display: flex;
   gap: 2rem;
-  min-width: 480px;
+  min-width: 0;
 }
 
 .content-body {
   flex: 1;
-  min-width: 480px;
-  overflow-x: hidden;
+  min-width: 0;
 }
 
 .anchor-nav {
@@ -72,6 +71,12 @@ html[data-theme='dark'] .anchor-nav {
 
 .no-anchor .nav-tabs {
   transform: none;
+}
+
+@media screen and (max-width: 1439px) {
+  .nav-tabs {
+    transform: none;
+  }
 }
 
 .nav-tab {
@@ -305,6 +310,7 @@ html[data-theme='dark'] .anchor-nav {
 
 .features {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
 }
 
@@ -482,7 +488,8 @@ html[data-theme='dark'] .anchor-nav {
 }
 
 .section-title-text {
-  flex-shrink: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .section-divider {
@@ -517,17 +524,12 @@ html[data-theme='dark'] .anchor-nav {
 /* 文档卡片网格 */
 .doc-card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, 400px);
+  grid-template-columns: repeat(auto-fill, min(100%, 400px));
   justify-content: left;
   gap: 2.5rem;
   margin-top: 1rem;
   overflow-x: hidden;
   padding: 2rem;
-}
-
-/* 每个卡片固定 400x280，不随分辨率变化 */
-.doc-card-grid > div {
-  width: 400px;
 }
 
 /* 文档卡片 */
@@ -802,6 +804,15 @@ html[data-theme='dark'] .anchor-nav {
 
   .main-content {
     margin-right: 0;
+  }
+
+  .nav-tab {
+    padding-inline: 1rem;
+  }
+
+  .doc-card-grid {
+    justify-content: center;
+    padding-inline: 1rem;
   }
 
   .anchor-nav {
