@@ -24,13 +24,15 @@ tags:
 **自定义负荷模型**
 自定义负荷模型允许用户上传负荷数据，表头分别为开始时间和负荷数值。用户可以上传已有的任意时间间隔的负荷数据（如24点、96点数据），用户上传的负荷数据平台会自动校验数据格式和合法性校验，当负荷数据时间点与仿真计算时间点不一致时，平台会自动进行数据插值外推。
 
+> **需要按电价自动调整负荷？** 见[需求响应电负荷](../50-demand-response-electrical-load/index.md)：它在优化计算前根据电价、温度等信号模拟用户响应，得到响应后的负荷曲线再参与优化；如果需要优化自己决定"调多少、什么时候调"，见[柔性负荷](../40-flex-ele-load/index.md)。
+
 
 
 ## 元件说明
 
 ### 属性
 
-CloudPSS 元件包含统一的**属性**选项，其配置方法详见 [参数卡](docs/documents/software/10-xstudio/20-simstudio/40-workbench/20-function-zone/30-design-tab/30-param-panel/index.md) 页面。
+CloudPSS 元件包含统一的**属性**选项，其配置方法详见 [参数卡](../../../../../10-xstudio/20-simstudio/40-workbench/20-function-zone/30-design-tab/30-param-panel/index.md) 页面。
 
 ### 参数
 
