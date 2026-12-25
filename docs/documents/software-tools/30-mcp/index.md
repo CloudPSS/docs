@@ -353,3 +353,4 @@ MCP 配置成功后，打开 **SimStudio** 界面，鼠标单击右下角按钮�
 - [ChatGPT 配置](https://developers.openai.com/plugins/deploy/connect-chatgpt)
 - [WorkBuddy 配置](https://www.codebuddy.cn/docs/ide/User-guide/MCP)
 - [ZCode 配置](https://zcode.z.ai/cn/docs/mcp-services)
+- [DeepSeek Harness 配置](https://deepseekdocs.com/docs/features/mcp)
