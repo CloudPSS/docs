@@ -9,7 +9,7 @@
     "esbenp.prettier-vscode",
     "joshbolduc.commitlint",
     "dbaeumer.vscode-eslint",
-    "jasonnutter.vscode-codeowners",
+    "noahm.codeowners-extended",
     "streetsidesoftware.code-spell-checker",
     "xlthu.pangu-markdown"
   ],
