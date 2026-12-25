@@ -9,7 +9,7 @@ tags:
 
 ---
 
-:::info 快速入门
+:::info[快速入门]
 **本例以通过 Python 脚本获取SimStudio 平台三联供算例计算结果为例，帮助用户快速入门综合能源 CloudPSS SDK 的使用。**
 :::
 

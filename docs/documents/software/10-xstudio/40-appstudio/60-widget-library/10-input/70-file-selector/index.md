@@ -76,7 +76,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 ![存储模式](storage-model.png "存储模式")
 
 
-:::tip 典型应用使用详情
+:::tip[典型应用使用详情]
 
 查看 [AppStudio 应用工坊快速入门](../../../20-quick-start/10-simple-apps/index.md)
 
@@ -142,7 +142,7 @@ if __name__ == "__main__":
 
 ![预览模式](image-6.png)
 
-:::tip FuncStudio 函数使用详情
+:::tip[FuncStudio 函数使用详情]
 
 查看 [FuncStudio 函数工坊使用指南](../../../../30-funcstudio/10-user-guide/index.md)
 

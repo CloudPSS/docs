@@ -30,7 +30,7 @@ tags: [update-notes]
    
       ![结果管理对话框](运行结果管理.png)
 
-<!-- truncate -->
+{/* truncate */}
 
 2. SimStudio 更新
    1. 传输线潮流模型添加 “参数已修正” 选项

@@ -1,19 +1,12 @@
 import path from 'node:path';
 import type { LoadContext, PluginConfig, Plugin } from '@docusaurus/types';
+import cssCascadeLayers from './plugins/css-cascade-layers';
 
 import type * as Search from '@easyops-cn/docusaurus-search-local';
 import type * as Pwa from '@docusaurus/plugin-pwa';
 
 const plugins: PluginConfig[] = [
-    (): Plugin => {
-        return {
-            name: 'docusaurus-plugin-postcss-configure',
-            configurePostCss(options) {
-                options.plugins.push('postcss-preset-env');
-                return options;
-            },
-        };
-    },
+    cssCascadeLayers,
     (context: LoadContext): Plugin => {
         return {
             name: 'docusaurus-plugin-split-config',

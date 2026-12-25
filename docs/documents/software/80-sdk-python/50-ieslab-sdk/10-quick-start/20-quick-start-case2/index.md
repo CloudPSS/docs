@@ -20,7 +20,7 @@ import os
 import cloudpss
 ```
 使用 `cloudpss.setToken()` 方法设置有效的 API 访问令牌。通过 `os.environ['CLOUDPSS_API_URL']` 设置正确的 API 地址。  
-:::warning  
+:::warning
 注意令牌需要是有效且未过期的,否则无法调用云端仿真服务。地址 URL 需要准确,并以 '/' 结尾。  
 ::: 
 ```python showLineNumbers

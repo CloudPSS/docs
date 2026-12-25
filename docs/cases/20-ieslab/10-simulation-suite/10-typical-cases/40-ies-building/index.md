@@ -10,5 +10,5 @@ tags:
 import Summary from '../../../../../documents/software/30-ieslab/20-simulation-suite/80-typical-cases/40-ies-building/index.md';
 
 
-<!-- [](../../../../../documents/software/30-ieslab/20-simulation-suite/80-typical-cases/40-ies-building/index.md) -->
+{/* [](../../../../../documents/software/30-ieslab/20-simulation-suite/80-typical-cases/40-ies-building/index.md) */}
 <Summary />

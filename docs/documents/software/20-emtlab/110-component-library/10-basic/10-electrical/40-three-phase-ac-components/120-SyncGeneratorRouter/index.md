@@ -51,7 +51,7 @@ $$
 \end{gathered}
 $$
 
-<!-- 转子电流、磁链及绕组阻抗相关的折算方法详见下文。 -->
+{/* 转子电流、磁链及绕组阻抗相关的折算方法详见下文。 */}
 
 基础磁链方程如下：
 
@@ -147,13 +147,13 @@ $$
 在CloudPSS中，电机参数采用标幺值进行输入。其基值主要通过输入参数中的 `V`(额定相电压有效值，以下记为$V_N$)、`freq`(额定频率，以下记为$f_b$)和`P`（极对数，以下记为$p$）进行计算。
 
 以下是关键基值计算方法：
-<!-- \begin{gathered}
+{/* \begin{gathered}
   {\omega _B} = 2\pi {f_B} \\
   {v_{fB} } = {v_{DB} } = {v_{gB} } = {v_{QB} } = {v_{sB} } = \sqrt 2 {v_N} \\
   {i_{fB} } = {i_{DB} } = {i_{gB} } = {i_{QB} } = {i_{sB} } = \frac{2}{3}\frac{ { {S_b} } }{ { {v_{sB} } } } \\
   {\lambda _{fB} } = {\lambda _{DB} } = {\lambda _{gB} } = {\lambda _{QB} } = {\lambda _{sB} } = \frac{ { {v_{sB} } } }{ { {\omega _B} } } \\
   {T_B} = \frac{p}{2}\frac{ { {S_b} } }{ { {\omega _B} } }
-  \end{gathered} -->
+  \end{gathered} */}
 
 
 - 定子电压的基值与折合到定子侧的转子电压基值一致，计算如下：

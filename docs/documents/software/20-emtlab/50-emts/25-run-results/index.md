@@ -101,7 +101,7 @@ import TabItem from '@theme/TabItem';
 
    ![不同的日志等级](./log-level.png)
 
-   :::tip 
+   :::tip
    其中，日志消息和调试消息的详细信息需要**点击消息前面的图标**显示。
    :::
 

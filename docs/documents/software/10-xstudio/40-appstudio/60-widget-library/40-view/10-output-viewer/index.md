@@ -80,7 +80,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 
 
-:::tip FuncStudio 函数使用详情
+:::tip[FuncStudio 函数使用详情]
 
 查看 [FuncStudio 函数工坊使用指南](../../../../30-funcstudio/10-user-guide/index.md)
 

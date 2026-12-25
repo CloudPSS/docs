@@ -163,7 +163,7 @@ if __name__ == '__main__':
 
 :   方案只是添加到了项目实例中，需要使用`Model.update(model)`方法在更新项目。
 
-<!-- 如何新建空白模型项目？
+{/* 如何新建空白模型项目？
 
 ：   
 
@@ -185,7 +185,7 @@ if __name__ == '__main__':
     # 在自己账号下新建一个空白模型项目 
     model.rid =  'model/Maxwell/testdemo'
     cloudpss.Model.create(model)
-``` -->
+``` */}
 
 
 ## 完整代码

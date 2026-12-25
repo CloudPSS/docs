@@ -63,15 +63,10 @@ export async function initPage(): Promise<Page> {
             _page = await _browser.newPage();
         }
         await _page.setViewport({ width: 1200, height: 8000, deviceScaleFactor: 1 });
-        await _page.goto(HOST, { waitUntil: 'domcontentloaded', timeout: 0 });
-        await _page.evaluate(
-            ({ THEME_KEY }) => {
-                localStorage.setItem(THEME_KEY, 'light');
-                localStorage.setItem('DISABLE_CHAT', '1');
-                globalThis.dispatchEvent(new StorageEvent('storage', { key: THEME_KEY }));
-            },
-            { THEME_KEY },
-        );
+        await _page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
+        await _page.evaluateOnNewDocument((origin) => {
+            if (location.origin === origin) localStorage.setItem('DISABLE_CHAT', '1');
+        }, new URL(HOST).origin);
     }
     return _page;
 }
@@ -95,7 +90,6 @@ ${await fs.readFile(path.resolve(import.meta.dirname, '../../../src/css/print.cs
     max-width: 60%;
 }
 `;
-const THEME_KEY = 'theme';
 const HEADER_SELECTOR = 'article header';
 const PREV_SELECTOR = 'a.pagination-nav__link.pagination-nav__link--prev';
 const NEXT_SELECTOR = 'a.pagination-nav__link.pagination-nav__link--next';

@@ -112,8 +112,8 @@ import Parameters from './_parameters.md'
 
 
 
-<!-- 
-## 附：修改及调试日志
+{/*
+ ## 附：修改及调试日志
 
 + 20241223 验证异步电机外接鼠笼电路正确性，对比PSCAD中的鼠笼异步电机等值电路图，在CloudPSS中绘制易于理解的外接鼠笼等值电路图
 + 20241224 整理参数，参数标准化
@@ -162,4 +162,4 @@ import Parameters from './_parameters.md'
     + 不启用crowbar时禁用整个crowbar电路，否则会出现功率振荡问题
 + 20250818 加入电压保护脱网控制
  
--->
+*/}

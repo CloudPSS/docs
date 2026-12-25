@@ -8,9 +8,9 @@ tags:
 
 ---
 
-<!-- import DocCardList from '@theme/DocCardList';
+{/* import DocCardList from '@theme/DocCardList';
 
-<DocCardList /> -->
+<DocCardList /> */}
 
 ## 案例介绍
 频率稳定 CSEE-FS 算例是由中国电机工程学会发布的新型电力系统标准算例[^CSEE-FS], CSEE-FS 算例以 500kV 交流和 ±500kV 直流为主网架，三相交流母线数为 99，交流线路数为 31，直流线路数为 3。针对传统频率稳定问题，构建了新能源装机及出力占比均在 50% 以上的高频、低频场景，可用于分析故障强度、新能源出力及控制策略等对频率偏差最大值及其出现时间、稳态频率偏差的影响。
@@ -132,6 +132,6 @@ CloudPSS 上该算例的系统拓扑如下。
 
 [^CSEE-FS]:H. Sun, B. Zhao, S. Xu, T. Lan, Z. Li and P. Wu, "Test Models for Stability/Security Studies of AC-DC Hybrid Power Systems With High Penetration of Renewables," IEEE Transactions on Power Systems, vol. 40, no. 1, pp. 957-969, Jan. 2025
 
-<!-- ## 附：修改及调试日志
+{/* ## 附：修改及调试日志
 20250801 编写案例文档  
-20250805 添加新能源与直流模型说明 -->
+20250805 添加新能源与直流模型说明 */}

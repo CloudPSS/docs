@@ -9,6 +9,14 @@ import prism from './docusaurus/prism';
 import { translateConfig, BASE_URL, HOME_URL, DEV } from './docusaurus/utils';
 
 const config: Config = {
+    future: {
+        v4: true,
+        faster: {
+            // 生产构建中，若只有客户端命中持久缓存，服务端会一直等待客户端的 MDX 编译结果。
+            rspackPersistentCache: DEV,
+        },
+    },
+
     title: translateConfig({
         'zh-hans': 'CloudPSS 知识库',
     }),

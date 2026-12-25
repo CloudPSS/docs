@@ -124,6 +124,6 @@ tags:
 | v1 | 2025-07-03 | 初始版本，模型测试与文档撰写   |
 
 
-<!-- import DocCardList from '@theme/DocCardList';
+{/* import DocCardList from '@theme/DocCardList';
 
-<DocCardList /> -->
+<DocCardList /> */}

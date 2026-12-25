@@ -105,8 +105,8 @@ import Parameters from './_parameters.md'
 <Parameters/>
 
 
-<!-- 
-## 附：修改及调试日志
+{/*
+ ## 附：修改及调试日志
 
 + 20241029 修改PI
 + 20241114 调试，修改相关参数及设置进行测试
@@ -150,4 +150,4 @@ import Parameters from './_parameters.md'
   + 修改电流方向和坐标变化，统一注入电网为正
   + 调整变流器控制中d轴电流、q轴电流与输出有功、无功功率方向一致
  
--->
+*/}

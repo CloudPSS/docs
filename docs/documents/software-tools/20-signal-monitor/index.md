@@ -112,7 +112,7 @@ tags:
         ![设置子曲线图高度](./set-sub-plot-height.png "设置子曲线图高度") 
 
     - 窗口类型：可选择为 `Moving Time Axis Window`（移动窗口）或 `Oscilloscope Time Axis Window`（示波器窗口）两种类型，默认为示波器窗口。  
-         :::warning 
+         :::warning
             **移动窗口**对用户终端的性能要求更高，如遇页面卡顿，建议使用**示波器窗口**。  
         :::
 

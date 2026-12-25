@@ -7,10 +7,10 @@ tags:
 - function
 ---
 
-<!-- :::warning
+{/* :::warning
 1. 最后的案例应附上附件。（已修改）
 2. 配图需要调整一下，配图上有多处错误，比如“5. 设置结束事件”。（已修改）
-::: -->
+::: */}
 
 本文档介绍 SimStudio 的参数方案配置功能使用方法。
 
@@ -28,15 +28,15 @@ tags:
 4. 在 **SimStudio 工作台** - **运行标签页** - **参数方案栏**，配置不同的参数方案进行仿真。参数方案栏的使用方法参见 [定义参数列表](../../40-workbench/20-function-zone/40-run-tab/index.md) 帮助页。
   
 
-<!-- 
+{/*
 ![参数方案操作](./7.png) 
 也可**左键常按参数方案上下拖动调整顺序**。
--->
+*/}
 
 ## 案例
 
 
-<!-- 
+{/*
 
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
@@ -44,7 +44,7 @@ import TabItem from '@theme/TabItem';
 <Tabs>
 <TabItem value="js" label="配置不同的方案进行批量仿真">
 
--->
+*/}
 
 现以不同参数组合下的二阶RLC电路阶跃响应测试为例，介绍参数方案配置的详细流程。
 
@@ -93,14 +93,14 @@ import TabItem from '@theme/TabItem';
 
 案例模型下载连接： [RLC参数配置](./RLC参数配置.cmdl)
 
-<!-- 
+{/*
 </TabItem>
 </Tabs>
--->
+*/}
 
-<!-- ## 常见问题 -->
+{/* ## 常见问题 */}
 
-<!-- 
+{/*
 全局变量可以在参数方案中配置吗？
 :   参数方案只能配置接口标签页的参数列表，全局变量只能在拓扑编辑过程中配置。
--->
+*/}

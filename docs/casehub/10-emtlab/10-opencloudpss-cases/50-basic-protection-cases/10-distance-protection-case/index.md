@@ -8,9 +8,9 @@ tags:
 
 ---
 
-<!-- import DocCardList from '@theme/DocCardList';
+{/* import DocCardList from '@theme/DocCardList';
 
-<DocCardList /> -->
+<DocCardList /> */}
 
 
 import Tabs from '@theme/Tabs'
@@ -52,8 +52,6 @@ import TabItem from '@theme/TabItem'
 
 ![输出通道](./_outputchannel.png)
 
-
-### 
 
 ## 算例入门指南
 

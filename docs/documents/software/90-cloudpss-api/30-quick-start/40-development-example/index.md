@@ -17,7 +17,7 @@ import TabItem from '@theme/TabItem';
 - 查询 / 提交 / 监控任务
 - 批量任务
 
-:::tip 
+:::tip
 本文采用 **ES Module** 写法（`import / export`），建议 Node.js 版本 ≥ 18。
 :::
 

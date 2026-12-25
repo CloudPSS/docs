@@ -11,4 +11,4 @@ tags: [update-notes]
 ![知识库 AI 助手](知识库AI助手.png)
 
 ![知识库 AI 助手（工作台入口）](./workbench-ai-bot.png)
-<!-- truncate -->
+{/* truncate */}

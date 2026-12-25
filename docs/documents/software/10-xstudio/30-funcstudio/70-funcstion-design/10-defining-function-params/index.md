@@ -116,7 +116,7 @@ export default async function* (args,signal,env) {
 
 不同语言编写的内核引用表格参数的格式不同：
 
-<!-- 分割线 -->
+{/* 分割线 */}
 <Tabs>
 <TabItem value="python" label="本地 Python 内核">
 
@@ -164,7 +164,7 @@ export default async function* (args,signal,env) {
 </TabItem>
 </Tabs>
 
-<!-- 分割线 -->
+{/* 分割线 */}
 
 </TabItem>
 <TabItem value="normal" label="实数/整数/文本">

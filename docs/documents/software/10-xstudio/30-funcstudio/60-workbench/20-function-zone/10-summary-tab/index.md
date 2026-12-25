@@ -33,7 +33,7 @@ tags:
 
 编辑当前项目的说明文档、帮助文档或开发文档，可留空，支持**Markdown**语法，主要用于详细介绍函数的使用用法、版本、更新记录等信息。该部分文字会在 **FuncStudio 云空间**的**项目列表**、**FuncStudio 工作台**的**打开**对话框中显示，便于用户撰写或查看文档。
 
-:::info Markdown 语法
+:::info[Markdown 语法]
 描述及文档内容的编写支持 **MarkDown** 语法，**Markdown** 是一种轻量级标记语言，支持文字格式调整，图片、图表、数学公式等的输入。
 
 具体用法参见 [MarkDown 语法介绍](../../../../../../../meta/10-edit-help/10-markdown-introduction/index.md)。
@@ -74,8 +74,8 @@ CloudPSS FuncStudio 设置了丰富的权限类型，方便项目的协作与分
 
 除了上述简单权限外，点击 **权限** - **高级**，切换高级权限配置面板，可配置更多自定义权限。有关更多高级权限配置方法可参见 [高级权限配置](../../../../../50-user-center/30-cloudpss-apps/80-permission/index.md) 帮助页。
 
-<!-- 
-## 案例
+{/*
+ ## 案例
 
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
@@ -86,6 +86,6 @@ import TabItem from '@theme/TabItem';
 ![函数配置](./1.png)
 
 </TabItem>
-</Tabs> -->
+</Tabs> */}
 
 

@@ -31,6 +31,6 @@ pip install --upgrade cloudpss
 pip uninstall cloudpss
 ```
 
-:::tip Python 版本
+:::tip[Python 版本]
 推荐使用 python 3.8 及以上版本。
 :::

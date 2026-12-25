@@ -35,7 +35,7 @@ import Pins from './_pins.md'
 
 
 
-:::info 动作信号
+:::info[动作信号]
 
 测量阻抗$ Z_{K} $ 位于动作区时，动作信号输出为1，否则为0。
 

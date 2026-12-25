@@ -63,9 +63,15 @@ figure {
 
 svg {
   max-width: 100%;
-  position: relative;
   overflow: hidden;
   overflow: clip;
+}
+
+figure > svg,
+.markdown > svg,
+.markdown svg.themed,
+.docusaurus-mermaid-container > svg {
+  position: relative;
 }
 
 dl,

@@ -8,9 +8,9 @@ tags:
 
 ---
 
-<!-- import DocExpandList from '@site/src/components/DocExpandList';
+{/* import DocExpandList from '@site/src/components/DocExpandList';
 
-<DocExpandList /> -->
+<DocExpandList /> */}
 
 ## 案例介绍
 工频过电压 CSEE-PFO 算例是由中国电机工程学会（Chinese Society for Electrical Engineering）发布的新型电力系统标准算例[^CSEE-PFO]。CSEE-PFO 算例以 500kV 为主网架，三相交流母线数为 70，其中 500kV 节点数为 10，交流线路数为 26，直流线路数为 1，该算例为暂时工频过电压场景。
@@ -114,7 +114,7 @@ CloudPSS 上该算例的系统拓扑如下图所示。
 
 [^CSEE-PFO]:H. Sun, B. Zhao, S. Xu, T. Lan, Z. Li and P. Wu, "Test Models for Stability/Security Studies of AC-DC Hybrid Power Systems With High Penetration of Renewables," IEEE Transactions on Power Systems, vol. 40, no. 1, pp. 957-969, Jan. 2025
 
-<!-- 
-## 附：修改及调试日志
+{/*
+ ## 附：修改及调试日志
 20250806 编写案例文档
--->
+*/}

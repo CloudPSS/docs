@@ -8,9 +8,9 @@ tags:
 
 ---
 
-<!-- import DocExpandList from '@site/src/components/DocExpandList';
+{/* import DocExpandList from '@site/src/components/DocExpandList';
 
-<DocExpandList /> -->
+<DocExpandList /> */}
 
 
 import Tabs from '@theme/Tabs'
@@ -51,8 +51,6 @@ import TabItem from '@theme/TabItem'
 本算例中，**输出通道**部分用于可视化线路测量电流等模拟量以及动作信号等数字量。
 
 ![输出通道](./_outputchannel.png)
-
-### 
 
 ## 算例入门指南
 

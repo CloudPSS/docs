@@ -8,9 +8,9 @@ tags:
 
 ---
 
-<!-- import DocCardList from '@theme/DocCardList';
+{/* import DocCardList from '@theme/DocCardList';
 
-<DocCardList /> -->
+<DocCardList /> */}
 
 ## 案例介绍
 Boost（升压型）直流-直流转换器是一种将较低输入电压升至较高输出电压的高效电源模块，广泛应用于太阳能发电系统、电池充电器和便携式设备中。其核心工作原理是利用电感储能特性，在开关导通时电感储存能量，开关关断时电感与输入电源串联向负载供电，实现电压提升功能。

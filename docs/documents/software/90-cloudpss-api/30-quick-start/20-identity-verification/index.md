@@ -29,7 +29,7 @@ mutation CreateAccountToken($input: CreateAccountTokenInput!) {
 Authorization: Bearer YOUR_JWT_TOKEN
 ```
 
-:::tip 提示
+:::tip[提示]
 所有 API 请求的 HTTP 头中需包含 YOUR_JWT_TOKEN
 :::
 

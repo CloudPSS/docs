@@ -10,7 +10,7 @@ tags:
 
 import Summary from '../../../../documents/software/10-xstudio/40-appstudio/70-case-study/20-System-Splitting/index.md';
 
-<!-- [](../../../../documents/software/10-xstudio/40-appstudio/70-case-study/20-System-Splitting/index.md) -->
+{/* [](../../../../documents/software/10-xstudio/40-appstudio/70-case-study/20-System-Splitting/index.md) */}
 
 
 <Summary />

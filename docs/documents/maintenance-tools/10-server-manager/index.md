@@ -6,7 +6,7 @@ tags:
 - directory
 ---
 
-:::tip 权限提醒
+:::tip[权限提醒]
 Server Manager 仅对系统管理员开放
 :::
 

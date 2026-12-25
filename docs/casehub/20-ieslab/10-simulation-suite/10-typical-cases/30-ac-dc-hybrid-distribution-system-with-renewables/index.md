@@ -10,5 +10,5 @@ tags:
 import Summary from '../../../../../documents/software/30-ieslab/20-simulation-suite/80-typical-cases/30-ac-dc-hybrid-distribution-system-with-renewables/index.md';
 
 
-<!-- [](../../../../../documents/software/30-ieslab/20-simulation-suite/80-typical-cases) -->
+{/* [](../../../../../documents/software/30-ieslab/20-simulation-suite/80-typical-cases) */}
 <Summary />

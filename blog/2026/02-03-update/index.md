@@ -42,7 +42,7 @@ tags: [update-notes]
 
 ![OpenCloudPSS =x300](OpenCloudPSS1.png)
 
-<!-- truncate -->
+{/* truncate */}
 
 ## 知识库更新
 

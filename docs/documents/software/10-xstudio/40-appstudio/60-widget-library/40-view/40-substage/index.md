@@ -56,7 +56,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 ![预览模式](preview-mode.png "预览模式")
 
 
-:::tip 子舞台场景嵌套提示
+:::tip[子舞台场景嵌套提示]
 
 详情查看 [AppStudio 场景嵌套介绍](../../../50-app-design/30-layered-scenes/index.md)
 

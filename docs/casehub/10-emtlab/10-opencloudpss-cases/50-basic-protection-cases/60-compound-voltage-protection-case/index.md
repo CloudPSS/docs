@@ -8,9 +8,9 @@ tags:
 
 ---
 
-<!-- import DocCardList from '@theme/DocCardList';
+{/* import DocCardList from '@theme/DocCardList';
 
-<DocCardList /> -->
+<DocCardList /> */}
 
 
 import Tabs from '@theme/Tabs'
@@ -37,8 +37,6 @@ import TabItem from '@theme/TabItem'
 本算例中，**输出通道**部分用于可视化变压器高压侧测量三相电压、零序电压等模拟量以及动作信号等数字量。
 
 ![输出通道](./_outputchannel.png)
-
-### 
 
 ## 算例入门指南
 

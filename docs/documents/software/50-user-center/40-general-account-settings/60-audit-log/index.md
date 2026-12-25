@@ -16,7 +16,7 @@ tags:
 
 + **描述**：用户操作描述
 
-:::tip 使用技巧
+:::tip[使用技巧]
 审计日志页面支持高级搜索，允许输入 account:** / createTime:** / context:** / action:** 方便搜索到目标日志记录。详情参见 [高级搜索功能](../../60-advanced-search/index.md "高级搜索功能") 帮助页。
 :::
 

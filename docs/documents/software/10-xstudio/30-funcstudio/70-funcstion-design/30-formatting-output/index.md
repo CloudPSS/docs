@@ -34,11 +34,11 @@ import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
 <Tabs>
-<!-- 大tab分割线---- -->
+{/* 大tab分割线---- */}
 <TabItem value="1" label="level 参数用法">
 每条消息前面的**图标**和 `level` 参数的设置有关，不同 `level` 参数的消息如下。
 <Tabs>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 <TabItem value="python" label="Python 内核用法示例">
 ```py showLineNumbers
 import cloudpss  
@@ -52,7 +52,7 @@ if __name__ == '__main__':
     job.log('调试消息','debug') 
 ```
 </TabItem>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 <TabItem value="matlab" label="Matlab 内核用法示例">
 ```matlab showLineNumbers
 cloudpss.utils.syncenv; 
@@ -66,24 +66,24 @@ job.log('日志消息','verbose');
 job.log('调试消息','debug'); 
 ```
 </TabItem>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 </Tabs>
 上述代码输出效果如下图：
 
 ![不同 level 参数的消息](./1.png)
 
-:::tip 
+:::tip
 其中，日志消息和调试消息需要**点击消息前面的图标**显示。
 :::
 </TabItem>
-<!-- 大tab分割线---- -->
-<!-- 大tab分割线---- -->
+{/* 大tab分割线---- */}
+{/* 大tab分割线---- */}
 <TabItem value="2" label="html 参数用法">
 
 消息支持 html 格式，当内容是 html 标签时，将 `html` 参数选为 `True`，会渲染出效果后显示。
 
 <Tabs>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 <TabItem value="python" label="Python 内核用法示例">
 ```py showLineNumbers
 import cloudpss  
@@ -93,7 +93,7 @@ if __name__ == '__main__':
     job.log('<b>加粗字体</b>',html=True) # 识别 html 标签加粗内容字体
 ```
 </TabItem>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 <TabItem value="matlab" label="Matlab 内核用法示例">
 ```matlab showLineNumbers
 cloudpss.utils.syncenv; 
@@ -108,7 +108,7 @@ Matlab 不支持关键字参数，在设置 `html` 参数的时候，它前面�
 :::
 
 </TabItem>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 </Tabs>
 
 上述代码输出效果如下图：
@@ -116,8 +116,8 @@ Matlab 不支持关键字参数，在设置 `html` 参数的时候，它前面�
 ![html 参数用法](./2.png)
 
 </TabItem>
-<!-- 大tab分割线---- -->
-<!-- 大tab分割线---- -->
+{/* 大tab分割线---- */}
+{/* 大tab分割线---- */}
 <TabItem value="3" label="key 参数用法">
 
 使用 key 参数时，需要注意以下两点：
@@ -128,7 +128,7 @@ Matlab 不支持关键字参数，在设置 `html` 参数的时候，它前面�
 :::
 
 <Tabs>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 <TabItem value="python" label="Python 内核用法示例">
 ```py showLineNumbers
 import cloudpss  
@@ -139,7 +139,7 @@ if __name__ == '__main__':
     job.log('消息内容3', key='log-1') # 相同 key 参数的消息只会显示一条，后面消息的内容会覆盖前面的内容
 ```
 </TabItem>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 <TabItem value="matlab" label="Matlab 内核用法示例">
 ```matlab showLineNumbers
 cloudpss.utils.syncenv; 
@@ -150,7 +150,7 @@ job.log('消息内容2','info','false','log-1');
 job.log('消息内容3','info','false','log-1'); %相同 key 参数的消息只会显示一条，后面消息的内容会覆盖前面的内容
 ```
 </TabItem>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 </Tabs>
 
 上述代码输出效果如下图：
@@ -158,7 +158,7 @@ job.log('消息内容3','info','false','log-1'); %相同 key 参数的消息只�
 ![key 参数用法](./3.png)
 
 </TabItem>
-<!-- 大tab分割线---- -->
+{/* 大tab分割线---- */}
 </Tabs>
 
 
@@ -180,7 +180,7 @@ plot 方法的定义为：`def plot(self, traces=[], layout={}, title='', key=No
 
 
 <Tabs>
-<!-- 大tab分割线---- -->
+{/* 大tab分割线---- */}
 <TabItem value="1" label="traces 参数用法">
 
 `traces` 参数用于配置图形的数据，是一个存放图形数据的字典列表，可以包含多个图形数据，每个图形数据是一个格式固定的字典。
@@ -201,7 +201,7 @@ plot 方法的定义为：`def plot(self, traces=[], layout={}, title='', key=No
 :::
 
 <Tabs>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 <TabItem value="python" label="Python 内核用法示例">
 ```py showLineNumbers
 import cloudpss  
@@ -216,7 +216,7 @@ if __name__ == '__main__':
     job.plot([t1])
 ```
 </TabItem>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 <TabItem value="matlab" label="Matlab 内核用法示例">
 ```matlab showLineNumbers
 cloudpss.utils.syncenv; 
@@ -234,7 +234,7 @@ Matlab 中每一个图形数据字典都是一个**元胞数组**。
 :::
 
 </TabItem>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 </Tabs>
 
 上述代码输出效果如下图：
@@ -246,7 +246,7 @@ Matlab 中每一个图形数据字典都是一个**元胞数组**。
 一个二维曲线图形中可以显示多条曲线，只需再参数 `traces` 的列表内添加其他曲线的数据字典即可，不同曲线的颜色 FuncStudio 会自动区别。
 
 <Tabs>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 <TabItem value="python" label="Python 内核用法示例">
 ```py showLineNumbers
 import cloudpss  
@@ -273,7 +273,7 @@ if __name__ == '__main__':
     job.plot([t1,t2,t3])
 ```
 </TabItem>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 <TabItem value="matlab" label="Matlab 内核用法示例">
 
 ```matlab showLineNumbers
@@ -302,7 +302,7 @@ t2.y =[6,5,4];
 job.plot({t1,t2,t3})
 ```
 </TabItem>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 </Tabs>
 
 上述代码输出效果如下图：
@@ -339,11 +339,11 @@ if __name__ == '__main__':
 
 ![虚线散点图](scatter1.png)
 
-<!-- 案例待补充： -->
+{/* 案例待补充： */}
 
 </TabItem>
-<!-- 大tab分割线---- -->
-<!-- 大tab分割线---- -->
+{/* 大tab分割线---- */}
+{/* 大tab分割线---- */}
 <TabItem value="2" label="layout 参数用法">
 
 `layout` 参数用于配置图形的坐标轴格式，定义如下：
@@ -368,7 +368,7 @@ if __name__ == '__main__':
 |`range`|列表/字符串|坐标轴的显示范围,例如 `[下限,上限]`，`auto`|
 
 <Tabs>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 <TabItem value="python" label="Python 内核用法示例">
 ```py showLineNumbers
 import cloudpss  
@@ -397,7 +397,7 @@ if __name__ == '__main__':
     job.plot([t1],layout=layout,title ='频域曲线图',key='plot-1')
 ```
 </TabItem>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 <TabItem value="matlab" label="Matlab 内核用法示例">
 ```matlab showLineNumbers
 cloudpss.utils.syncenv; 
@@ -430,7 +430,7 @@ Matlab 需要定义一个空的 layout 元胞数组和两个 xaxis、yaxis 的�
 :::
 
 </TabItem>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 </Tabs>
 
 上述代码输出效果如下图：
@@ -438,8 +438,8 @@ Matlab 需要定义一个空的 layout 元胞数组和两个 xaxis、yaxis 的�
 ![layout 参数用法](./5.png)
 
 </TabItem>
-<!-- 大tab分割线---- -->
-<!-- 大tab分割线---- -->
+{/* 大tab分割线---- */}
+{/* 大tab分割线---- */}
 <TabItem value="3" label="verb 参数用法">
 
 `verb` 参数用于配置图形数据的发送方式，可选项有 `replace`（替换数据）、`append`（向后追加数据）、`prepend`（向后追加数据）和 `update` 更新。使用 `verb` 参数时，需要注意：
@@ -449,7 +449,7 @@ Matlab 需要定义一个空的 layout 元胞数组和两个 xaxis、yaxis 的�
 :::
 
 <Tabs>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 <TabItem value="python" label="Python 内核用法示例">
 
 ```py showLineNumbers
@@ -487,7 +487,7 @@ if __name__ == '__main__':
 ```
 
 </TabItem>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 <TabItem value="matlab" label="Matlab 内核用法示例">
 
 ```matlab showLineNumbers
@@ -529,7 +529,7 @@ job.plot({t1},layout,'fig3','c')
 job.plot({t3},layout,'fig3','c','prepend'); % prepend：向前追加数据
 ```
 </TabItem>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 </Tabs>
 
 上述代码输出效果如下图：
@@ -537,7 +537,7 @@ job.plot({t3},layout,'fig3','c','prepend'); % prepend：向前追加数据
 ![verb 参数用法 =x900](./6.png)
 
 </TabItem>
-<!-- 大tab分割线---- -->
+{/* 大tab分割线---- */}
 </Tabs>
 
 
@@ -566,13 +566,13 @@ table 方法的定义为: `table(self, columns=[], title='', key=None, verb='rep
 |`data`|列表|列数据|
 
 <Tabs>
-<!-- 大tab分割线---- -->
+{/* 大tab分割线---- */}
 <TabItem value="1" label="columns 参数用法">
 
 columns 参数用于定义表格的列数据。
 
 <Tabs>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 <TabItem value="python" label="Python 内核用法示例">
 
 ```py showLineNumbers
@@ -599,7 +599,7 @@ if __name__ == '__main__':
 
 ```
 </TabItem>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 <TabItem value="matlab" label="Matlab 内核用法示例">
 
 ```matlab showLineNumbers
@@ -634,12 +634,12 @@ data 参数要求字符数组/字符串数组必须是 Python 的列表。
 :::
 
 </TabItem>
-<!-- 小tab分割线---- -->
+{/* 小tab分割线---- */}
 </Tabs>
 
 上述代码输出效果如下图：
 ![columns 参数用法 =x900](./8.png)
 
 </TabItem>
-<!-- 大tab分割线---- -->
+{/* 大tab分割线---- */}
 </Tabs>

@@ -76,10 +76,10 @@ import Parameters from './_parameters.md'
 
 <Parameters/>
 
-<!-- 
-## 附：修改及调试日志
+{/*
+ ## 附：修改及调试日志
 
 + 20260129
   + 初次发布
 
--->
+*/}

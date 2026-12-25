@@ -140,7 +140,7 @@ import TabItem from '@theme/TabItem';
 ![预览模式](preview-mode.png "预览模式")
 
 
-:::tip FuncStudio 函数使用详情
+:::tip[FuncStudio 函数使用详情]
 
 查看 [FuncStudio 函数工坊使用指南](../../../../30-funcstudio/10-user-guide/index.md)
 
@@ -159,11 +159,11 @@ import TabItem from '@theme/TabItem';
    
 - 可选中操作按钮元件，在右侧参数配置区上方点击向导图标进入向导界面。
 
-<!-- ![向导界面 =x400](./guide.png) -->
+{/* ![向导界面 =x400](./guide.png) */}
 
 - 点击**绑定资源**选择器，选项中会自动加载出所有函数资源和模型资源，选择需要进行实时仿真的 SimStudio 模型资源，并选择该模型的参数方案和计算方案；
 
-<!-- ![绑定资源 =x400](./binding-resources.png) -->
+{/* ![绑定资源 =x400](./binding-resources.png) */}
 
 - 选中模型资源后，可以选择按钮的类型;
 

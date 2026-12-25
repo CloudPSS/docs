@@ -141,8 +141,8 @@ import Parameters from './_parameters.md'
 
 <Parameters/>
 
-<!-- 
-## 附：修改及调试日志
+{/*
+ ## 附：修改及调试日志
  
 
 直驱风机01型-平均模型-标准模型-v2：
@@ -155,4 +155,4 @@ import Parameters from './_parameters.md'
   + 设置GSC、MSC变流器控制外环PI控制在电压穿越期间均被冻结
   + 完善模型布局与参数、变量的标准化命名
 
--->
+*/}

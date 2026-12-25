@@ -108,8 +108,8 @@ import Parameters from './_parameters.md'
 
 
 
-<!-- 
-## 附：修改及调试日志
+{/*
+ ## 附：修改及调试日志
 
 + 20250227-0228 参考PSCAD-PV_generic_example模型，基于CloudPSS平台光伏详细化模型，搭建光伏发电01型-快速详细-标准模型
 + 20250303 调试boost电路，替换boost电路、VSC电路为平台封装模块
@@ -150,4 +150,4 @@ import Parameters from './_parameters.md'
   + 设置直流侧电容初始电压为直流电压基准值
 + 20250807 新增变流器控制q轴外环PI参数
 
--->
+*/}

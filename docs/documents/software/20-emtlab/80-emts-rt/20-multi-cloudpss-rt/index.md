@@ -142,9 +142,9 @@ import TabItem from '@theme/TabItem';
 
 </TabItem>
 
-<!-- <TabItem value="case2" label="多台 CloudPSS-RT 互联的实时仿真">
+{/* <TabItem value="case2" label="多台 CloudPSS-RT 互联的实时仿真">
 
-</TabItem> -->
+</TabItem> */}
 </Tabs>
 
 

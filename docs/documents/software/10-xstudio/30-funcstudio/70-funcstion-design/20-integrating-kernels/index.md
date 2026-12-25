@@ -29,7 +29,7 @@ import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
 <Tabs>
-<!-- 分割线------ -->
+{/* 分割线------ */}
 <TabItem value="python" label="Python 内核">
 
 ####  1. 获取参数方案
@@ -97,7 +97,7 @@ if __name__ == '__main__':
 ```
 
 </TabItem>
-<!-- 分割线------ -->
+{/* 分割线------ */}
 <TabItem value="matlab" label="Matlab 内核">
 
 ####  1. 获取参数方案
