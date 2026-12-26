@@ -16,12 +16,12 @@ tags:
 import Tabs from '@theme/Tabs'
 import TabItem from '@theme/TabItem'
 
-电力系统零序电压保护指在大电流接地系统发生接地故障后，利用零序电压构成保护接地短路的继电保护装置。正常情况下，UA+UB+UC的向量和为0，当系统发生单相接地后，UA+UB+UC的向量和不再为0，这个不为0的值便是零序电压，通过检测该电压能够反映系统是否发生单相接地故障。
+电力系统零序电压保护指在大电流接地系统发生接地故障后，利用零序电压构成保护接地短路的继电保护装置。正常情况下，UA+UB+UC 的向量和为 0，当系统发生单相接地后，UA+UB+UC 的向量和不再为 0，这个不为 0 的值便是零序电压，通过检测该电压能够反映系统是否发生单相接地故障。
 
 
 ## 算例介绍
 该算例包含了 110kV 单电源系统、断路器状态监测、零序电压保护模块、故障设置模块、输出通道等，以下为各功能模块的详细介绍。
-其中，110kV 单电源系统、断路器状态监测、故障设置模块同[电力系统距离保护基础案例](docs/cases/10-emtlab/10-typical-cases/130-relay-protection-system/10-basic-protection-cases/10-distance-protection-case/index.md)中保持一致，不再赘述。
+其中，110kV 单电源系统、断路器状态监测、故障设置模块同 [电力系统距离保护基础案例](docs/cases/10-emtlab/10-typical-cases/130-relay-protection-system/10-basic-protection-cases/10-distance-protection-case/index.md) 中保持一致，不再赘述。
 
 ### 零序电压保护模块
 
@@ -54,7 +54,7 @@ import TabItem from '@theme/TabItem'
 
 ### 结果
 
-用户可在**故障设置**模块中通过设置交流传输线故障，故障线路选择为Line1，仿真电力系统零序电压保护动作特性。电力系统零序电压保护相关日志记录、动作信号、量测信息如下图所示。
+用户可在**故障设置**模块中通过设置交流传输线故障，故障线路选择为 Line1，仿真电力系统零序电压保护动作特性。电力系统零序电压保护相关日志记录、动作信号、量测信息如下图所示。
 
 
 - 日志记录

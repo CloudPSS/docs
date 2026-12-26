@@ -64,7 +64,7 @@ import TabItem from '@theme/TabItem';
 <TabItem value="case1" label="3 机 9 节点算例从给定断面开始仿真">
 本案例使用 IEEE 9 节点模板算例，介绍断面参数设置并演示从给定断面开始仿真。
 
-- 在SimStudio 工作台，点击新建电力系统仿真项目。  
+- 在 SimStudio 工作台，点击新建电力系统仿真项目。  
 
 ![新建电力系统仿真项目 =x190](./new-project.png)
 

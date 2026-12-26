@@ -69,7 +69,7 @@ if __name__ == '__main__':
     print('计算完成')
     iesplan_result = typical_runner.result
 ```
-使用 `iesplan_result.GetTypical()`、`iesplan_result.GetTypicalDayNum()` 方法分别获取所有典型日信息以及典型日的数量。通过 `iesplan_result.GetTypicalDayCurve(0,'电负荷')` 获取第一个典型日的电负荷曲线数据。参数 `0` 表示第一个典型日,`'电负荷'` 指定要获取的曲线类型。通过 `iesplan_result.GetTypicalMonthCurve(12,'电负荷')` 获取 12 月的典型日电负荷曲线数据。参数 `12` 表示12月,`'电负荷'` 指定要获取的曲线类型。
+使用 `iesplan_result.GetTypical()`、`iesplan_result.GetTypicalDayNum()` 方法分别获取所有典型日信息以及典型日的数量。通过 `iesplan_result.GetTypicalDayCurve(0,'电负荷')` 获取第一个典型日的电负荷曲线数据。参数 `0` 表示第一个典型日，`'电负荷'` 指定要获取的曲线类型。通过 `iesplan_result.GetTypicalMonthCurve(12,'电负荷')` 获取 12 月的典型日电负荷曲线数据。参数 `12` 表示 12 月，`'电负荷'` 指定要获取的曲线类型。
 ```python showLineNumbers
     # 综合能源典型场景的典型日曲线
     typical = iesplan_result.GetTypical()
@@ -100,10 +100,10 @@ if __name__ == '__main__':
 
 ## 常见问题
 
-**Q1:请求的数据不存在是什么原因呢？**  
-A1:请仔细检查您的系统中是否包含此数据，例如您的系统中元件没有绑定负荷数据，或者数据管理模块没有创建相应的数据卡，则会出现数据不存在的情况。此外，您还需要仔细核查索引是否超出范围以及请求的曲线类型标识符是否存在。  
-**Q2:如何获取不同类型的曲线数据,比如辐射强度或环境温度?**  
-A2:您可以将 `GetTypicalDayCurve()` 或 `GetTypicalMonthCurve()` 的第二个曲线类型参数更改为其他类型,如 `辐射强度` 或 `环境温度`。可用的曲线类型标识符请查阅 [CloudPSS API 文档](../../../70-api/40-result/index.md#ieslabtypicaldayresultgettypicaldaycurvedayid-datatype) 。   
+**Q1：请求的数据不存在是什么原因呢？**  
+A1：请仔细检查您的系统中是否包含此数据，例如您的系统中元件没有绑定负荷数据，或者数据管理模块没有创建相应的数据卡，则会出现数据不存在的情况。此外，您还需要仔细核查索引是否超出范围以及请求的曲线类型标识符是否存在。  
+**Q2：如何获取不同类型的曲线数据，比如辐射强度或环境温度？**  
+A2：您可以将 `GetTypicalDayCurve()` 或 `GetTypicalMonthCurve()` 的第二个曲线类型参数更改为其他类型，如 `辐射强度` 或 `环境温度`。可用的曲线类型标识符请查阅 [CloudPSS API 文档](../../../70-api/40-result/index.md#ieslabtypicaldayresultgettypicaldaycurvedayid-datatype)。   
 
 ## 完整代码
 ```python showLineNumbers

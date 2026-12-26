@@ -18,9 +18,9 @@ All changes will be overwritten by regeneration.
 | 启动时间 | `Startup_Time` | 实数 [s] | 启动时间 |
 | 风机台数 | `WT_Num` | 实数 | 风机台数 |
 | 连接电抗 | `Xtrans` | 实数 [Ω] | 连接电抗 |
-| Udc比例控制系数 | `Kp_udc` | 实数 | 直流电压比例控制系数 |
-| Udc积分控制系数 | `Ki_udc` | 实数 [s] | 直流电压积分控制系数 |
-| 低穿判断起始时间 | `LVRT_Startup` | 实数 [s] | 低穿判断起始时间。禁用低穿时可填99999 |
+| Udc 比例控制系数 | `Kp_udc` | 实数 | 直流电压比例控制系数 |
+| Udc 积分控制系数 | `Ki_udc` | 实数 [s] | 直流电压积分控制系数 |
+| 低穿判断起始时间 | `LVRT_Startup` | 实数 [s] | 低穿判断起始时间。禁用低穿时可填 99999 |
 
 #### Power Flow Data
 

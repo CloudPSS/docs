@@ -17,7 +17,7 @@ tags:
 
 ## 使用方法说明
 **暂时工频过电压**标准模型的适用范围：  
-   + 建议步长：50 μs  
+   + 建议步长：50μs  
 
 ## 算例介绍
 CSEE-PFO 算例是一个 HVDC 送端系统，取自中国某区域电网的 HVDC 送端。主电网有 10 个 500kV 节点，模型还包括 58 个低电压水平的节点，描述了所有电力设备的连接细节，系统拓扑如下图所示。
@@ -47,13 +47,13 @@ CloudPSS 上该算例的系统拓扑如下图所示。
 
 | 类型  | 数目 | > | 备注|
 |:------: |:----: |:----------:|:----------:|
-| 交流线路     |  26 | 500 kV  | 12  |
-| ^     |  ^ | 220 kV  | 14  |
+| 交流线路     |  26 | 500kV  | 12  |
+| ^     |  ^ | 220kV  | 14  |
 | 两绕组变压器  | 37 | 750MVA   |  7  |
 | ^  | ^ | 360MVA   |  6  |
 | ^  | ^ | 300MVA   |  14 |
 | ^  | ^ | 240MVA   |  8  |
-| 三绕组变压器  | 11  | 1000 /1000 / 360 MVA |11 |
+| 三绕组变压器  | 11  | 1000 /1000 / 360MVA |11 |
 | 直流线路     |  1   | 额定电压/ kV  | ±500   |
 | ^     |  ^   | 额定功率/MW  | 3700  |
 
@@ -86,9 +86,9 @@ CloudPSS 上该算例的系统拓扑如下图所示。
 
 **新能源与直流模型说明**
 
-系统中共有 8 组直驱风机机组，6 组光伏机组，1 回直流。算例中的直驱风机风场采用 [直驱风机01型-标准封装模型](../../20-wind-power-system/30-wtg_pmsg_f/10-wtg_pmsg_01-avm-stdm-v2/index.md)，双馈风机风场采用 [双馈风机01型-标准封装模型](../../20-wind-power-system/40-wtg_dfig_f/10-wtg_dfig_01-avm-stdm-v1/index.md)，光伏机组采用 [光伏发电01型-标准封装模型](../../30-photovoltaic-power-system/30-pvs_f/10-pvs_01-avm-stdm-v1/index.md)，每一回直流由 2 个 [LCC直流（单极）](../../../../../documents/software/20-emtlab/110-component-library/30-dc-modules/10-dc-electrical-modules/20-DCLine_sp/index.md) 模型构成。
+系统中共有 8 组直驱风机机组，6 组光伏机组，1 回直流。算例中的直驱风机风场采用 [直驱风机 01 型-标准封装模型](../../20-wind-power-system/30-wtg_pmsg_f/10-wtg_pmsg_01-avm-stdm-v2/index.md)，双馈风机风场采用 [双馈风机 01 型-标准封装模型](../../20-wind-power-system/40-wtg_dfig_f/10-wtg_dfig_01-avm-stdm-v1/index.md)，光伏机组采用 [光伏发电 01 型-标准封装模型](../../30-photovoltaic-power-system/30-pvs_f/10-pvs_01-avm-stdm-v1/index.md)，每一回直流由 2 个 [LCC 直流（单极）](../../../../../documents/software/20-emtlab/110-component-library/30-dc-modules/10-dc-electrical-modules/20-DCLine_sp/index.md) 模型构成。
 
-需要进行说明的是，在当前版本（2025年08月26日）的 CSEE-PFO 标准算例中，新能源模型的直流侧电容参数过大（直驱风机的直流侧电容为 10E8 F，光伏电站的直流侧电容为 10E8 mF），在算例转换和对比时已将该参数分别修改为 0.15 F 和 0.0039 F。
+需要进行说明的是，在当前版本（2025 年 08 月 26 日）的 CSEE-PFO 标准算例中，新能源模型的直流侧电容参数过大（直驱风机的直流侧电容为 10E8F，光伏电站的直流侧电容为 10E8mF），在算例转换和对比时已将该参数分别修改为 0.15F 和 0.0039F。
 
 ![直驱风机模型参数](./bpa_pmsg_parameters.png "直驱风机模型参数")
 
@@ -102,14 +102,14 @@ CloudPSS 上该算例的系统拓扑如下图所示。
 
 ![母线电压曲线_CloudPSS](./cloudpss_temporary_pfo.png "母线电压曲线_CloudPSS")
 
-在 BPA 中 CSEE-PFO 故障后暂时PFO场景的仿真结果如下图所示。通过对比可以看出，CloudPSS 中的 CSEE-PFO 算例在准确刻画新型电力系统的电磁暂态过程的同时，可以具备与机电暂态一致的特性。
+在 BPA 中 CSEE-PFO 故障后暂时 PFO 场景的仿真结果如下图所示。通过对比可以看出，CloudPSS 中的 CSEE-PFO 算例在准确刻画新型电力系统的电磁暂态过程的同时，可以具备与机电暂态一致的特性。
 
 ![母线电压曲线_BPA](./bpa_temporary_pfo.png "母线电压曲线_BPA")
 
 由于新能源机组（直驱风机、双馈风机、光伏电站）的建模差异，以及电磁暂态仿真（CloudPSS）与机电暂态仿真（BPA）在算法层面的本质区别，标准算例的仿真结果存在合理偏差。
 
 ## 算例地址
-点击打开算例地址：[**CSEE标准算例-暂时工频过电压**](https://cloudpss.net/model/open-cloudpss/CSEE_PFO_Temporary-v1b1)  
+点击打开算例地址：[**CSEE 标准算例-暂时工频过电压**](https://cloudpss.net/model/open-cloudpss/CSEE_PFO_Temporary-v1b1)  
 原始算例下载链接：[**中国电机工程学会新型电力系统标准算例**](https://www.csee.org.cn//portal/qtxx/20240921/33256.html)
 
 [^CSEE-PFO]:H. Sun, B. Zhao, S. Xu, T. Lan, Z. Li and P. Wu, "Test Models for Stability/Security Studies of AC-DC Hybrid Power Systems With High Penetration of Renewables," IEEE Transactions on Power Systems, vol. 40, no. 1, pp. 957-969, Jan. 2025

@@ -28,23 +28,23 @@ Equivalent Circuit Data
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | \[Rs\] Stator Resistance | `Rs` | 实数 [p\.u\.] | 定子电阻 |
-| \[Xqy\] Q\-Axis Synch\. Reactance | `Xqy` | 实数 [p\.u\.] | q轴同步电抗 |
-| \[Xdy\] D\-Axis Synch\. Reactance | `Xdy` | 实数 [p\.u\.] | d轴同步电抗 |
-| \[X0y\] 0\-Axis Synch\. Reactance | `X0y` | 实数 [p\.u\.] | 0轴同步电抗 |
-| \[Xdm1\] D\-Axis Mutual Resistance 1 | `Xdm1` | 实数 [p\.u\.] | D轴定子绕组互抗（相隔1个或3个绕组） |
-| \[Xdm1\] 0\-Axis Mutual Resistance 1 | `X0m1` | 实数 [p\.u\.] | 0轴定子绕组互抗（相隔1个或3个绕组） |
-| \[Xqdm1\] D\- To Q\-Axis Mutual Resistance 1 | `Xqdm1` | 实数 [p\.u\.] | D-Q轴间定子绕组互抗（相隔1个或3个绕组） |
-| \[Xdm2\] D\-Axis Mutual Resistance 2 | `Xdm2` | 实数 [p\.u\.] | D轴定子绕组互抗（相隔2个绕组） |
-| \[Xdm2\] 0\-Axis Mutual Resistance 2 | `X0m2` | 实数 [p\.u\.] | 0轴定子绕组互抗（相隔2个绕组） |
-| \[Xqdm2\] D\- To Q\-Axis Mutual Resistance 2 | `Xqdm2` | 实数 [p\.u\.] | D-Q轴间定子绕组互抗（相隔2个绕组） |
-| \[Rfd\] Field Resistance | `Rfd` | 实数 [p\.u\.] | d轴励磁绕组电阻 |
-| \[Xlfd\] Field Leakage Reactance | `Xlfd` | 实数 [p\.u\.] | d轴励磁绕组漏电抗 |
-| \[Rkd\] D\-Axis Damper Resistance | `Rkd` | 实数 [p\.u\.] | d轴阻尼D绕组电阻 |
-| \[Xlkd\] D\-Axis Damper Leakage Reactance | `Xlkd` | 实数 [p\.u\.] | d轴阻尼D绕组漏电抗 |
-| \[Rkq1\] Q\-Axis Damper No\. 1 Resistance | `Rkqg` | 实数 [p\.u\.] | q轴阻尼绕组1电阻（g绕组） |
-| \[Xlkq1\] Q\-Axis Damper No\. 1 Leakage Reactance | `Xlkqg` | 实数 [p\.u\.] | q轴阻尼绕组1漏电抗（g绕组） |
-| \[Rkq2\] Q\-Axis Damper No\. 2 Resistance | `RkqQ` | 实数 [p\.u\.] | q轴阻尼绕组2电阻（Q绕组） |
-| \[Xlkq2\] Q\-Axis Damper No\. 2 Leakage Reactance | `XlkqQ` | 实数 [p\.u\.] | q轴阻尼绕组2漏电抗（Q绕组） |
+| \[Xqy\] Q\-Axis Synch\. Reactance | `Xqy` | 实数 [p\.u\.] | q 轴同步电抗 |
+| \[Xdy\] D\-Axis Synch\. Reactance | `Xdy` | 实数 [p\.u\.] | d 轴同步电抗 |
+| \[X0y\] 0\-Axis Synch\. Reactance | `X0y` | 实数 [p\.u\.] | 0 轴同步电抗 |
+| \[Xdm1\] D\-Axis Mutual Resistance 1 | `Xdm1` | 实数 [p\.u\.] | D 轴定子绕组互抗（相隔 1 个或 3 个绕组） |
+| \[Xdm1\] 0\-Axis Mutual Resistance 1 | `X0m1` | 实数 [p\.u\.] | 0 轴定子绕组互抗（相隔 1 个或 3 个绕组） |
+| \[Xqdm1\] D\- To Q\-Axis Mutual Resistance 1 | `Xqdm1` | 实数 [p\.u\.] | D-Q 轴间定子绕组互抗（相隔 1 个或 3 个绕组） |
+| \[Xdm2\] D\-Axis Mutual Resistance 2 | `Xdm2` | 实数 [p\.u\.] | D 轴定子绕组互抗（相隔 2 个绕组） |
+| \[Xdm2\] 0\-Axis Mutual Resistance 2 | `X0m2` | 实数 [p\.u\.] | 0 轴定子绕组互抗（相隔 2 个绕组） |
+| \[Xqdm2\] D\- To Q\-Axis Mutual Resistance 2 | `Xqdm2` | 实数 [p\.u\.] | D-Q 轴间定子绕组互抗（相隔 2 个绕组） |
+| \[Rfd\] Field Resistance | `Rfd` | 实数 [p\.u\.] | d 轴励磁绕组电阻 |
+| \[Xlfd\] Field Leakage Reactance | `Xlfd` | 实数 [p\.u\.] | d 轴励磁绕组漏电抗 |
+| \[Rkd\] D\-Axis Damper Resistance | `Rkd` | 实数 [p\.u\.] | d 轴阻尼 D 绕组电阻 |
+| \[Xlkd\] D\-Axis Damper Leakage Reactance | `Xlkd` | 实数 [p\.u\.] | d 轴阻尼 D 绕组漏电抗 |
+| \[Rkq1\] Q\-Axis Damper No\. 1 Resistance | `Rkqg` | 实数 [p\.u\.] | q 轴阻尼绕组 1 电阻（g 绕组） |
+| \[Xlkq1\] Q\-Axis Damper No\. 1 Leakage Reactance | `Xlkqg` | 实数 [p\.u\.] | q 轴阻尼绕组 1 漏电抗（g 绕组） |
+| \[Rkq2\] Q\-Axis Damper No\. 2 Resistance | `RkqQ` | 实数 [p\.u\.] | q 轴阻尼绕组 2 电阻（Q 绕组） |
+| \[Xlkq2\] Q\-Axis Damper No\. 2 Leakage Reactance | `XlkqQ` | 实数 [p\.u\.] | q 轴阻尼绕组 2 漏电抗（Q 绕组） |
 
 #### Experimental Data
 
@@ -87,12 +87,12 @@ Monitoring
 |:------ |:---- |:-----------:|:---- |
 | Source to Machine Signal | `s2m_o` | 虚拟引脚（输出） | 电压源-电机切换信号 |
 | Rotor Unlocking Signal | `l2n_o` | 虚拟引脚（输出） | 转子方程解锁信号 |
-| Initial Open\-Circuit Voltage \(Ef\) \[p\.u\.\] | `Ef0_o` | 虚拟引脚（输出） | 稳态开路电势Ef0量测信号 |
-| Initial Mechanical Torque \[p\.u\.\] | `Tm0_o` | 虚拟引脚（输出） | 稳态机械转矩Tm0量测信号 |
+| Initial Open\-Circuit Voltage \(Ef\) \[p\.u\.\] | `Ef0_o` | 虚拟引脚（输出） | 稳态开路电势 Ef0 量测信号 |
+| Initial Mechanical Torque \[p\.u\.\] | `Tm0_o` | 虚拟引脚（输出） | 稳态机械转矩 Tm0 量测信号 |
 | Rotor Speed \[p\.u\.\] | `wr_o` | 虚拟引脚（输出） | 转速量测信号 |
 | Rotor Angle \[Rad\] | `theta_o` | 虚拟引脚（输出） | 转子角量测信号 |
-| Load Angle \(Q\-axis Leads Va\)\[Rad\] | `loadangle_o` | 虚拟引脚（输出） | Q轴与端电压相量夹角 |
-| Load Angle \(Q\-axis Leads ωₛ\*t\)\[Rad\] | `loadangle_so` | 虚拟引脚（输出） | Q轴与同步旋转坐标系夹角 |
+| Load Angle \(Q\-axis Leads Va\)\[Rad\] | `loadangle_o` | 虚拟引脚（输出） | Q 轴与端电压相量夹角 |
+| Load Angle \(Q\-axis Leads ωₛ\*t\)\[Rad\] | `loadangle_so` | 虚拟引脚（输出） | Q 轴与同步旋转坐标系夹角 |
 | Terminal RMS Voltage \[p\.u\.\] | `VT_o` | 虚拟引脚（输出） | 定子端电压有效值量测信号 |
 | Terminal RMS Current \[p\.u\.\] | `IT_o` | 虚拟引脚（输出） | 定子端电流有效值量测信号 |
 | Terminal Active Power \[MW\] | `PT_o` | 虚拟引脚（输出） | 定子端输出有功功率信号 |

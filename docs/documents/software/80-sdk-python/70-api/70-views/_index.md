@@ -34,7 +34,7 @@ view.modify(data, model)
 ### `view.getMessagesByKey(key)`
 
 - 实例方法
-- `key`: [String][String] 消息key
+- `key`: [String][String] 消息 key
 - Returns: [List][List] 对应 key 的数据数组
 
 获取指定 key 的消息数据。
@@ -228,7 +228,7 @@ emtview.saveSnapshot(0, log='保存断面成功')
 - `snapshotNumber`: [Number][Number] 断面序号
 - `log` [String][String] 加载断面成功的日志
 
-通过事件链接口加载断面 （未最终确定，后续版本进行修改）。
+通过事件链接口加载断面（未最终确定，后续版本进行修改）。
 
 ```python showLineNumbers
 emtview.loadSnapshot(0, log='加载断面成功')
@@ -241,7 +241,7 @@ emtview.loadSnapshot(0, log='加载断面成功')
 - `eventTime`: [Number][Number] 事件时间，默认为 -1
 - `eventTimeType`: [Number][Number] 事件时间类型，默认为 1
 
-通过事件链接口修改元件数据 （未最终确定，后续版本进行修改）。
+通过事件链接口修改元件数据（未最终确定，后续版本进行修改）。
 
 ```python showLineNumbers
 emtview.control(controlParam, eventTime='-1', eventTimeType='1')
@@ -254,7 +254,7 @@ emtview.control(controlParam, eventTime='-1', eventTimeType='1')
 - `eventTime`: [Number][Number] 事件时间，默认为 -1
 - `eventTimeType`: [Number][Number] 事件时间类型，默认为 1
 
-通过事件链接口停止仿真 （未最终确定，后续版本进行修改）
+通过事件链接口停止仿真（未最终确定，后续版本进行修改）
 
 ```python showLineNumbers
 emtview.monitor(monitorParam,eventTime='-1',eventTimeType='1')
@@ -324,7 +324,7 @@ iesview.getPlotData('/AbsorptionChiller_4', '压力(MPa)', traceName='all', inde
 
 - 实例方法
 - `index`: [Number][Number] 代表第 index 个桑基图数据
-- Returns: [List][List] 返回第 index个桑基图数据
+- Returns: [List][List] 返回第 index 个桑基图数据
 
 获取第 index 个桑基图数据。
 
@@ -377,7 +377,7 @@ ieslabTypicalDayView.GetTypicalDayNum()
 - `dayID`: [Number][Number] 典型日 ID，数值位于 0 ~ 典型日数量 之间
 - Returns: [Dict][Dict] 返回 dayID 对应典型日的基础信息，包括典型日所代表的日期范围、典型日的名称等
 
-获取dayID对应典型日的基础信息。
+获取 dayID 对应典型日的基础信息。
 
 ```python showLineNumbers
 ieslabTypicalDayView.GetTypicalDayInfo(0)

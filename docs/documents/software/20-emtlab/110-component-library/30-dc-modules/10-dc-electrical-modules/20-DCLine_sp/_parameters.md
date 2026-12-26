@@ -66,14 +66,14 @@ All changes will be overwritten by regeneration.
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | Bus Type \(INV\) | `BusTypeINV` | 选择 | 节点类型 |
-| Injected Active Power \(INV\) | `pf_PINV` | 实数 [MW] | 节点注入有功功率 (INV) |
-| Injected Reactive Power \(INV\) | `pf_QINV` | 实数 [MVar] | 节点注入无功功率 (INV) |
-| Bus Voltage Magnitude \(INV\) | `pf_VINV` | 实数 [p\.u\.] | 母线电压幅值 (INV) |
-| Bus Voltage Angle \(INV\) | `pf_ThetaINV` | 实数 [Deg] | 母线电压相位 (INV) |
-| Lower Voltage Limit \(INV\) | `pf_VminINV` | 实数 [p\.u\.] | 母线电压下限 (INV) |
-| Upper Voltage Limit \(INV\) | `pf_VmaxINV` | 实数 [p\.u\.] | 母线电压上限 (INV) |
-| Lower Reactive Power Limit \(INV\) | `pf_QminINV` | 实数 [MVar] | 无功功率下限 (INV) |
-| Upper Reactive Power Limit \(INV\) | `pf_QmaxINV` | 实数 [MVar] | 无功功率上限 (INV) |
+| Injected Active Power \(INV\) | `pf_PINV` | 实数 [MW] | 节点注入有功功率（INV） |
+| Injected Reactive Power \(INV\) | `pf_QINV` | 实数 [MVar] | 节点注入无功功率（INV） |
+| Bus Voltage Magnitude \(INV\) | `pf_VINV` | 实数 [p\.u\.] | 母线电压幅值（INV） |
+| Bus Voltage Angle \(INV\) | `pf_ThetaINV` | 实数 [Deg] | 母线电压相位（INV） |
+| Lower Voltage Limit \(INV\) | `pf_VminINV` | 实数 [p\.u\.] | 母线电压下限（INV） |
+| Upper Voltage Limit \(INV\) | `pf_VmaxINV` | 实数 [p\.u\.] | 母线电压上限（INV） |
+| Lower Reactive Power Limit \(INV\) | `pf_QminINV` | 实数 [MVar] | 无功功率下限（INV） |
+| Upper Reactive Power Limit \(INV\) | `pf_QmaxINV` | 实数 [MVar] | 无功功率上限（INV） |
 
 #### 逆变侧潮流设置数据（低端）
 
@@ -82,14 +82,14 @@ All changes will be overwritten by regeneration.
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | Bus Type \(INV 2\) | `BusTypeINV2` | 选择 | 节点类型低端 |
-| Injected Active Power \(INV2\) | `pf_PINV2` | 实数 [MW] | 节点注入有功功率 (INV低端) |
-| Injected Reactive Power \(INV2\) | `pf_QINV2` | 实数 [MVar] | 节点注入无功功率 (INV低端) |
-| Bus Voltage Magnitude \(INV 2\) | `pf_VINV2` | 实数 [p\.u\.] | 母线电压幅值 (INV低端) |
-| Bus Voltage Angle \(INV 2\) | `pf_ThetaINV2` | 实数 [Deg] | 母线电压相位 (INV低端) |
-| Lower Voltage Limit \(INV 2\) | `pf_VminINV2` | 实数 [p\.u\.] | 母线电压下限 (INV低端) |
-| Upper Voltage Limit \(INV 2\) | `pf_VmaxINV2` | 实数 [p\.u\.] | 母线电压上限 (INV低端) |
-| Lower Reactive Power Limit \(INV 2\) | `pf_QminINV2` | 实数 [MVar] | 无功功率下限 (INV低端) |
-| Upper Reactive Power Limit \(INV 2\) | `pf_QmaxINV2` | 实数 [MVar] | 无功功率上限 (INV低端) |
+| Injected Active Power \(INV2\) | `pf_PINV2` | 实数 [MW] | 节点注入有功功率（INV 低端） |
+| Injected Reactive Power \(INV2\) | `pf_QINV2` | 实数 [MVar] | 节点注入无功功率（INV 低端） |
+| Bus Voltage Magnitude \(INV 2\) | `pf_VINV2` | 实数 [p\.u\.] | 母线电压幅值（INV 低端） |
+| Bus Voltage Angle \(INV 2\) | `pf_ThetaINV2` | 实数 [Deg] | 母线电压相位（INV 低端） |
+| Lower Voltage Limit \(INV 2\) | `pf_VminINV2` | 实数 [p\.u\.] | 母线电压下限（INV 低端） |
+| Upper Voltage Limit \(INV 2\) | `pf_VmaxINV2` | 实数 [p\.u\.] | 母线电压上限（INV 低端） |
+| Lower Reactive Power Limit \(INV 2\) | `pf_QminINV2` | 实数 [MVar] | 无功功率下限（INV 低端） |
+| Upper Reactive Power Limit \(INV 2\) | `pf_QmaxINV2` | 实数 [MVar] | 无功功率上限（INV 低端） |
 
 #### 整流站参数
 
@@ -98,8 +98,8 @@ All changes will be overwritten by regeneration.
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | Bridge Number of the REC\-side | `Nbi` | 实数 | 整流侧每极换流阀桥数 |
-| Winding 1\# Rated Voltage of the REC\-side Transformer | `Vhi` | 实数 [kV] | 整流侧变压器绕组1#额定电压 |
-| Winding 2\# Rated Voltage of the REC\-side Transformer | `Vli` | 实数 [kV] | 整流侧变压器绕组2#额定电压 |
+| Winding 1\# Rated Voltage of the REC\-side Transformer | `Vhi` | 实数 [kV] | 整流侧变压器绕组 1#额定电压 |
+| Winding 2\# Rated Voltage of the REC\-side Transformer | `Vli` | 实数 [kV] | 整流侧变压器绕组 2#额定电压 |
 | Compensation Capacitor Capacity of the REC\-side | `Qci` | 实数 [Mvar] | 整流侧补偿电容器容量 |
 | Single Pole Rated Power of the REC\-side Transformer | `Sti` | 实数 [MVA] | 整流侧换流变压器单极容量 |
 | Copper Loss of the  REC\-side Transformer | `Rki` | 实数 [Ω] | 整流侧换流变压器铜耗 |
@@ -118,8 +118,8 @@ All changes will be overwritten by regeneration.
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | Bridge Number of the INV\-side | `Nbj` | 实数 | 逆变侧每极换流阀桥数 |
-| Winding 1\# Rated Voltage of the INV\-side Transformer | `Vhj` | 实数 [kV] | 逆变侧变压器绕组1#额定电压 |
-| Winding 2\# Rated Voltage of the INV\-side Transformer | `Vlj` | 实数 [kV] | 逆变侧变压器绕组2#额定电压 |
+| Winding 1\# Rated Voltage of the INV\-side Transformer | `Vhj` | 实数 [kV] | 逆变侧变压器绕组 1#额定电压 |
+| Winding 2\# Rated Voltage of the INV\-side Transformer | `Vlj` | 实数 [kV] | 逆变侧变压器绕组 2#额定电压 |
 | Compensation Capacitor Capacity of the INV\-side | `Qcj` | 实数 [Mvar] | 逆变侧补偿电容器容量 |
 | Single Pole Rated Power of the INV\-side Transformer | `Stj` | 实数 [MVA] | 逆变侧换流变压器单极容量 |
 | Copper Loss of the  INV\-side Transformer | `Rkj` | 实数 [Ω] | 逆变侧换流变压器铜耗 |
@@ -138,8 +138,8 @@ All changes will be overwritten by regeneration.
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | Bridge Number of the INV\-side \(low\) | `Nbj2` | 实数 | 逆变侧低端每极换流阀桥数 |
-| Winding 1\# Rated Voltage of the INV\(low\)\-side Transformer | `Vhj2` | 实数 [kV] | 逆变侧低端变压器绕组1#额定电压 |
-| Winding 2\# Rated Voltage of the INV\(low\)\-side Transformer | `Vlj2` | 实数 [kV] | 逆变侧低端变压器绕组2#额定电压 |
+| Winding 1\# Rated Voltage of the INV\(low\)\-side Transformer | `Vhj2` | 实数 [kV] | 逆变侧低端变压器绕组 1#额定电压 |
+| Winding 2\# Rated Voltage of the INV\(low\)\-side Transformer | `Vlj2` | 实数 [kV] | 逆变侧低端变压器绕组 2#额定电压 |
 | Compensation Capacitor Capacity of the INV\(low\)\-side | `Qcj2` | 实数 [Mvar] | 逆变侧低端补偿电容器容量 |
 | Single Pole Rated Power of the INV\(low\)\-side Transformer | `Stj2` | 实数 [MVA] | 逆变侧低端换流变压器单极容量 |
 | Copper Loss of the  INV\(low\)\-side Transformer | `Rkj2` | 实数 [Ω] | 逆变侧低端换流变压器铜耗 |

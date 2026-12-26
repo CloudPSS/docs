@@ -28,13 +28,13 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 标签样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 文字颜色 | `style/--spectrum-alias-label-text-color` |  | 选择文字颜色 | 颜色选择器 | 点击文字颜色，弹出颜色选择器自定义颜色 |
 
 ### 样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 类型 | `variant` |  | 选择样式类型 | 选择 | 样式类型：标准、填充、刻度、斜坡 |
 | 刻度大小 | `tickStep` |  | 输入刻度大小 | 常量 | 刻度大小，默认为 10 |
@@ -43,7 +43,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 文字样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 文字字体 | `style/font-family` |  | 选择文字字体 | 选择 | 文字字体样式，字体类型包括：默认、宋体、黑体、楷体、微软雅黑、Georgia、Palatino Linotype、Times New Roman、Arial、Arial Black、Verdana、Courier New、Trebuchet MS |
 | 文字间距 | `style/letter-spacing` | px  | 输入文字间距 | 常量 | 显示文字间距 |
@@ -51,7 +51,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 内容
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 标签 | `innerText` |  | 输入内容标签 | 常量 | 滑块控件文字标签 |
 | 禁用 | `disabled` |  | 禁用开关 | 开关 | 禁用选择**开**或者**关**，开启后控件禁止点击和交互，默认为**关** |
@@ -62,7 +62,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 事件
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 输入 | `@input` |  | 输入时触发事件 | 函数 | 采用输入方式触发，只要控件内容发生变化，控件的值就会实时更新  |
 | 更改 | `@change` |  | 输入结束时触发事件 | 函数 | 采用更新方式触发，失去焦点后控件的值才会更新 |
@@ -155,7 +155,7 @@ import TabItem from '@theme/TabItem';
 
 {/* 滑块控件除了可以作为 FuncStudio 函数资源的输入输出控件外，也能作为 EMTLab 中实时电磁暂态仿真任务的输入输出控件，用于控制虚拟输入端口的值和接收虚拟输出端口的值。 */}
 
-1. 在资源标签页内添加需要进行实时仿真的 SimStudio 模型资源，具体的模型资源添加方法参见[资源标签页](../../../40-workbench/20-function-zone/20-asset-tab/index.md)。
+1. 在资源标签页内添加需要进行实时仿真的 SimStudio 模型资源，具体的模型资源添加方法参见 [资源标签页](../../../40-workbench/20-function-zone/20-asset-tab/index.md)。
 
 2. 可通过向导功能进行**实时仿真输入**参数的设置：
    
@@ -188,7 +188,7 @@ import TabItem from '@theme/TabItem';
 
 ![将输出信号的向导配置通过表达式写入滑块控件的属性输入框](./param-list1.png) */}
 
-具体的操作流程参见[实时仿真案例](../../../70-case-study/50-emt-rt-apps/index.md)。
+具体的操作流程参见 [实时仿真案例](../../../70-case-study/50-emt-rt-apps/index.md)。
 
   {/* ![向导界面 =x600](./guide.png) */}
 

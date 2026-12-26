@@ -17,7 +17,7 @@ Configuration
 | Rated Stator Voltage \(L\-L, RMS\) | `V` | 实数 [kV] | 额定线电压有效值<br/>绕线式感应电机额定线电压有效值 |
 | Base Operation Frequency | `freq` | 实数 [Hz] | 额定频率<br/>绕线式感应电机额定频率 |
 | Stator / Rotor Turns Ratio | `TurnRatio` | 实数 | 定/转子绕组匝数比（变比）<br/>绕线式感应电机定/转子绕组匝数比（变比） |
-| Is Stator Neutral Grounded? | `Neut` | 选择 | 定子中性点是否接地？<br/>选择yes代表中性点直接接地，选择no将引出中性点引脚。 |
+| Is Stator Neutral Grounded? | `Neut` | 选择 | 定子中性点是否接地？<br/>选择 yes 代表中性点直接接地，选择 no 将引出中性点引脚。 |
 | Model Type | `Model` | 选择 | 选择转子端口种类<br/>选择转子端口为电气端口或控制端口。 |
 | Constant Conductance Matrix | `ConstGMat` | 布尔 | 是否选用恒等效导纳矩阵的模型。仅在选用电气转子引脚模型时可选。 |
 | Parameter Format | `ParamType` | 选择 | 参数输入类型<br/>可选择有名值输入模式或标幺值输入模式。 |
@@ -52,7 +52,7 @@ Rotor Equation
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| Inertia Constant | `Tj` | 实数 [s] | 发电机转子惯性时间常数<br/>此处应填写惯性时间常数 $T_J=2H$，其中$H$为惯性常数（北美和欧洲参数形式） |
+| Inertia Constant | `Tj` | 实数 [s] | 发电机转子惯性时间常数<br/>此处应填写惯性时间常数 $T_J=2H$，其中 $H$ 为惯性常数（北美和欧洲参数形式） |
 | Mechanical Damping | `Dm` | 实数 [p\.u\.] | 机械阻尼时间常数 |
 | Initial Rotor Speed | `InitW` | 实数 [p\.u\.] | 电机初始转速 |
 

@@ -76,16 +76,16 @@ job.log(c,'info','false','log-1') %利用 SDK 提供的 log 方法向 FuncStudio
 
 能够使用当前启动的 Matlab 实例运行由执行器下发的任务，来消除每次下发任务后需要重新启动 Matlab 的耗时，并具备断点调试功能。
 
-具体的，打开 Matlab ，在命令窗口内运行 `matlab.engine.shareEngine` 命令，就可以将当前打开的 Matlab 配置为执行脚本文件的实例。
+具体的，打开 Matlab，在命令窗口内运行 `matlab.engine.shareEngine` 命令，就可以将当前打开的 Matlab 配置为执行脚本文件的实例。
 
 接着可以通过运行 `matlab.engine.isEngineShared` 命令，来查看当前 Matlab 实例是否已经共享，
 
-![Matlab实例](./4.png)
+![Matlab 实例](./4.png)
 
 最后，将打开的 Matlab 的工作目录切换到 product.m 文件所在目录。
 
 :::tip
-- 需要注意的是，在运行 `matlab.engine.shareEngine` 后，即使我们关闭了当前的 Matlab 实例，也可以在执行器内调用这个matlab实例执行计算内核；
+- 需要注意的是，在运行 `matlab.engine.shareEngine` 后，即使我们关闭了当前的 Matlab 实例，也可以在执行器内调用这个 matlab 实例执行计算内核；
 
 - 关闭 Matlab 后会增加一段启动 Matlab 的时间，因此实际操作中不建议关闭 Matlab。
 :::
@@ -98,7 +98,7 @@ job.log(c,'info','false','log-1') %利用 SDK 提供的 log 方法向 FuncStudio
 
 ![添加方案](./5.png)
 
-通过修改参数，对函数内核进行调试执行，可以点击`···`号查看更多的调试信息（提示/报错），调试执行只在 FuncStudio 本地执行器里有，网页版没有。
+通过修改参数，对函数内核进行调试执行，可以点击 `···` 号查看更多的调试信息（提示/报错），调试执行只在 FuncStudio 本地执行器里有，网页版没有。
 
 ![调试执行](./6.png)
 

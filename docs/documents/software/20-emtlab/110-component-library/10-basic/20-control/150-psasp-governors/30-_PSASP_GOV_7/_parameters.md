@@ -6,9 +6,9 @@ All changes will be overwritten by regeneration.
 
 <slot class="model-parameters">
 
-#### 调节系统模型4（GM）
+#### 调节系统模型 4（GM）
 
-调节系统模型4（GM）
+调节系统模型 4（GM）
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
@@ -16,14 +16,14 @@ All changes will be overwritten by regeneration.
 | TR | `GM_TR` | 实数 [s] | 频率测量环节时间常数（秒） |
 | \-DB1 | `GM_DB1_` | 实数 [p\.u\.] | 转速调节死区（负方向，相对于额定频率的标么值） |
 | DB1 | `GM_DB1` | 实数 [p\.u\.] | 转速调节死区（正方向，相对于额定频率的标么值） |
-| Kp | `GM_Kp` | 实数 [p\.u\.] | PID比例环节放大倍数 |
-| Kd | `GM_Kd` | 实数 [p\.u\.] | PID微分环节放大倍数 |
-| Ki | `GM_Ki` | 实数 [p\.u\.] | PID积分环节放大倍数 |
-| Td | `GM_Td` | 实数 [s] | PID微分环节时间常数（秒） |
-| INTG\_MAX | `GM_INTG_MAX` | 实数 [p\.u\.] | PID积分环节限幅上限INTG_MAX |
-| INTG\_MIN | `GM_INTG_MIN` | 实数 [p\.u\.] | PID积分环节限幅下限INTG_MIN |
+| Kp | `GM_Kp` | 实数 [p\.u\.] | PID 比例环节放大倍数 |
+| Kd | `GM_Kd` | 实数 [p\.u\.] | PID 微分环节放大倍数 |
+| Ki | `GM_Ki` | 实数 [p\.u\.] | PID 积分环节放大倍数 |
+| Td | `GM_Td` | 实数 [s] | PID 微分环节时间常数（秒） |
+| INTG\_MAX | `GM_INTG_MAX` | 实数 [p\.u\.] | PID 积分环节限幅上限 INTG_MAX |
+| INTG\_MIN | `GM_INTG_MIN` | 实数 [p\.u\.] | PID 积分环节限幅下限 INTG_MIN |
 | PID\_MAX | `GM_PID_MAX` | 实数 [p\.u\.] | 调压器放大器的时间常数（秒） |
-| PID\_MIN | `GM_PID_MIN` | 实数 [p\.u\.] | PID输出限幅环节的下限PID_MIN |
+| PID\_MIN | `GM_PID_MIN` | 实数 [p\.u\.] | PID 输出限幅环节的下限 PID_MIN |
 | DELT | `GM_DELT` | 实数 [s] | 转速测量的延迟时间（秒） |
 | DBMAX | `GM_DBMAX` | 实数 [p\.u\.] | 一次调频负荷上限 |
 | DBMIN | `GM_DBMIN` | 实数 [p\.u\.] | 一次调频负荷下限 |
@@ -41,8 +41,8 @@ All changes will be overwritten by regeneration.
 | DB2 | `GM_DB2` | 实数 [p\.u\.] | 正方向死区（标么值，本机额定功率为基准） |
 | DBMAX2 | `GM_DBMAX2` | 实数 [p\.u\.] | 限幅上限 |
 | DBMIN2 | `GM_DBMIN2` | 实数 [p\.u\.] | 限幅下限 |
-| ITYP | `GM_ITYP` | 选择 | 模式选择，=1为功率模式，=2为开度模式，=0为无功率或开度模式 |
-| ITYP2 | `GM_ITYP2` | 选择 | 开度模式选择，=0输入信号为开度Y，=1输入信号为YPID |
+| ITYP | `GM_ITYP` | 选择 | 模式选择，=1 为功率模式，=2 为开度模式，=0 为无功率或开度模式 |
+| ITYP2 | `GM_ITYP2` | 选择 | 开度模式选择，=0 输入信号为开度 Y，=1 输入信号为 YPID |
 
 #### 调节系统模型继续卡（GM\#）
 
@@ -50,10 +50,10 @@ All changes will be overwritten by regeneration.
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| PROMAX | `GM_PROMAX` | 实数 [p\.u\.] | PID比例环节限幅上限 |
-| PROMIN | `GM_PROMIN` | 实数 [p\.u\.] | PID比例环节限幅下限 |
-| B12 | `GM_B12` | 选择 | 功率或开度信号输入PID位置选择， 0为积分输入， 1为PID输入 |
-| ISID | `GM_ISID` | 选择 | PID积分限幅位置（ 0为积分后， 1为积分前比例后） |
+| PROMAX | `GM_PROMAX` | 实数 [p\.u\.] | PID 比例环节限幅上限 |
+| PROMIN | `GM_PROMIN` | 实数 [p\.u\.] | PID 比例环节限幅下限 |
+| B12 | `GM_B12` | 选择 | 功率或开度信号输入 PID 位置选择，0 为积分输入，1 为 PID 输入 |
+| ISID | `GM_ISID` | 选择 | PID 积分限幅位置（0 为积分后，1 为积分前比例后） |
 | Kmh | `Kmh` | 实数 [p\.u\.] | 电机额定有功与电机额定容量的比值，Kmh=P_H/S_B |
 
 #### 电液伺服系统模型（GA）
@@ -69,13 +69,13 @@ All changes will be overwritten by regeneration.
 | Pmax | `GA_Pmax` | 实数 [p\.u\.] | 最大原动机输出功率（油动机最大行程或调门最大开度） |
 | Pmin | `GA_Pmin` | 实数 [p\.u\.] | 最小原动机输出功率（油动机最小行程或调门最小开度） |
 | T1 | `GA_T1` | 实数 [s] | 油动机行程反馈环节（LVDT）时间（秒） |
-| Kp | `GA_Kp` | 实数 [p\.u\.] | PID模块比例放大环节倍数 |
-| Kd \(Td\) | `GA_Kd` | 实数 [p\.u\.] | PID模块微分环节倍数 |
-| Ki | `GA_Ki` | 实数 [p\.u\.] | PID模块积分环节倍数 |
-| INTG\_MAX | `GA_INTG_MAX` | 实数 [p\.u\.] | PID模块积分环节限幅最大值 |
-| INTG\_MIN | `GA_INTG_MIN` | 实数 [p\.u\.] | PID模块积分环节限幅最小值 |
-| PID\_MAX | `GA_PID_MAX` | 实数 [p\.u\.] | PID模块输出的限幅最大值 |
-| PID\_MIN | `GA_PID_MIN` | 实数 [p\.u\.] | PID模块输出的限幅最小值 |
+| Kp | `GA_Kp` | 实数 [p\.u\.] | PID 模块比例放大环节倍数 |
+| Kd \(Td\) | `GA_Kd` | 实数 [p\.u\.] | PID 模块微分环节倍数 |
+| Ki | `GA_Ki` | 实数 [p\.u\.] | PID 模块积分环节倍数 |
+| INTG\_MAX | `GA_INTG_MAX` | 实数 [p\.u\.] | PID 模块积分环节限幅最大值 |
+| INTG\_MIN | `GA_INTG_MIN` | 实数 [p\.u\.] | PID 模块积分环节限幅最小值 |
+| PID\_MAX | `GA_PID_MAX` | 实数 [p\.u\.] | PID 模块输出的限幅最大值 |
+| PID\_MIN | `GA_PID_MIN` | 实数 [p\.u\.] | PID 模块输出的限幅最小值 |
 
 #### 电液伺服系统模型（GA\+）
 
@@ -99,7 +99,7 @@ Numerical Integration Configuration
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| Enable Loop Iteration | `Enab_Loop_Iter` | 布尔 | 允许利用迭代解环，可以解决部分数值不稳定问题，提高计算精度，但会降低效率。建议在Kf>0时开启。 |
+| Enable Loop Iteration | `Enab_Loop_Iter` | 布尔 | 允许利用迭代解环，可以解决部分数值不稳定问题，提高计算精度，但会降低效率。建议在 Kf>0 时开启。 |
 | Max Loop Iteration | `Max_Loop_Iter` | 实数 | 解环时的最大迭代次数 |
 | Tolerance | `Tol_Loop_Iter` | 实数 | 解环迭代收敛的容许误差。 |
 

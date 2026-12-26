@@ -29,8 +29,8 @@ tags:
 **FuncStudio 云空间** 提供了多种快速开始 FuncStudio 项目的方法。
 
 + **打开空白项目**：点击**打开空白项目**，进入 **FuncStudio 工作台** 并自动打开 **欢迎使用向导**。用户可进一步基于向导新建/打开/快速入门 **FuncStudio** 项目。
-+ **通过模板创建**：点击**通过模板创建**，进入 **FuncStudio** 模板页面选择模板，点击进入**FuncStudio 工作台**。
-+ **上传文件**：点击**上传文件**，选择待上传的项目文件，文件支持 **zip** 和 **cfnc** 格式，详情参看[项目导入](#项目导入)。
++ **通过模板创建**：点击**通过模板创建**，进入 **FuncStudio** 模板页面选择模板，点击进入 **FuncStudio 工作台**。
++ **上传文件**：点击**上传文件**，选择待上传的项目文件，文件支持 **zip** 和 **cfnc** 格式，详情参看 [项目导入](#项目导入)。
 
 ![FuncStudio 模板](funcstudio-template.png "FuncStudio 模板")
 
@@ -116,8 +116,8 @@ tags:
 
 **FuncStudio** 项目中心支持以下方法导入项目函数。
 
-+ **上传函数压缩包**：用于上传导出到本地的函数压缩包( **zip** 格式)。
-+ **上传函数文件**：用于上传并打开保存在本地的项目文件( **cfnc** 格式)。
++ **上传函数压缩包**：用于上传导出到本地的函数压缩包（**zip** 格式）。
++ **上传函数文件**：用于上传并打开保存在本地的项目文件（**cfnc** 格式）。
 
 #### 上传函数压缩包
 
@@ -157,7 +157,7 @@ tags:
 
 ### 执行器下载
 
-执行一个构建好的函数项目，首先要给其分配执行器，因此，需要在本地安装 **FuncStudio** 的执行器，点击**安装 FuncStudio**按钮下载程序按照引导逐步安装完成即可。执行器的工作页面和 **FuncStudio** 的工作台一致，也可以在执行器内实现函数，如下图所示：
+执行一个构建好的函数项目，首先要给其分配执行器，因此，需要在本地安装 **FuncStudio** 的执行器，点击**安装 FuncStudio** 按钮下载程序按照引导逐步安装完成即可。执行器的工作页面和 **FuncStudio** 的工作台一致，也可以在执行器内实现函数，如下图所示：
 
 ![执行器](./执行器界面.png "执行器界面")
 
@@ -186,14 +186,14 @@ import TabItem from '@theme/TabItem';
 
 对于非公网用户，如：**internal** 用户，需要将配置文件的 **HOME_URL** 配置为 `https://internal.cloudpss.net/`，如下图所示：
 
-![internal平台配置文件](./internal平台配置文件.png "internal平台配置文件")
+![internal 平台配置文件](./internal平台配置文件.png "internal平台配置文件")
 
 </TabItem>
 <TabItem value="java" label="私有云平台配置文件编辑">
 
 对于 **CloudPSS-Mini** 用户，需要将配置文件的 **HOME_URL** 配置为 **CloudPSS-Mini** 的 **IP 地址** 如下图所示：
 
-![CloudPSS-Mini配置文件](./CloudPSS-Mini配置文件.png "CloudPSS-Mini配置文件")
+![CloudPSS-Mini 配置文件](./CloudPSS-Mini配置文件.png "CloudPSS-Mini配置文件")
 
 </TabItem>
 </Tabs>

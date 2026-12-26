@@ -8,13 +8,13 @@ All changes will be overwritten by regeneration.
 
 | 引脚名 | 键名 | 类型 | 维度 | 描述 |
 |:------ |:---- |:----:|:----:|:---- |
-| A | `0` | 输入 | <samp>1</samp> × <samp>1</samp> | 输入端口A，仅在该端口使能时有效 |
-| B | `1` | 输入 | <samp>1</samp> × <samp>1</samp> | 输入端口B，仅在该端口使能时有效 |
-| C | `2` | 输入 | <samp>1</samp> × <samp>1</samp> | 输入端口C，仅在该端口使能时有效 |
-| D | `3` | 输入 | <samp>1</samp> × <samp>1</samp> | 输入端口D，仅在该端口使能时有效 |
-| E | `4` | 输入 | <samp>1</samp> × <samp>1</samp> | 输入端口E，仅在该端口使能时有效 |
-| F | `5` | 输入 | <samp>1</samp> × <samp>1</samp> | 输入端口F，仅在该端口使能时有效 |
-| G | `6` | 输入 | <samp>1</samp> × <samp>1</samp> | 输入端口G，仅在该端口使能时有效 |
+| A | `0` | 输入 | <samp>1</samp> × <samp>1</samp> | 输入端口 A，仅在该端口使能时有效 |
+| B | `1` | 输入 | <samp>1</samp> × <samp>1</samp> | 输入端口 B，仅在该端口使能时有效 |
+| C | `2` | 输入 | <samp>1</samp> × <samp>1</samp> | 输入端口 C，仅在该端口使能时有效 |
+| D | `3` | 输入 | <samp>1</samp> × <samp>1</samp> | 输入端口 D，仅在该端口使能时有效 |
+| E | `4` | 输入 | <samp>1</samp> × <samp>1</samp> | 输入端口 E，仅在该端口使能时有效 |
+| F | `5` | 输入 | <samp>1</samp> × <samp>1</samp> | 输入端口 F，仅在该端口使能时有效 |
+| G | `6` | 输入 | <samp>1</samp> × <samp>1</samp> | 输入端口 G，仅在该端口使能时有效 |
 | Output | `7` | 输出 | <samp>1</samp> × <samp>1</samp> | 输出端口 |
 
 </slot>

@@ -9,9 +9,9 @@ All changes will be overwritten by regeneration.
 | 引脚名 | 键名 | 类型 | 维度 | 描述 |
 |:------ |:---- |:----:|:----:|:---- |
 | In | `In` | 输入 | <samp>1</samp> × <samp>1</samp> | 输入 |
-| Vct | `Vct` | 输入 | <samp>1</samp> × <samp>1</samp> | Vct输入 |
-| Vcu | `Vcu` | 输入 | <samp>1</samp> × <samp>1</samp> | Vcu输入 |
-| Vcl | `Vcl` | 输入 | <samp>1</samp> × <samp>1</samp> | Vcl输入 |
-| Vs | `Vs` | 输出 | <samp>1</samp> × <samp>1</samp> | 输出Vs |
+| Vct | `Vct` | 输入 | <samp>1</samp> × <samp>1</samp> | Vct 输入 |
+| Vcu | `Vcu` | 输入 | <samp>1</samp> × <samp>1</samp> | Vcu 输入 |
+| Vcl | `Vcl` | 输入 | <samp>1</samp> × <samp>1</samp> | Vcl 输入 |
+| Vs | `Vs` | 输出 | <samp>1</samp> × <samp>1</samp> | 输出 Vs |
 
 </slot>

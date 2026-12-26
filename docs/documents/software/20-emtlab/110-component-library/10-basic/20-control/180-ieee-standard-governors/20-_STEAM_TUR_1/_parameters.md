@@ -12,10 +12,10 @@ Hp Turbine: Contributions
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| K1 Fraction | `K1` | 实数 [p\.u\.] | 比例参数K1 |
-| K3 Fraction | `K3` | 实数 [p\.u\.] | 比例参数K3 |
-| K5 Fraction | `K5` | 实数 [p\.u\.] | 比例参数K5 |
-| K7 Fraction | `K7` | 实数 [p\.u\.] | 比例参数K7 |
+| K1 Fraction | `K1` | 实数 [p\.u\.] | 比例参数 K1 |
+| K3 Fraction | `K3` | 实数 [p\.u\.] | 比例参数 K3 |
+| K5 Fraction | `K5` | 实数 [p\.u\.] | 比例参数 K5 |
+| K7 Fraction | `K7` | 实数 [p\.u\.] | 比例参数 K7 |
 
 #### Lp Turbine: Contributions
 
@@ -23,10 +23,10 @@ Lp Turbine: Contributions
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| K2 Fraction | `K2` | 实数 [p\.u\.] | 比例参数K2 |
-| K4 Fraction | `K4` | 实数 [p\.u\.] | 比例参数K4 |
-| K6 Fraction | `K6` | 实数 [p\.u\.] | 比例参数K6 |
-| K8 Fraction | `K8` | 实数 [p\.u\.] | 比例参数K8 |
+| K2 Fraction | `K2` | 实数 [p\.u\.] | 比例参数 K2 |
+| K4 Fraction | `K4` | 实数 [p\.u\.] | 比例参数 K4 |
+| K6 Fraction | `K6` | 实数 [p\.u\.] | 比例参数 K6 |
+| K8 Fraction | `K8` | 实数 [p\.u\.] | 比例参数 K8 |
 
 #### Time Constants
 

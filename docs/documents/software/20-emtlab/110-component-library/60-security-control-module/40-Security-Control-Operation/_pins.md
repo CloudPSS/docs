@@ -9,6 +9,6 @@ All changes will be overwritten by regeneration.
 | 引脚名 | 键名 | 类型 | 维度 | 描述 |
 |:------ |:---- |:----:|:----:|:---- |
 | 量测变量输入 | `Mon` | 输入 | <code title="equalText(operation_type,&#34;load_percent&#34;)?3*size(component_list)[1]:size(component_list)[1]">...</code> × <samp>1</samp> | 量测变量输入 |
-| Enab | `Enab` | 输入 | <samp>1</samp> × <samp>1</samp> | 使能信号，当其从0置为1时执行操作。可以接到判断模块的输出端口。 |
+| Enab | `Enab` | 输入 | <samp>1</samp> × <samp>1</samp> | 使能信号，当其从 0 置为 1 时执行操作。可以接到判断模块的输出端口。 |
 
 </slot>

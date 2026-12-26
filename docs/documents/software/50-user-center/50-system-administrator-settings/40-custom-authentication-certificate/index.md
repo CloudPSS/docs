@@ -23,19 +23,19 @@ tags:
 
 本功能允许开发者通过自定义证书，在指定签名（Sign）下生成特殊用户。 
 
-- 用户标识规则 ：生成用户的唯一 ID 格式为  **用户名**~**证书签名**。 
+- 用户标识规则：生成用户的唯一 ID 格式为  **用户名**~**证书签名**。 
 
-- 核心流程 ：开发者在本地使用私钥签发一个  客户端 JWT ，随后通过该 JWT 换取系统正式的  接入 Token ，从而实现身份委派。 
+- 核心流程：开发者在本地使用私钥签发一个  客户端 JWT，随后通过该 JWT 换取系统正式的  接入 Token，从而实现身份委派。 
 
 
 ### 操作步骤 
-1. 构造 Payload ：准备包含  sign（证书签名）、 username（自定义用户名）及  exp（过期时间）的载体。 
+1. 构造 Payload：准备包含 sign（证书签名）、username（自定义用户名）及 exp（过期时间）的载体。 
 
-2. 本地签名 ：使用标准的 JWT 库（如  jsonwebtoken）及私钥，采用  ES256  算法签出原始 Token。 
+2. 本地签名：使用标准的 JWT 库（如 jsonwebtoken）及私钥，采用 ES256 算法签出原始 Token。 
 
-3. 获取接入 Token ：通过 GraphQL 接口  _userToken 换取正式 Token，用于 SDK 初始化或 Runner-API 的 HTTP 请求。 
+3. 获取接入 Token：通过 GraphQL 接口  _userToken 换取正式 Token，用于 SDK 初始化或 Runner-API 的 HTTP 请求。 
 
-4. 免密登录（iframe） ：使用特定格式的 URL 拼接，可直接获取该用户的登录状态，适用于 Web 嵌入场景。 
+4. 免密登录（iframe）：使用特定格式的 URL 拼接，可直接获取该用户的登录状态，适用于 Web 嵌入场景。 
 
 
 ## 功能介绍

@@ -6,31 +6,31 @@ All changes will be overwritten by regeneration.
 
 <slot class="model-parameters">
 
-#### 调节系统模型2（GJ）
+#### 调节系统模型 2（GJ）
 
-调节系统模型2（GJ）
+调节系统模型 2（GJ）
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | Kmh | `Kmh` | 实数 [p\.u\.] | 电机额定有功与电机额定容量的比值，Kmh=P_H/S_B |
-| T1 | `GJ_T1` | 实数 [s] | 转速测量环节时间常数T1（秒） |
+| T1 | `GJ_T1` | 实数 [s] | 转速测量环节时间常数 T1（秒） |
 | ε | `GJ_eps` | 实数 [p\.u\.] | 转速偏差死区ε（相对系统频率的标么值，死区为±0.5ε） |
-| K1 | `GJ_K1` | 实数 [p\.u\.] | 转速偏差放大倍数K1 |
+| K1 | `GJ_K1` | 实数 [p\.u\.] | 转速偏差放大倍数 K1 |
 | 控制方式 | `GJ_I` | 选择 | 控制方式选择，（各种方式下，一次调频均能自动投入） |
-| Kp | `GJ_Kp` | 实数 [p\.u\.] | PID比例环节倍数KP |
-| Kd | `GJ_Kd` | 实数 [p\.u\.] | PID微分环节倍数KD |
-| Ki | `GJ_Ki` | 实数 [p\.u\.] | PID积分环节倍数KI |
-| INTG\_MAX | `GJ_INTG_MAX` | 实数 [p\.u\.] | PID积分环节限幅上限INTG_MAX |
-| INTG\_MIN | `GJ_INTG_MIN` | 实数 [p\.u\.] | PID积分环节限幅下限INTG_MIN |
+| Kp | `GJ_Kp` | 实数 [p\.u\.] | PID 比例环节倍数 KP |
+| Kd | `GJ_Kd` | 实数 [p\.u\.] | PID 微分环节倍数 KD |
+| Ki | `GJ_Ki` | 实数 [p\.u\.] | PID 积分环节倍数 KI |
+| INTG\_MAX | `GJ_INTG_MAX` | 实数 [p\.u\.] | PID 积分环节限幅上限 INTG_MAX |
+| INTG\_MIN | `GJ_INTG_MIN` | 实数 [p\.u\.] | PID 积分环节限幅下限 INTG_MIN |
 | PID\_MAX | `GJ_PID_MAX` | 实数 [p\.u\.] | 调压器放大器的时间常数（秒） |
-| PID\_MIN | `GJ_PID_MIN` | 实数 [p\.u\.] | PID输出限幅环节的下限PID_MIN |
+| PID\_MIN | `GJ_PID_MIN` | 实数 [p\.u\.] | PID 输出限幅环节的下限 PID_MIN |
 | K2 | `GJ_K2` | 实数 | 负荷控制前馈系数。 |
 | Wmax | `GJ_Wmax` | 实数 [p\.u\.] | 一次调频负荷上限 |
 | Wmin | `GJ_Wmin` | 实数 [p\.u\.] | 一次调频负荷下限 |
 
-#### 调节系统模型2继续卡（GJ\+）
+#### 调节系统模型 2 继续卡（GJ\+）
 
-调节系统模型2继续卡（GJ+）
+调节系统模型 2 继续卡（GJ+）
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
@@ -38,9 +38,9 @@ All changes will be overwritten by regeneration.
 | TP\_DELAY | `GJ_TP_DELAY` | 实数 [s] | 功率反馈信号的纯延迟时间（秒） |
 | TR | `GJ_TR` | 实数 [s] | 功率反馈信号对应的一阶惯性环节时间常数（秒） |
 | TW2\_delay | `GJ_TW2_delay` | 实数 [s] | 频率信号放大后的纯延迟时间（秒） |
-| TW\_DELAY\_PID | `GJ_TW_DELAY_PID` | 实数 [s] | 频率信号放大后输入PID的纯延迟时间（秒） |
-| DPup | `GJ_DPup` | 实数 [p\.u\./s] | 频率信号放大后输入PID信号的上升速率限制（ pu/秒） |
-| DPdown | `GJ_DPdown` | 实数 [p\.u\./s] | 频率信号放大后输入PID信号的下降速率限制（ pu/秒） |
+| TW\_DELAY\_PID | `GJ_TW_DELAY_PID` | 实数 [s] | 频率信号放大后输入 PID 的纯延迟时间（秒） |
+| DPup | `GJ_DPup` | 实数 [p\.u\./s] | 频率信号放大后输入 PID 信号的上升速率限制（pu/秒） |
+| DPdown | `GJ_DPdown` | 实数 [p\.u\./s] | 频率信号放大后输入 PID 信号的下降速率限制（pu/秒） |
 
 #### 电液伺服系统模型（GA）
 
@@ -55,13 +55,13 @@ All changes will be overwritten by regeneration.
 | Pmax | `GA_Pmax` | 实数 [p\.u\.] | 最大原动机输出功率（油动机最大行程或调门最大开度） |
 | Pmin | `GA_Pmin` | 实数 [p\.u\.] | 最小原动机输出功率（油动机最小行程或调门最小开度） |
 | T1 | `GA_T1` | 实数 [s] | 油动机行程反馈环节（LVDT）时间（秒） |
-| Kp | `GA_Kp` | 实数 [p\.u\.] | PID模块比例放大环节倍数 |
-| Kd \(Td\) | `GA_Kd` | 实数 [p\.u\.] | PID模块微分环节倍数 |
-| Ki | `GA_Ki` | 实数 [p\.u\.] | PID模块积分环节倍数 |
-| INTG\_MAX | `GA_INTG_MAX` | 实数 [p\.u\.] | PID模块积分环节限幅最大值 |
-| INTG\_MIN | `GA_INTG_MIN` | 实数 [p\.u\.] | PID模块积分环节限幅最小值 |
-| PID\_MAX | `GA_PID_MAX` | 实数 [p\.u\.] | PID模块输出的限幅最大值 |
-| PID\_MIN | `GA_PID_MIN` | 实数 [p\.u\.] | PID模块输出的限幅最小值 |
+| Kp | `GA_Kp` | 实数 [p\.u\.] | PID 模块比例放大环节倍数 |
+| Kd \(Td\) | `GA_Kd` | 实数 [p\.u\.] | PID 模块微分环节倍数 |
+| Ki | `GA_Ki` | 实数 [p\.u\.] | PID 模块积分环节倍数 |
+| INTG\_MAX | `GA_INTG_MAX` | 实数 [p\.u\.] | PID 模块积分环节限幅最大值 |
+| INTG\_MIN | `GA_INTG_MIN` | 实数 [p\.u\.] | PID 模块积分环节限幅最小值 |
+| PID\_MAX | `GA_PID_MAX` | 实数 [p\.u\.] | PID 模块输出的限幅最大值 |
+| PID\_MIN | `GA_PID_MIN` | 实数 [p\.u\.] | PID 模块输出的限幅最小值 |
 
 #### 电液伺服系统模型（GA\+）
 

@@ -61,7 +61,7 @@ IESLabSimulation.fetch(id)
 - 静态方法
 - `group_name`: [String][String] 项目组名称
 - `desc`: [String][String] 项目组描述
-- `createById`: [String][String]  父项目组 id  可选参数，如果是从已有项目组导入的项目组，必填此项
+- `createById`: [String][String]  父项目组 id 可选参数，如果是从已有项目组导入的项目组，必填此项
 - Returns: [Number][Number] 返回创建的项目组 id
 
 创建项目组。
@@ -76,7 +76,7 @@ IESLabSimulation.createProjectGroup('test')
 - `name`: [String][String] 项目名称
 - `project_group`: [Number][Number] 父项目组 id
 - `desc`: [String][String] 项目描述
-- `createById`: [Number][Number] 父项目 id, 可选参数, 如果是从已有项目导入的项目，必填此项
+- `createById`: [Number][Number] 父项目 id，可选参数，如果是从已有项目导入的项目，必填此项
 - Returns: [Number][Number] 返回创建的项目 id
 
 创建项目。
@@ -109,7 +109,7 @@ ieslabSimulation.run(job, name=None)
 
 - [String][String]
 
-算例id。
+算例 id。
 
 ### `ieslabPlan.name`
 
@@ -176,7 +176,7 @@ IESLabPlan.fetch(id)
 - 静态方法
 - `group_name`: [String][String] 项目组名称
 - `desc`: [String][String] 项目组描述
-- `createById`: [Number][Number] 父项目组id  可选参数，如果是从已有项目组导入的项目组，必填此项
+- `createById`: [Number][Number] 父项目组 id 可选参数，如果是从已有项目组导入的项目组，必填此项
 - Returns: [Number][Number] 返回创建的项目组 id
 
 创建项目组。
@@ -192,9 +192,9 @@ IESLabPlan.createProjectGroup(group_name, desc=None, createById=None)
 - `project_group`: [Number][Number] 项目组 id
 - `start_date`: [Number][Number] 项目开始年限，范围在[1500,3000]之间
 - `end_date`: [Number][Number] 项目结束年限，范围在项目开始时间之后且不超过五十年
-- `construction_cycle`: [Number][Number] 项目建设周期(年), 必须小于等于 项目结束年限 - 项目开始年限
+- `construction_cycle`: [Number][Number] 项目建设周期（年）, 必须小于等于 项目结束年限 - 项目开始年限
 - `desc`: [String][String] 项目描述
-- `createById`: 父项目 id, 可选参数, 如果是从已有项目导入的项目，必填此项
+- `createById`: 父项目 id，可选参数，如果是从已有项目导入的项目，必填此项
 - Returns: [Number][Number] 返回创建的项目 id
 
 
@@ -284,7 +284,7 @@ ieslabPlan.iesLabPlanKill()
 
 - [String][String]
 
-算例id。
+算例 id。
 
 ### `ieslabOpt.name`
 
@@ -351,7 +351,7 @@ IESLabOpt.fetch(id)
 - 静态方法
 - `group_name`: [String][String] 项目组名称
 - `desc`: [String][String] 项目组描述
-- `createById`: [Number][Number] 父项目组id  可选参数，如果是从已有项目组导入的项目组，必填此项
+- `createById`: [Number][Number] 父项目组 id 可选参数，如果是从已有项目组导入的项目组，必填此项
 - Returns: [Number][Number] 返回创建的项目组 id
 
 创建项目组。
@@ -367,9 +367,9 @@ IESLabOpt.createProjectGroup(group_name, desc=None, createById=None)
 - `project_group`: [Number][Number] 项目组 id
 - `start_date`: [Number][Number] 项目开始年限，范围在[1500,3000]之间
 - `end_date`: [Number][Number] 项目结束年限，范围在项目开始时间之后且不超过五十年
-- `construction_cycle`: [Number][Number] 项目建设周期(年), 必须小于等于 项目结束年限 - 项目开始年限
+- `construction_cycle`: [Number][Number] 项目建设周期（年）, 必须小于等于 项目结束年限 - 项目开始年限
 - `desc`: [String][String] 项目描述
-- `createById`: 父项目 id, 可选参数, 如果是从已有项目导入的项目，必填此项
+- `createById`: 父项目 id，可选参数，如果是从已有项目导入的项目，必填此项
 - Returns: [Number][Number] 返回创建的项目 id
 
 
@@ -547,7 +547,7 @@ ieslabPlan.dataManageModel.GetItemList(dataType)
   - `阶梯电价`: "阶梯电价"
   - `分时阶梯电价`: "分时阶梯电价"
 - `data`:  [Dict][Dict] 添加的数据内容，其数据结构应满足对应数据项的结构要求
-- Returns: 返回新添加数据项的 ID，如果数据结构不满足要求，抛出异常
+- Returns：返回新添加数据项的 ID，如果数据结构不满足要求，抛出异常
 
 向 dataType 类型的数据库中添加内容为 data 的数据项。
 
@@ -588,7 +588,7 @@ ieslabPlan.dataManageModel.UpdateDataItem(ID, data)
 
 - 实例方法
 - `ID`: [String][String] 数据项的标识符，可以在所有类型的数据项中实现唯一标识
-- Returns: [Boolean][Boolean] 删除是否成功标志，如果ID错误，抛出异常
+- Returns: [Boolean][Boolean] 删除是否成功标志，如果 ID 错误，抛出异常
 
 删除 ID 对应的数据。
 
@@ -786,7 +786,7 @@ ieslabEvaluationModel.run(planID, type=None)
 ### `ieslabEvaluationModel.EnvironmentalEvaluationRun(planID)`
 
 - 实例方法
-- `planID`: [Number][Number] 优化方案的ID，数值位于0~优化方案数量之间
+- `planID`: [Number][Number] 优化方案的 ID，数值位于 0~优化方案数量之间
 - Returns: [Runner][Object] 返回运行任务实例
 
 运行环保评价方案评估。
@@ -801,7 +801,7 @@ ieslabEvaluationModel.EnvironmentalEvaluationRun(planID)
 ### `ieslabEvaluationModel.EnergyEvaluationRun(planID)`
 
 - 实例方法
-- `planID`: [Number][Number] 优化方案的ID，数值位于0~优化方案数量之间
+- `planID`: [Number][Number] 优化方案的 ID，数值位于 0~优化方案数量之间
 - Returns: [Runner][Object] 返回运行任务实例
 
 运行能效评价方案评估。
@@ -816,7 +816,7 @@ ieslabEvaluationModel.EnergyEvaluationRun(planID)
 ### `ieslabEvaluationModel.GetRunner(planID)`
 
 - 实例方法
-- `planID`: [Number][Number] 优化方案的ID，数值位于0~优化方案数量之间
+- `planID`: [Number][Number] 优化方案的 ID，数值位于 0~优化方案数量之间
 - Returns: [Runner][Object] 返回运行任务实例
 
 获得运行实例。
@@ -1007,7 +1007,7 @@ ieslabPlanResult.GetPlanConfiguration(planID)
 - `typicalDayName`: [String][String] 典型日的名称
 - Returns: [Dict][Dict] 返回元件在不同典型日下的运行信息
 
-获取 planID 对应的优化方案下componentID对应元件的运行信息。
+获取 planID 对应的优化方案下 componentID 对应元件的运行信息。
 
 ```python showLineNumbers
 ieslabPlan = IESLabPlan.fetch(id)
@@ -1198,7 +1198,7 @@ ieslabOptEvaluationModel.run(planID, type=None)
 ### `ieslabOptEvaluationModel.EnvironmentalEvaluationRun(planID)`
 
 - 实例方法
-- `planID`: [Number][Number] 优化方案的ID，数值位于0~优化方案数量之间
+- `planID`: [Number][Number] 优化方案的 ID，数值位于 0~优化方案数量之间
 - Returns: [Runner][Object] 返回运行任务实例
 
 运行环保评价方案评估。
@@ -1213,7 +1213,7 @@ ieslabOptEvaluationModel.EnvironmentalEvaluationRun(planID)
 ### `ieslabOptEvaluationModel.EnergyEvaluationRun(planID)`
 
 - 实例方法
-- `planID`: [Number][Number] 优化方案的ID，数值位于0~优化方案数量之间
+- `planID`: [Number][Number] 优化方案的 ID，数值位于 0~优化方案数量之间
 - Returns: [Runner][Object] 返回运行任务实例
 
 运行能效评价方案评估。
@@ -1228,7 +1228,7 @@ ieslabOptEvaluationModel.EnergyEvaluationRun(planID)
 ### `ieslabOptEvaluationModel.GetRunner(planID)`
 
 - 实例方法
-- `planID`: [Number][Number] 优化方案的ID，数值位于0~优化方案数量之间
+- `planID`: [Number][Number] 优化方案的 ID，数值位于 0~优化方案数量之间
 - Returns: [Runner][Object] 返回运行任务实例
 
 获得运行实例。
@@ -1374,7 +1374,7 @@ ieslabOptResult.GetPlanConfiguration(planID)
 - `typicalDayName`: [String][String] 典型日的名称
 - Returns: [Dict][Dict] 返回元件在不同典型日下的运行信息
 
-获取 planID 对应的优化方案下componentID对应元件的运行信息。
+获取 planID 对应的优化方案下 componentID 对应元件的运行信息。
 
 ```python showLineNumbers
 ieslabOpt = IESLabOpt.fetch(id)

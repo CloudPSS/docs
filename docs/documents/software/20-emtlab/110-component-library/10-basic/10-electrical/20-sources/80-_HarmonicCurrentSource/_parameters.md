@@ -18,7 +18,7 @@ Configuration
 | Harmonic Current Magnitude \(RMS\) | `Im` | 实数 [kA] | 谐波电流幅值 |
 | Harmonic Function Type | `Func` | 选择 | 谐波电流函数类型<br/> 选择谐波电流为正弦表达式或余弦表达式 |
 | Harmonic Current Frequency | `Freq` | 实数 [Hz] | 谐波电流频率 |
-| Initial Phase Angle | `InitPhase` | 实数 [Deg] | 初始电流相位<br/> 电流源在$t=0$时的相位 |
+| Initial Phase Angle | `InitPhase` | 实数 [Deg] | 初始电流相位<br/> 电流源在 $t=0$ 时的相位 |
 | Start\-up Type | `Init` | 选择 | 启动方式<br/> 选择电流源启动发式为 `Linear Ramp` 或 `Real Pole Ramp` |
 | Current Ramp Up Time | `Tr` | 实数 [s] | 启动时间 <br/> 输入斜坡启动时间，仅当**启动方式**项为 `LinearRamp` 时生效 |
 | Current Time Constant | `Tconstant` | 实数 [s] | 启动时间常数<br/> 输入极点时间常数，仅当**启动方式**项为 `RealPoleRamp` 时生效 |

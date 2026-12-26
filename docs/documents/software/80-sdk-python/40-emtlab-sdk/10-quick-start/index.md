@@ -10,16 +10,16 @@ tags:
 ---
 
 :::tip[快速入门]
-本例通过打开 **3 机 9 节点标准测试系统**算例，利用 Python 脚本修改参数，运行潮流，获取结果，写回断面，运行电磁暂态仿真，获取结果。帮助用户快速使用 **EMTLab SDK** 。
+本例通过打开 **3 机 9 节点标准测试系统**算例，利用 Python 脚本修改参数，运行潮流，获取结果，写回断面，运行电磁暂态仿真，获取结果。帮助用户快速使用 **EMTLab SDK**。
 :::
 
 ## 潮流计算
 
 ### 选择示例算例
 
-在 **CloudPSS Simstudio** 中打开[3 机 9 节点标准测试系统](https://cloudpss.net/model/songyankan/3_Gen_9_Bus)，算例**rid**为`model/CloudPSS/IEEE3`。
+在 **CloudPSS Simstudio** 中打开 [3 机 9 节点标准测试系统](https://cloudpss.net/model/songyankan/3_Gen_9_Bus)，算例 **rid** 为 `model/CloudPSS/IEEE3`。
 
-![3机9节点标准测试系统算例](image-1.png "3机9节点标准测试系统算例")
+![3 机 9 节点标准测试系统算例](image-1.png "3机9节点标准测试系统算例")
 
 ### 选择计算方案
 
@@ -157,7 +157,7 @@ if __name__ == '__main__':
 
 Token 从何而来？
 
-:   用户示例代码中，需要用户填入自己申请的 **CloudPSS Token**，如何获取 **token** 参见[ SDK Token 管理](../../../../software/50-user-center/40-general-account-settings/30-sdk-token-managemment/index.md)。
+:   用户示例代码中，需要用户填入自己申请的 **CloudPSS Token**，如何获取 **token** 参见 [ SDK Token 管理](../../../../software/50-user-center/40-general-account-settings/30-sdk-token-managemment/index.md)。
 
 :::warning[易错警告]
 该 **token** 来源需要与 **CLOUDPSS_API_URL** 设置的地址一致，否则程序运行会报错。

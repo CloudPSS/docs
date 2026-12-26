@@ -29,7 +29,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 大小 | `size` |  | 选择样式大小 | 选择 | 样式大小：S、M、L、XL，默认为 M |
 | 安静 | `quiet` |  | 选择是否安静 | 选择 | 选择**是**或者**否**，默认为**否**状态 |
@@ -37,7 +37,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 文本样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 文字字体 | `style/font-family` |  | 选择文字字体 | 选择 | 标签文字字体样式，字体类型包括：默认、宋体、黑体、楷体、微软雅黑、Georgia、Palatino Linotype、Times New Roman、Arial、Arial Black、Verdana、Courier New、Trebuchet MS |
 | 文字间距 | `style/letter-spacing` |  | 输入文字间距 | 常量 | 文字间距 |
@@ -48,7 +48,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 边框样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 边框圆角半径 | `style/border-radius` | px、cm、em、rem | 输入边框圆角半径 | 常量 | 输入边框圆角半径 |
 | 边框宽度 | `style/border-width` | px、cm、em、rem | 输入边框宽度 | 常量 | 输入边框宽度 |
@@ -57,7 +57,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 内容
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 文本 | `innerText` |  | 按钮控件文本内容 | 常量 | 按钮控件文本内容，默认为：Click Me! |
 | 链接 | `href` |  | 按钮控件链接 | 常量 | 按钮控件链接 |
@@ -70,7 +70,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 事件
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 点击 | `@click` |  | 当点击时触发 | 函数 | 采用点击方式触发函数 |
 | 切换 | `@change` |  | 当选中状态变化时触发 | 函数 | 采用更新方式触发，当选中状态变化时触发，必须设置**自动切换**选项 |
@@ -120,11 +120,11 @@ import TabItem from '@theme/TabItem';
 
 2. 创建函数资源 asset1，选择资源类型为函数
 
-3. 配置函数资源 asset1，点击`选择资源`，绑定 `rid` 为 `function/Maxwell/demo` 的示例函数
+3. 配置函数资源 asset1，点击 `选择资源`，绑定 `rid` 为 `function/Maxwell/demo` 的示例函数
 
-4. 鼠标选中操作按钮 A 的事件/点击属性栏，按下<kbd> Ctrl </kbd> 输入 `$asset1.start()`
+4. 鼠标选中操作按钮 A 的事件/点击属性栏，按下 <kbd>Ctrl</kbd> 输入 `$asset1.start()`
 
-5. 点击工具栏的预览快捷操作按钮(或者 <kbd>Ctrl</kbd> + <kbd>P</kbd> )，进入预览模式，点击操作按钮即可运行 `function/Maxwell/demo` 示例函数
+5. 点击工具栏的预览快捷操作按钮（或者 <kbd>Ctrl</kbd> <kbd>P</kbd>），进入预览模式，点击操作按钮即可运行 `function/Maxwell/demo` 示例函数
 
 
 ![创建操作按钮控件](create-action-button-control.png "创建操作按钮控件")
@@ -153,7 +153,7 @@ import TabItem from '@theme/TabItem';
 
 操作按钮控件提供**向导**功能，会将向导中设置的方案按照特定的表达式**自动写入**按钮控件的属性输入框中，帮助用户快速实现实时仿真的**开始/停止、停止/恢复、开始/停止录波**等操作。
 
-1. 在资源标签页内添加需要进行实时仿真的 SimStudio 模型资源，具体的模型资源添加方法参见[资源标签页](../../../40-workbench/20-function-zone/20-asset-tab/index.md)。
+1. 在资源标签页内添加需要进行实时仿真的 SimStudio 模型资源，具体的模型资源添加方法参见 [资源标签页](../../../40-workbench/20-function-zone/20-asset-tab/index.md)。
 
 2. 可通过元件向导进行**运行按钮**参数的设置：
    
@@ -165,15 +165,15 @@ import TabItem from '@theme/TabItem';
 
 {/* ![绑定资源 =x400](./binding-resources.png) */}
 
-- 选中模型资源后，可以选择按钮的类型;
+- 选中模型资源后，可以选择按钮的类型；
 
-- 选择模型资源的参数和计算方案;
+- 选择模型资源的参数和计算方案；
   
 - 点击向导界面的确定按钮后，会将向导中设置的方案按照特定的表达式写入操作按钮控件的属性中。
 
 ![按钮属性配置 =x400](./action-button-setting.png)
 
-具体的操作流程参见[实时仿真案例](../../../70-case-study/50-emt-rt-apps/index.md)。
+具体的操作流程参见 [实时仿真案例](../../../70-case-study/50-emt-rt-apps/index.md)。
 
 </TabItem>
 </Tabs>

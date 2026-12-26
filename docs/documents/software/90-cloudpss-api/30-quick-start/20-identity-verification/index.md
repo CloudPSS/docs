@@ -23,7 +23,7 @@ mutation CreateAccountToken($input: CreateAccountTokenInput!) {
 }
 ```
 
-### 2. 使用令牌访问API
+### 2. 使用令牌访问 API
 
 ```
 Authorization: Bearer YOUR_JWT_TOKEN

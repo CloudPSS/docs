@@ -16,7 +16,7 @@ Configuration
 | Rated Power | `Smva` | 实数 [MVA] | 额定容量<br/>永磁同步发电机额定容量 |
 | Rated Stator Voltage \(L\-L, RMS\) | `V` | 实数 [kV] | 额定线电压有效值<br/>永磁同步发电机额定线电压有效值 |
 | Base Operation Frequency | `freq` | 实数 [Hz] | 额定频率<br/>永磁同步发电机额定频率 |
-| Is Stator Neutral Grounded? | `Neut` | 选择 | 定子中性点是否接地？<br/>选择yes代表中性点直接接地，选择no将引出中性点引脚。 |
+| Is Stator Neutral Grounded? | `Neut` | 选择 | 定子中性点是否接地？<br/>选择 yes 代表中性点直接接地，选择 no 将引出中性点引脚。 |
 | Parameter Format | `ParamType` | 选择 | 参数输入类型<br/>可选择有名值输入模式或标幺值输入模式。 |
 
 #### Actual Value Data
@@ -27,13 +27,13 @@ Actual Value Data
 |:------ |:---- |:-----------:|:---- |
 | Stator Resistance | `Rs` | 实数 [Ω] | 定子绕组电阻 |
 | Stator Leakage Reactance | `Xlr` | 实数 [Ω] | 定子绕组漏电抗 |
-| Stator D\-axis Reactance | `Xsd` | 实数 [Ω] | 定子d轴电抗 |
-| Stator Q\-axis Reactance | `Xsq` | 实数 [Ω] | 定子q轴电抗 |
-| Consider Damper Winding？ | `Sd` | 选择 | 是否考虑阻尼绕组<br/>选择yes或no以启用或禁用阻尼绕组。 |
-| D\-axis Damper Winding Resistance | `Rdd` | 实数 [Ω] | d轴阻尼绕组电阻 |
-| D\-axis Damper Winding Reactance | `Xdd` | 实数 [Ω] | d轴阻尼绕组电抗 |
-| Q\-axis Damper Winding Resistance | `Rqd` | 实数 [Ω] | q轴阻尼绕组电阻 |
-| Q\-axis Damper Winding Reactance | `Xqd` | 实数 [Ω] | q轴阻尼绕组电抗 |
+| Stator D\-axis Reactance | `Xsd` | 实数 [Ω] | 定子 d 轴电抗 |
+| Stator Q\-axis Reactance | `Xsq` | 实数 [Ω] | 定子 q 轴电抗 |
+| Consider Damper Winding？ | `Sd` | 选择 | 是否考虑阻尼绕组<br/>选择 yes 或 no 以启用或禁用阻尼绕组。 |
+| D\-axis Damper Winding Resistance | `Rdd` | 实数 [Ω] | d 轴阻尼绕组电阻 |
+| D\-axis Damper Winding Reactance | `Xdd` | 实数 [Ω] | d 轴阻尼绕组电抗 |
+| Q\-axis Damper Winding Resistance | `Rqd` | 实数 [Ω] | q 轴阻尼绕组电阻 |
+| Q\-axis Damper Winding Reactance | `Xqd` | 实数 [Ω] | q 轴阻尼绕组电抗 |
 | Magnetic Strength | `MS` | 实数 [Wb] | 磁场强度 |
 
 #### Per\-unit Value Data
@@ -44,13 +44,13 @@ Per-unit Value Data
 |:------ |:---- |:-----------:|:---- |
 | Stator Resistance | `Rspu` | 实数 [p\.u\.] | 定子绕组电阻 |
 | Stator Leakage Reactance | `Xlrpu` | 实数 [p\.u\.] | 定子绕组漏电抗 |
-| Stator D\-axis Reactance | `Xsdpu` | 实数 [p\.u\.] | 定子d轴电抗 |
-| Stator Q\-axis Reactance | `Xsqpu` | 实数 [p\.u\.] | 定子q轴电抗 |
-| Consider Damper Winding？ | `Sdpu` | 选择 | 是否考虑阻尼绕组<br/>选择yes或no以启用或禁用阻尼绕组。 |
-| D\-axis Damper Winding Resistance | `Rddpu` | 实数 [Ω] | d轴阻尼绕组电阻 |
-| D\-axis Damper Winding Reactance | `Xddpu` | 实数 [Ω] | d轴阻尼绕组电抗 |
-| Q\-axis Damper Winding Resistance | `Rqdpu` | 实数 [Ω] | q轴阻尼绕组电阻 |
-| Q\-axis Damper Winding Reactance | `Xqdpu` | 实数 [Ω] | q轴阻尼绕组电抗 |
+| Stator D\-axis Reactance | `Xsdpu` | 实数 [p\.u\.] | 定子 d 轴电抗 |
+| Stator Q\-axis Reactance | `Xsqpu` | 实数 [p\.u\.] | 定子 q 轴电抗 |
+| Consider Damper Winding？ | `Sdpu` | 选择 | 是否考虑阻尼绕组<br/>选择 yes 或 no 以启用或禁用阻尼绕组。 |
+| D\-axis Damper Winding Resistance | `Rddpu` | 实数 [Ω] | d 轴阻尼绕组电阻 |
+| D\-axis Damper Winding Reactance | `Xddpu` | 实数 [Ω] | d 轴阻尼绕组电抗 |
+| Q\-axis Damper Winding Resistance | `Rqdpu` | 实数 [Ω] | q 轴阻尼绕组电阻 |
+| Q\-axis Damper Winding Reactance | `Xqdpu` | 实数 [Ω] | q 轴阻尼绕组电抗 |
 | Magnetic Strength | `MSpu` | 实数 [p\.u\.] | 磁场强度 |
 
 #### Rotor Equation
@@ -59,7 +59,7 @@ Rotor Equation
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| Inertia Constant | `Tj` | 实数 [s] | 发电机转子惯性时间常数<br/>此处应填写惯性时间常数 $T_J=2H$，其中$H$为惯性常数（北美和欧洲参数形式） |
+| Inertia Constant | `Tj` | 实数 [s] | 发电机转子惯性时间常数<br/>此处应填写惯性时间常数 $T_J=2H$，其中 $H$ 为惯性常数（北美和欧洲参数形式） |
 | Mechanical Damping | `Dm` | 实数 [p\.u\.] | 机械阻尼时间常数 |
 
 #### Monitoring

@@ -28,7 +28,7 @@ All changes will be overwritten by regeneration.
 | 最大转差率 | `Slip_max` | 实数 | 最大转差率 |
 | 定子绕组电阻 | `Rs_pu` | 实数 [p\.u\.] | 定子绕组电阻 |
 | 初始转速 | `w0` | 实数 [rad/s] | 初始转速 |
-| 电机模型 | `ConstGMat` | 布尔 | 恒定等效导纳矩阵电机or变导纳矩阵电机 |
+| 电机模型 | `ConstGMat` | 布尔 | 恒定等效导纳矩阵电机 or 变导纳矩阵电机 |
 
 #### 风力机参数
 

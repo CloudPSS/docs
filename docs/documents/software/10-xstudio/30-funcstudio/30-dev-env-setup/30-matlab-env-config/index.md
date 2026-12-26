@@ -27,7 +27,7 @@ Matlab-SDK 会在 Matlab 中启动一个 Python 解释器，并且在 Python 解
 
 各版本 Matlab 支持的 Python 版本如下表所示。
 
-![各版本Matlab支持的Python版本](./2.png)
+![各版本 Matlab 支持的 Python 版本](./2.png)
 
 由于 CloudPSS SDK 要求的 Python 版本为 3.7 及其以上，因此 Matlab 版本需要选择 R2019a 及其以上的版本，例如，**Matlab R2020a 和 Python 3.7** 的组合。
 
@@ -46,7 +46,7 @@ Matlab-SDK 会在 Matlab 中启动一个 Python 解释器，并且在 Python 解
 ```matlab showLineNumbers
 pyversion('Python 执行器地址')  
 ```
-括号里面的参数就是需要配置给 Matlab 的 Python 环境地址，例如:
+括号里面的参数就是需要配置给 Matlab 的 Python 环境地址，例如：
 
 ```matlab showLineNumbers
 pyversion('C:\py37env1\cloudpss\Scripts\python.exe')  
@@ -87,14 +87,14 @@ import TabItem from '@theme/TabItem';
 
 1.添加系统环境变量
    
-例如，构建的虚拟环境依赖的基础 Python 是 Python3.7, 因此需要把 Python3.7 的执行器和 Scripts 目录都添加到系统环境变量中。
+例如，构建的虚拟环境依赖的基础 Python 是 Python3.7，因此需要把 Python3.7 的执行器和 Scripts 目录都添加到系统环境变量中。
 
 ![添加系统环境变量](./5.png)
 
 
 2.配置 Matlab 的 Python 环境
    
-打开 Matlab 的命令行窗口，输入并执行如下命令，将 Matlab 的 Python 环境指定为新建的虚拟环境，然后在命令行窗口中输入pyversion 来验证。
+打开 Matlab 的命令行窗口，输入并执行如下命令，将 Matlab 的 Python 环境指定为新建的虚拟环境，然后在命令行窗口中输入 pyversion 来验证。
 
 ```matlab showLineNumbers
 pyversion('C:\py37env1\cloudpss\Scripts\python.exe')  
@@ -125,7 +125,7 @@ pyversion('C:\py37env1\cloudpss\Scripts\python.exe')
 
     ![推荐的版本组合](./8.png)
 
-运行 install 文件过程有哪些常见的报错? 该如何解决？
+运行 install 文件过程有哪些常见的报错？该如何解决？
     
 :   常见的问题有：
 

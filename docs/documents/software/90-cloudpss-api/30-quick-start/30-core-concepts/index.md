@@ -7,8 +7,8 @@ tags:
 - quick-start
 ---
 
-### 资源标识符 (ResourceId)
-格式: `type/owner/key`
+### 资源标识符（ResourceId）
+格式：`type/owner/key`
 - `type`: 资源类型 (application, function, model)
 - `owner`: 资源所有者
 - `key`: 资源唯一键名

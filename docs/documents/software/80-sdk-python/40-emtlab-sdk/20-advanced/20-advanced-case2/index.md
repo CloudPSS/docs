@@ -22,7 +22,7 @@ tags:
 + 实例方法：
     | 方法     | 功能 | 
     | ---------------- | :-----------: | 
-    | `model.getComponentByKey(componentKey)` |   获取指定key的元件    | 
+    | `model.getComponentByKey(componentKey)` |   获取指定 key 的元件    | 
     | `model.getComponentsByRid(rid)`                |  获取指定 rid 的所有元件  | 
     | `model.run(job=None, config=None)`                |  运行仿真任务  | 
 
@@ -54,9 +54,9 @@ tags:
 
 ### 调用方式
 
-+ 使用 `model.getComponentByKey(componentKey)` 和`model.getComponentsByRid(rid)`方法，修改元件参数
-+ 使用 `model.run(job=None, config=None)`方法，运行仿真任务
-+ 使用 `powerflowResult.getBuses()`和`emtResult.getPlots()` 方法获取仿真结果
++ 使用 `model.getComponentByKey(componentKey)` 和 `model.getComponentsByRid(rid)` 方法，修改元件参数
++ 使用 `model.run(job=None, config=None)` 方法，运行仿真任务
++ 使用 `powerflowResult.getBuses()` 和 `emtResult.getPlots()` 方法获取仿真结果
 
 ## 案例介绍
 
@@ -64,7 +64,7 @@ tags:
 
 ### 代码解析
 
-以[IEEE-3机9节点项目](../../../../20-emtlab/30-quick-start/10-start-from-template/index.md)为例，使用`Model.fetch`方法获取该项目实例。
+以 [IEEE-3 机 9 节点项目](../../../../20-emtlab/30-quick-start/10-start-from-template/index.md) 为例，使用 `Model.fetch` 方法获取该项目实例。
 
 ```python title="获取IEEE 3机9节点项目实例" showLineNumbers
 
@@ -111,7 +111,7 @@ if __name__ == '__main__':
         # 单位长度正序电阻参数的键为 R1pu ，从0.01修改为0.02
         comp.args['R1pu'] = 0.02
 ```
-修改元件参数后，使用`model.run(job=None, config=None)`方法，通过指定参数方案和计算方案，来启动相应的计算任务，返回一个 `runner` 类的运行实例。
+修改元件参数后，使用 `model.run(job=None, config=None)` 方法，通过指定参数方案和计算方案，来启动相应的计算任务，返回一个 `runner` 类的运行实例。
 例如先启动一个潮流计算任务：
 
 ```python title="启动潮流计算任务" showLineNumbers
@@ -123,7 +123,7 @@ if __name__ == '__main__':
     runner = model.runPowerFlow(job,config)
 ```
 
-启动计算任务后，使用`runner.status()`方法，监听计算任务实例的运行状态，对于潮流计算任务，只有计算完成才能获取计算结果。例如，我们在脚本中可以这样使用status 方法，添加一个循环，判断 status 的值是否为 0 ，若是 0 则任务还在运行中，可以输出运行日志，如果值是 1 ，说明任务运行结束，跳出循环，输出任务计算结束的标志。
+启动计算任务后，使用 `runner.status()` 方法，监听计算任务实例的运行状态，对于潮流计算任务，只有计算完成才能获取计算结果。例如，我们在脚本中可以这样使用 status 方法，添加一个循环，判断 status 的值是否为 0，若是 0 则任务还在运行中，可以输出运行日志，如果值是 1，说明任务运行结束，跳出循环，输出任务计算结束的标志。
 
 ```python title="监听计算任务实例的运行状态" showLineNumbers
     import time
@@ -139,7 +139,7 @@ if __name__ == '__main__':
     print('end') # 运行结束后，输出结束标志
 ```
 
-计算任务运行结束后，即可使用`runner.result`方法来获取计算结果，针对不同的仿真计算内核提供了相应的接口，潮流计算内核提供了节点电压和支路电流结果的获取接口。
+计算任务运行结束后，即可使用 `runner.result` 方法来获取计算结果，针对不同的仿真计算内核提供了相应的接口，潮流计算内核提供了节点电压和支路电流结果的获取接口。
 
 ```python title="获取潮流计算结果" showLineNumbers
     Buses = runner.result.getBuses() #获取节点电压的潮流计算结果
@@ -151,7 +151,7 @@ if __name__ == '__main__':
     print(f'节点电压数据：{Vm}')
 ```
 
-潮流计算结束后，可以调用`runner.result.powerFlowModify(model)`方法将潮流数据写入项目实例，并在此潮流断面下启动电磁暂态仿真。
+潮流计算结束后，可以调用 `runner.result.powerFlowModify(model)` 方法将潮流数据写入项目实例，并在此潮流断面下启动电磁暂态仿真。
 
 ```python title="启动电磁暂态仿真计算任务" showLineNumbers
     # 将潮流数据写入项目实例
@@ -178,7 +178,7 @@ if __name__ == '__main__':
         time.sleep(0.1)
 ```
 
-也可以在电磁暂态仿真任务计算结束后，即可使用`runner.result`方法来获取计算结果，针对电磁暂态仿真内核提供了输出通道暂态波形数据的获取接口。
+也可以在电磁暂态仿真任务计算结束后，即可使用 `runner.result` 方法来获取计算结果，针对电磁暂态仿真内核提供了输出通道暂态波形数据的获取接口。
 
 ```python title="仿真任务计算结束后获取仿真结果" showLineNumbers
     # 再启动一次电磁暂态仿真任务
@@ -219,8 +219,8 @@ if __name__ == '__main__':
 | ---------------- | :-----------: | :-----------: | 
 | `name` |   #wr1:0    | 通道名称 |
 | `type` |   scatter    | 曲线类型为散点图 |
-| `x` |   [0.0001,···,]    | 曲线的x轴数据列表, 以示波器采样周期为间隔(不是仿真步长) |
-| `y` |   [1.0,···,]    | 曲线的y轴数据列表，仿真结果 |
+| `x` |   [0.0001,···,]    | 曲线的 x 轴数据列表，以示波器采样周期为间隔（不是仿真步长） |
+| `y` |   [1.0,···,]    | 曲线的 y 轴数据列表，仿真结果 |
 
 ### 结果展示
 
@@ -252,7 +252,7 @@ MVar', 'type': 'number'}, {'data': [0, 0, 100, 0, 0, 125, 90, 0, 0], 'name': '<i
 ## 常见问题
 
 
-计算任务结束后，获取潮流计算结果时报`runner.result`没有`getBuses()`方法的错误。
+计算任务结束后，获取潮流计算结果时报 `runner.result` 没有 `getBuses()` 方法的错误。
 
 :   检查计算方案，确保当前计算方案为潮流计算。
 

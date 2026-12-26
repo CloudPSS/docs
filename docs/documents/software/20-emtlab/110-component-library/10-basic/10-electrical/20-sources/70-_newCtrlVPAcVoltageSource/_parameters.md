@@ -37,12 +37,12 @@ Monitoring
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| 3 Phase Source Voltage Vector \[kV\] | `V3p` | 虚拟引脚（输出） | 电压源端电压 <br/> 此处输入电压源电压量测信号的标签(3×1维)，如 Vabc。仅当**电压源相数**为 `Three Phase` 时有效 |
-| 3 Phase Source Current Vector \[kA\] | `I3p` | 虚拟引脚（输出） | 电压源输出电流 <br/> 此处输入电压源电流量测信号的标签(3×1维)，如 Iabc。仅当**电压源相数**为 `Three Phase` 时有效 |
-| RMS Source Voltage \[kV\] | `Vrms` | 虚拟引脚（输出） | 电压源电压均方根值<br/> 此处输入电压源电压有效值量测信号的标签(3×1维)，如 Vrms。仅当**电压源相数**为 `Three Phase` 时有效 |
-| RMS Source Current \[kA\] | `Irms` | 虚拟引脚（输出） | 电压源电流均方根值<br/> 此处输入电压源电流有效值量测信号的标签(3×1维)，如 Irms。仅当**电压源相数**为 `Three Phase` 时有效 |
-| Active Power \[MW\] | `P` | 虚拟引脚（输出） | 有功功率<br/> 此处输入电压源有功功率量测信号的标签(1×1维)，如 P。仅当**电压源相数**为 `Three Phase` 时有效 |
-| Reactive Power \[MVar\] | `Q` | 虚拟引脚（输出） | 无功功率<br/> 此处输入电压源无功功率量测信号的标签(1×1维)，如 Q。仅当**电压源相数**为 `Three Phase` 时有效 |
+| 3 Phase Source Voltage Vector \[kV\] | `V3p` | 虚拟引脚（输出） | 电压源端电压 <br/> 此处输入电压源电压量测信号的标签（3×1 维），如 Vabc。仅当**电压源相数**为 `Three Phase` 时有效 |
+| 3 Phase Source Current Vector \[kA\] | `I3p` | 虚拟引脚（输出） | 电压源输出电流 <br/> 此处输入电压源电流量测信号的标签（3×1 维），如 Iabc。仅当**电压源相数**为 `Three Phase` 时有效 |
+| RMS Source Voltage \[kV\] | `Vrms` | 虚拟引脚（输出） | 电压源电压均方根值<br/> 此处输入电压源电压有效值量测信号的标签（3×1 维），如 Vrms。仅当**电压源相数**为 `Three Phase` 时有效 |
+| RMS Source Current \[kA\] | `Irms` | 虚拟引脚（输出） | 电压源电流均方根值<br/> 此处输入电压源电流有效值量测信号的标签（3×1 维），如 Irms。仅当**电压源相数**为 `Three Phase` 时有效 |
+| Active Power \[MW\] | `P` | 虚拟引脚（输出） | 有功功率<br/> 此处输入电压源有功功率量测信号的标签（1×1 维），如 P。仅当**电压源相数**为 `Three Phase` 时有效 |
+| Reactive Power \[MVar\] | `Q` | 虚拟引脚（输出） | 无功功率<br/> 此处输入电压源无功功率量测信号的标签（1×1 维），如 Q。仅当**电压源相数**为 `Three Phase` 时有效 |
 
 
 </slot>

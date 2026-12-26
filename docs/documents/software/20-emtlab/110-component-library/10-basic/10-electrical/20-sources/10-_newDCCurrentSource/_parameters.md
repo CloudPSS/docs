@@ -13,7 +13,7 @@ Configuration
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | Source Name | `Name` | 文本 | 元件名称  <br/> 此处输入直流电流源的名称（可缺省） |
-| Is This Source Grounded? | `Grnd` | 选择 | 电流源一端是否接地？ <br/>  选择 `Yes` 或 `No` 以使电流源负端接地或不接地 |
+| Is This Source Grounded? | `Grnd` | 选择 | 电流源一端是否接地？<br/>  选择 `Yes` 或 `No` 以使电流源负端接地或不接地 |
 | Rated Current Magnitude | `Im` | 实数 [kA] | 输出电流幅值 |
 | Start\-up Type | `Init` | 选择 | 启动方式  <br/>  选择电流源启动发式为 `Linear Ramp` 或 `Real Pole Ramp` |
 | Current Ramp Up Time | `Tr` | 实数 [s] | 启动时间  <br/>  输入斜坡启动时间，仅当**启动方式**项为 `LinearRamp` 时生效 |

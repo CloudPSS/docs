@@ -10,7 +10,7 @@ All changes will be overwritten by regeneration.
 |:------ |:---- |:----:|:----:|:---- |
 | Mag | `Mag` | 输入 | <samp>3</samp> × <samp>1</samp> | 三相相量幅值 |
 | Ph | `Ph` | 输入 | <samp>3</samp> × <samp>1</samp> | 三相相量相位 |
-| M012 | `M012` | 输出 | <samp>3</samp> × <samp>1</samp> | 序分量幅值(零序、正序、负序) |
-| P012 | `P012` | 输出 | <samp>3</samp> × <samp>1</samp> | 序分量相位(零序、正序、负序) |
+| M012 | `M012` | 输出 | <samp>3</samp> × <samp>1</samp> | 序分量幅值（零序、正序、负序） |
+| P012 | `P012` | 输出 | <samp>3</samp> × <samp>1</samp> | 序分量相位（零序、正序、负序） |
 
 </slot>

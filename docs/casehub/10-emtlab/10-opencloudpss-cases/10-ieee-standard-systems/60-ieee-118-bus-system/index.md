@@ -353,7 +353,7 @@ CloudPSS 与 MatPower 支路潮流计算中有功功率与无功功率的结果�
 IEEE118 节点测试系统在 CloudPSS 平台上潮流计算收敛，并且经过对比，CloudPSS 的潮流结果与 MatPower 的潮流结果高度一致，验证了 IEEE118 节点测试系统算例的正确性。
 
 ## 算例地址
-点击打开模型地址：[**118节点测试系统**](cloudpss:/model/open-cloudpss/IEEE_118_BUS-v1b1)  
+点击打开模型地址：[**118 节点测试系统**](cloudpss:/model/open-cloudpss/IEEE_118_BUS-v1b1)  
 
 ## 参考文献
 

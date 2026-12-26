@@ -23,7 +23,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 边框圆角半径 | `style/border-radius` | px、cm、em、rem
  | 输入边框圆角半径 | 常量 | 输入边框圆角半径 |
@@ -33,7 +33,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 内容
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | URL | `src` |  | 输入网页链接 | 常量 | 输入网页链接，例如：https://cloudpss.net |
 
@@ -46,7 +46,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 2. 在 内容/URL 属性栏中输入 `/` 链接地址，调整一下页面大小，如下图所示
 
-3. 点击工具栏的预览快捷按钮(或者 <kbd>Ctrl</kbd> + <kbd>P</kbd> )，进入预览模式，在预览模式下显示嵌套的网页
+3. 点击工具栏的预览快捷按钮（或者 <kbd>Ctrl</kbd> <kbd>P</kbd>），进入预览模式，在预览模式下显示嵌套的网页
 
 ![创建网页控件](create-webpage-control.png "创建网页控件")
 

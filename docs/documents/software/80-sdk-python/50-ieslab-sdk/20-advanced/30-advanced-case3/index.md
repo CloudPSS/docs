@@ -46,7 +46,7 @@ tags:
 + 实例方法
     | 方法     | 功能 | 
     | ---------------- | :-----------: |     
-    | `Model.getComponentByKey(componentKey: str)`                |  通过key获取对应的元件  |  
+    | `Model.getComponentByKey(componentKey: str)`                |  通过 key 获取对应的元件  |  
     
 
 ### 调用方式
@@ -94,14 +94,14 @@ if __name__ == '__main__':
     maximum_powers = np.arange(700, 901, 50)  # 从700W到900W，步长为100W
     dip_angles = np.arange(20, 61, 10)  # 从20度到60度，步长为20度
 ```
-使用 `np.zeros()` 创建一个与参数范围大小相匹配的数组,用于存储结果。使用 `np.meshgrid()` 基于参数范围创建网格,用于后续的参数扫描。
+使用 `np.zeros()` 创建一个与参数范围大小相匹配的数组，用于存储结果。使用 `np.meshgrid()` 基于参数范围创建网格，用于后续的参数扫描。
 ```python showLineNumbers
     # 初始化结果存储
     results = np.zeros((len(maximum_powers), len(dip_angles)))
     X, Y = np.meshgrid(dip_angles, maximum_powers)  # 创建参数网格
 ```
 **使用嵌套循环遍历参数网格中的每个参数组合。更新数据管理模块和拓扑编辑模块中的参数值**。
-使用 `iesProject.run()` 执行仿真计算。通过 `ies_result.getPlotData()` 获取指定元件 `"PhotovoltaicSys_6"` 的指定数据 `"功率（kW）"`。从获取的数据中提取特定时间点(本例为第 11 个时间点)的有功功率值,并存储在结果数组中。
+使用 `iesProject.run()` 执行仿真计算。通过 `ies_result.getPlotData()` 获取指定元件 `"PhotovoltaicSys_6"` 的指定数据 `"功率（kW）"`。从获取的数据中提取特定时间点（本例为第 11 个时间点）的有功功率值，并存储在结果数组中。
 :::note
 这个过程可能会花费一定的时间。确保网络连接稳定并耐心等待。
 :::
@@ -155,10 +155,10 @@ if __name__ == '__main__':
 
 
 ## 常见问题
-**Q1:参数范围和步长应该如何设置?**  
-A1:参数范围和步长的设置取决于具体的分析需求。一般来说,范围应该覆盖感兴趣的参数区间,步长不宜过大或过小。过大的步长可能导致结果不够精细,忽略重要的变化趋势;过小的步长会增加计算量,延长仿真时间。需要根据实际情况平衡精度和效率。  
-**Q2: 如果我想要修改其他类型的元件参数，应该怎么做？**  
-A2: **修改其他类型元件参数的方法与修改光伏系统参数类似**。首先，使用 `iesProject.dataManageModel.GetItemList('元件类型')` 获取目标元件的信息，然后根据元件的具体参数使用 `model.getComponentByKey("元件键值")` 获取元件对象，并修改相应的参数。您可以根据 [CloudPSS API文档](../../../70-api/50-ieslab/index.md#datamanagemodelgetitemlistdatatype) 来确定正确的参数名称和可接受的参数范围。
+**Q1：参数范围和步长应该如何设置？**  
+A1：参数范围和步长的设置取决于具体的分析需求。一般来说，范围应该覆盖感兴趣的参数区间，步长不宜过大或过小。过大的步长可能导致结果不够精细，忽略重要的变化趋势；过小的步长会增加计算量，延长仿真时间。需要根据实际情况平衡精度和效率。  
+**Q2：如果我想要修改其他类型的元件参数，应该怎么做？**  
+A2: **修改其他类型元件参数的方法与修改光伏系统参数类似**。首先，使用 `iesProject.dataManageModel.GetItemList('元件类型')` 获取目标元件的信息，然后根据元件的具体参数使用 `model.getComponentByKey("元件键值")` 获取元件对象，并修改相应的参数。您可以根据 [CloudPSS API 文档](../../../70-api/50-ieslab/index.md#datamanagemodelgetitemlistdatatype) 来确定正确的参数名称和可接受的参数范围。
 
 ## 完整代码
 ```python showLineNumbers

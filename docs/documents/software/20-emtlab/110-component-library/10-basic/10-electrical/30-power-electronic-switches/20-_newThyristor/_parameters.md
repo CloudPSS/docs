@@ -20,8 +20,8 @@ Configuration
 | Forward Breakover Voltage | `Vfb` | 实数 [kV] | 正向击穿电压<br/>晶闸管正向击穿电压，当正向超过这个数值时，二极管将被正向击穿 |
 | Reverse Withstand Voltage | `Vrw` | 实数 [kV] | 反向耐受电压<br/>晶闸管反向耐受电压，当反向超过这个数值时，二极管将被反向击穿 |
 | Minimum Extinction Time | `Tme` | 实数 [s] | 导通延迟时间<br/>晶闸管导通延迟时间，即从接受到导通信号到电气导通的时间间隔 |
-| Snubber Resistance | `Rs` | 实数 [Ω] | 缓冲电路电阻<br/>晶闸管并联RC缓冲电路的电阻，仅当“有无缓冲电路”选择"Yes"时有效 |
-| Snubber Capacitance | `Cs` | 实数 [μF] | 缓冲电路电容<br/>晶闸管并联RC缓冲电路的电容，仅当“有无缓冲电路”选择"Yes"时有效 |
+| Snubber Resistance | `Rs` | 实数 [Ω] | 缓冲电路电阻<br/>晶闸管并联 RC 缓冲电路的电阻，仅当“有无缓冲电路”选择"Yes"时有效 |
+| Snubber Capacitance | `Cs` | 实数 [μF] | 缓冲电路电容<br/>晶闸管并联 RC 缓冲电路的电容，仅当“有无缓冲电路”选择"Yes"时有效 |
 
 #### Monitoring
 

@@ -41,14 +41,14 @@ import Pins from './_pins.md'
 ![电流表并联](./rlc-2.png "单相并联RLC支路电路")
 
 ## 案例
- 单相串联RLC支路仿真
+ 单相串联 RLC 支路仿真
 
-下图为单相串联RLC支路仿真案例的电路拓扑：
+下图为单相串联 RLC 支路仿真案例的电路拓扑：
 
-![单相串联RLC支路拓扑图](./rlc-case3-topology.png "单相串联RLC支路电路")
+![单相串联 RLC 支路拓扑图](./rlc-case3-topology.png "单相串联RLC支路电路")
 
 运行仿真后，得到单相支路电流波形如下所示：
 
-![单相串联RLC支路电流波形](./rlc-case3-current.png "单相支路电流波形")
+![单相串联 RLC 支路电流波形](./rlc-case3-current.png "单相支路电流波形")
 
 

@@ -51,7 +51,7 @@ tags:
 ### 调用方式
 
 
-使用`Model.fetch(rid)`或者`Model.load(filePath, format="yaml")`静态方法，获取项目实例，对该项目实例调用上述方法进行管理。
+使用 `Model.fetch(rid)` 或者 `Model.load(filePath, format="yaml")` 静态方法，获取项目实例，对该项目实例调用上述方法进行管理。
 
 ## 案例介绍
 
@@ -62,8 +62,8 @@ tags:
 在脚本中调试上述接口前，需要完成以下三个准备工作：
 
 1. 导入 os 和 CloudPSS 模块
-2. 指定项目所在的平台地址，即用户当前使用的平台网址，例如公网平台为`https://cloudpss.net/`
-3. 申请并设置自己账户的 token, token 的申请和注销详见[SDK Token 管理](../../../../50-user-center/40-general-account-settings/30-sdk-token-managemment/index.md)帮助文档
+2. 指定项目所在的平台地址，即用户当前使用的平台网址，例如公网平台为 `https://cloudpss.net/`
+3. 申请并设置自己账户的 token, token 的申请和注销详见 [SDK Token 管理](../../../../50-user-center/40-general-account-settings/30-sdk-token-managemment/index.md) 帮助文档
 
 ```python title="准备工作示例代码" showLineNumbers
 import os
@@ -75,10 +75,10 @@ if __name__ == '__main__':
     cloudpss.setToken('{token}')  
 ```
 
-完成上述准备工作后，即可在脚本中调用**Model 类**提供的相关接口方法。
+完成上述准备工作后，即可在脚本中调用 **Model 类**提供的相关接口方法。
 
 
-+ 使用`Model.fetch(rid)`静态方法，获取指定 rid 的项目实例`model`，项目 rid 由**model/用户账号名称/保存模型算例是输入的唯一ID**构成，
++ 使用 `Model.fetch(rid)` 静态方法，获取指定 rid 的项目实例 `model`，项目 rid 由 **model/用户账号名称/保存模型算例是输入的唯一 ID** 构成，
 可以在 SimStudio 云空间或项目当前页面的浏览器地址中查找
 
 + 调用具体的实例方法获取该项目的详细信息
@@ -103,7 +103,7 @@ if __name__ == '__main__':
     print(f'项目的上下文相关信息为：{context}')
 ```
 
-还可以使用`Model.create(model)`静态方法，新建项目，调用实例方法给该项目添加参数/计算方案，保存项目。
+还可以使用 `Model.create(model)` 静态方法，新建项目，调用实例方法给该项目添加参数/计算方案，保存项目。
 
 ```python title="新建项目、添加参数/计算方案及保存项目代码" showLineNumbers
     model.rid = 'model/Maxwell/IEEE_1' # 修改该项目实例的 rid 
@@ -159,9 +159,9 @@ if __name__ == '__main__':
 
 ## 常见问题
 
-为什么调用`model.addJob(job)`和`model.addConfig(config)`添加参数和计算方案后，SimStudio 工作台中该仿真项目没有添加相应的参数和计算方案？
+为什么调用 `model.addJob(job)` 和 `model.addConfig(config)` 添加参数和计算方案后，SimStudio 工作台中该仿真项目没有添加相应的参数和计算方案？
 
-:   方案只是添加到了项目实例中，需要使用`Model.update(model)`方法在更新项目。
+:   方案只是添加到了项目实例中，需要使用 `Model.update(model)` 方法在更新项目。
 
 {/* 如何新建空白模型项目？
 

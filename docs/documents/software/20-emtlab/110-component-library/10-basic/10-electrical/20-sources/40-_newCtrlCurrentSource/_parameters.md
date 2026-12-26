@@ -13,7 +13,7 @@ Configuration
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | Source Name | `Name` | 文本 | 元件名称  <br/>  此处输入受控电流源的名称（可缺省） |
-| Is This Source Grounded? | `Grnd` | 选择 | 电源一端是否接地？ <br/>  选择 `Yes` 或 `No` 以使电流源负端接地或不接地 |
+| Is This Source Grounded? | `Grnd` | 选择 | 电源一端是否接地？<br/>  选择 `Yes` 或 `No` 以使电流源负端接地或不接地 |
 
 #### Monitoring
 

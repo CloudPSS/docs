@@ -26,7 +26,7 @@ import Pins from './_pins.md'
 <Pins/>
 
 ### 使用说明
-PSASP的PSS-1型电力系统稳定器控制框图如下所示。
+PSASP 的 PSS-1 型电力系统稳定器控制框图如下所示。
 
 ![等效图](./PSASP_PSS_1.png)
 

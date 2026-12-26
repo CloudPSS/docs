@@ -12,7 +12,7 @@ tags:
 
 ## 功能定义
 
-CloudPSS EMTLab 可凭借高性能实时仿真器 [CloudPSS MiniRT](../../../../hardware/10-desktop-type/10-cloudpss-mini/index.md) 或 [CloudPSS ProRT](../../../../hardware/20-rack-type/10-cloudpss-pro/index.md) ，以及数模转换枢纽 [CloudPSS I/O Signal Hub](../../../../hardware/10-desktop-type/20-cloudpss-io-signal-hub/index.md)，实现联合实时仿真的应用。
+CloudPSS EMTLab 可凭借高性能实时仿真器 [CloudPSS MiniRT](../../../../hardware/10-desktop-type/10-cloudpss-mini/index.md) 或 [CloudPSS ProRT](../../../../hardware/20-rack-type/10-cloudpss-pro/index.md)，以及数模转换枢纽 [CloudPSS I/O Signal Hub](../../../../hardware/10-desktop-type/20-cloudpss-io-signal-hub/index.md)，实现联合实时仿真的应用。
 
 ## 功能说明
 ### 硬件平台
@@ -29,7 +29,7 @@ CloudPSS-RT 可配置 1 - 3 块 FPGA 通信/计算卡，每块 FPGA 通信/计�
 
 当使用 SFP 光纤接口与其它仿真平台的仿真器通信时，需要定制开发通信协议。  
     
-CloudPSS-RT 的 SFP 光纤接口可采用 **Aurora** 通信协议。Aurora 协议是 Xilinx 公司提供的一个开放、免费的链路层协议，可进行点对点的串行数据传输，具有高效、稳定和简单易用的特点。Aurora 协议允许器件之间通过多个通道绑定进行通信。单个通道可实现 750Mbit/s - 6.5Gbit/s的通信传输，多个通道的组合可实现几十 Gbit/s 甚至上百 Gbit/s 的通信传输。Aurora 协议的链路结构如下图所示。
+CloudPSS-RT 的 SFP 光纤接口可采用 **Aurora** 通信协议。Aurora 协议是 Xilinx 公司提供的一个开放、免费的链路层协议，可进行点对点的串行数据传输，具有高效、稳定和简单易用的特点。Aurora 协议允许器件之间通过多个通道绑定进行通信。单个通道可实现 750Mbit/s - 6.5Gbit/s 的通信传输，多个通道的组合可实现几十 Gbit/s 甚至上百 Gbit/s 的通信传输。Aurora 协议的链路结构如下图所示。
 
 ![Aurora 协议链路结构图 =x220](./2.png "Aurora 协议链路结构图")
 
@@ -179,6 +179,6 @@ import TabItem from '@theme/TabItem';
 :   
     CloudPSS 采用主从式的同步机制，从仿真器跟随主仿真器的同步信号保持数据交互同步。因此，在联合仿真中，仿真器之间会存在通信延迟，但为了确保稳定的数据交互，该通信延迟被设计为一个与仿真积分步长相关的固定值，一般是仿真积分步长的整数倍。  
         
-    通信延迟与仿真平台的仿真计算时序有关。以 CloudPSS 与 RT-LAB 通过 SFP 光纤接口的联合仿真为例，在CloudPSS 中，一个仿真时步内，先计算控制系统，再计算电气系统；而在 RT-LAB 中，一个仿真时步内，先计算电气系统，再计算控制系统。因此，由于仿真计算时序的不同，CloudPSS 与 RT-LAB 的控制结果实际上相差了 2 个时步，通信延迟也为 2 个仿真积分步长的固定通信延迟。若设置仿真积分步长为 20us，则 CloudPSS 与 RT-LAB 的通信延迟为 40us，可以借助 Bergeron 传输线模型的波过程延时隐藏通信延迟。
+    通信延迟与仿真平台的仿真计算时序有关。以 CloudPSS 与 RT-LAB 通过 SFP 光纤接口的联合仿真为例，在 CloudPSS 中，一个仿真时步内，先计算控制系统，再计算电气系统；而在 RT-LAB 中，一个仿真时步内，先计算电气系统，再计算控制系统。因此，由于仿真计算时序的不同，CloudPSS 与 RT-LAB 的控制结果实际上相差了 2 个时步，通信延迟也为 2 个仿真积分步长的固定通信延迟。若设置仿真积分步长为 20us，则 CloudPSS 与 RT-LAB 的通信延迟为 40us，可以借助 Bergeron 传输线模型的波过程延时隐藏通信延迟。
     
     具体的实现方法可联系 CloudPSS 技术人员。

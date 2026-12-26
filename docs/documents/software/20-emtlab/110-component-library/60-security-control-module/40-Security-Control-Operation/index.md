@@ -40,12 +40,12 @@ import TabItem from '@theme/TabItem';
 
 可通过元件向导进行故障的设置：
 
-- 以**10 机 39 节点标准测试系统**为例，第一次拖拽安控-操作元件到图纸中可自动弹出元件的向导界面。
+- 以 **10 机 39 节点标准测试系统**为例，第一次拖拽安控-操作元件到图纸中可自动弹出元件的向导界面。
 
 ![操作元件向导界面](./operation-guide-1.png)
 
 
-- 在**操作类型**选项中选择**负荷百分比**，在**P切除比例**参数栏填写0.2，代表将切除20%的有功负荷；在**Q切除比例**参数栏填写0.2，代表将切除20%的无功负荷。
+- 在**操作类型**选项中选择**负荷百分比**，在 **P 切除比例**参数栏填写 0.2，代表将切除 20% 的有功负荷；在 **Q 切除比例**参数栏填写 0.2，代表将切除 20% 的无功负荷。
   
 ![按比例切负荷向导界面](./operation-load-guide-1.png)
 
@@ -60,9 +60,9 @@ import TabItem from '@theme/TabItem';
 
 可以看到，元件的参数列表中已经自动配置了相应的参数，包括待操作的负荷列表、有功和无功的比例等。
 
-- 拖入一个[阶跃发生器](docs/documents/software/20-emtlab/110-component-library/10-basic/20-control/80-control-signal-generators/80-_newStepGen/index.md)元件，作为切除负荷操作的触发信号，设置其在3s时动作，从0阶跃到1。
+- 拖入一个 [阶跃发生器](docs/documents/software/20-emtlab/110-component-library/10-basic/20-control/80-control-signal-generators/80-_newStepGen/index.md) 元件，作为切除负荷操作的触发信号，设置其在 3s 时动作，从 0 阶跃到 1。
 
-- 根据[量测和输出系统](docs/documents/software/20-emtlab/50-emts/30-meters-and-outputs/index.md) 配置操作模块的曲线输出，包括所有20个负荷的有功功率、无功功率、端口电压，如下图所示。
+- 根据 [量测和输出系统](docs/documents/software/20-emtlab/50-emts/30-meters-and-outputs/index.md) 配置操作模块的曲线输出，包括所有 20 个负荷的有功功率、无功功率、端口电压，如下图所示。
 
 ![负荷切除操作元件的输出](./operation-load-output.png)
   
@@ -84,12 +84,12 @@ import TabItem from '@theme/TabItem';
 
 可通过元件向导进行故障的设置：
 
-- 以**10 机 39 节点标准测试系统**为例，第一次拖拽安控-操作元件到图纸中可自动弹出元件的向导界面。
+- 以 **10 机 39 节点标准测试系统**为例，第一次拖拽安控-操作元件到图纸中可自动弹出元件的向导界面。
 
 ![操作元件向导界面](./operation-guide-1.png)
 
 
-- 在**操作类型**选项中选择**切机**，点击**下一步**按钮进入第二页向导界面。这里可以选择需要切除的电机，只有被选中的元件才会切除。这里以切除Gen31和Gen35两台电机为例。
+- 在**操作类型**选项中选择**切机**，点击**下一步**按钮进入第二页向导界面。这里可以选择需要切除的电机，只有被选中的元件才会切除。这里以切除 Gen31 和 Gen35 两台电机为例。
   
 ![选择切机向导界面](operation-gen-guide.png)
 
@@ -99,9 +99,9 @@ import TabItem from '@theme/TabItem';
 
 可以看到，元件的参数列表中已经自动配置了相应的参数，包括待电机等。
 
-- 拖入一个[阶跃发生器](docs/documents/software/20-emtlab/110-component-library/10-basic/20-control/80-control-signal-generators/80-_newStepGen/index.md)元件，作为切除负荷操作的触发信号，设置其在3s时动作，从0阶跃到1。
+- 拖入一个 [阶跃发生器](docs/documents/software/20-emtlab/110-component-library/10-basic/20-control/80-control-signal-generators/80-_newStepGen/index.md) 元件，作为切除负荷操作的触发信号，设置其在 3s 时动作，从 0 阶跃到 1。
 
-- 根据[量测和输出系统](docs/documents/software/20-emtlab/50-emts/30-meters-and-outputs/index.md) 配置待切除的两台电机的有功、无功输出，如下图所示。
+- 根据 [量测和输出系统](docs/documents/software/20-emtlab/50-emts/30-meters-and-outputs/index.md) 配置待切除的两台电机的有功、无功输出，如下图所示。
 
 ![待操作的电机功率输出](./operation-gen-output.png)
 
@@ -114,7 +114,7 @@ import TabItem from '@theme/TabItem';
 
 ![电机有功、无功功率](./operation-gen-results.png)
 
-可见，被选中的两台电机在3s时被切除。
+可见，被选中的两台电机在 3s 时被切除。
 
 
 </TabItem>

@@ -24,7 +24,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 显示头部 | `showHeader` |  | 是否显示头部 | 开关 | 是否显示头部，默认为否 |
 | 显示消息详情 | `showMessageDetails` |  | 是否显示消息详情 | 开关 | 是否显示消息详情，默认为否 |
@@ -34,7 +34,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 内容
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 结果 ID | `key` |  | 输入查看的结果 ID | 常量 | 查看的结果 ID  |
 | 消息 key | `messageKey` |  | 查看的消息 ID | 表格 | 查看的消息 ID，省略可以显示所有消息，默认显示所有消息  |
@@ -50,15 +50,15 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 3. 创建函数资源 asset1，选择资源类型为函数
 
-4. 配置函数资源 asset1，点击`选择资源`，绑定 `rid` 为 `function/Maxwell/demo` 的示例函数
+4. 配置函数资源 asset1，点击 `选择资源`，绑定 `rid` 为 `function/Maxwell/demo` 的示例函数
 
-5. 鼠标选中选择器 A 的事件/点击属性栏，按下<kbd> Ctrl </kbd> 输入 `$asset1.start()`
+5. 鼠标选中选择器 A 的事件/点击属性栏，按下 <kbd>Ctrl</kbd> 输入 `$asset1.start()`
 
 6. 鼠标选中选择器 B 的内容/结果 ID 属性栏，切换到 fx 表达式模式输入 `$asset1.job.id`；
 
-7. 鼠标选中选择器 B 的内容/消息 key 属性栏点击新增 `plot-1`；或是在 fx  表达式模式下设置为 `[plot-1]`
+7. 鼠标选中选择器 B 的内容/消息 key 属性栏点击新增 `plot-1`；或是在 fx 表达式模式下设置为 `[plot-1]`
 
-8. 点击工具栏的预览快捷按钮(或者 <kbd>Ctrl</kbd> + <kbd>P</kbd> )，进入预览模式，点击操作按钮运行 `function/Maxwell/demo` 示例函数，并显示出运行结果
+8. 点击工具栏的预览快捷按钮（或者 <kbd>Ctrl</kbd> <kbd>P</kbd>），进入预览模式，点击操作按钮运行 `function/Maxwell/demo` 示例函数，并显示出运行结果
 
 ![创建按钮控件](create-button-control.png "创建按钮控件")
 

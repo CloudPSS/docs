@@ -17,10 +17,10 @@ Configuration
 | Integral Gain | `I` | 实数 | 积分增益 |
 | Base Voltage | `Vb` | 实数 [kV] | 电压基值 |
 | Base Frequency | `F` | 实数 [Hz] | 频率基值 |
-| Offset Angle to PLO | `Offset` | 实数 [Deg] | PLO输出波形相移 |
-| Initialization Time | `T` | 实数 [s] | 启动时间，即PLO输出屏蔽时间 |
-| Upper Tracking Limit | `UL` | 实数 [p\.u\.] | 被跟踪频率上限(标幺值) |
-| Lower Tracking Limit | `LL` | 实数 [p\.u\.] | 被跟踪频率下限(标幺值) |
+| Offset Angle to PLO | `Offset` | 实数 [Deg] | PLO 输出波形相移 |
+| Initialization Time | `T` | 实数 [s] | 启动时间，即 PLO 输出屏蔽时间 |
+| Upper Tracking Limit | `UL` | 实数 [p\.u\.] | 被跟踪频率上限（标幺值） |
+| Lower Tracking Limit | `LL` | 实数 [p\.u\.] | 被跟踪频率下限（标幺值） |
 
 #### Monitoring
 

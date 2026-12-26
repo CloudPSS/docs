@@ -13,8 +13,8 @@ Configuration
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | Name | `Name` | 文本 | 元件名称<br/>此处输入零点环节的名称（可缺省） |
-| Gain | `kp` | 实数 | 增益<br/>零点环节的增益系数$G$ |
-| Time Constant | `ti` | 实数 [s] | 时间常数<br/>零点环节的时间常数$T$ |
+| Gain | `kp` | 实数 | 增益<br/>零点环节的增益系数 $G$ |
+| Time Constant | `ti` | 实数 [s] | 时间常数<br/>零点环节的时间常数 $T$ |
 | Initialization Type | `InitType` | 选择 | 初始化方法<br/>选择该环节的初始化方法为 `稳态` 或 `任意值` |
 | Initial Value | `Init` | 实数 | 初始值<br/>零点环节的初始值 |
 | Limit Output? | `Lim` | 选择 | 是否限制输出<br/>选择是否限制该环节的输出，可配置为 `Fixed Limits` 或 `Dynamic Limits` |

@@ -6,46 +6,46 @@ All changes will be overwritten by regeneration.
 
 <slot class="model-parameters">
 
-#### 调节系统模型5（GN）
+#### 调节系统模型 5（GN）
 
-调节系统模型5（GN）
+调节系统模型 5（GN）
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | Kmh | `Kmh` | 实数 [p\.u\.] | 电机额定有功与电机额定容量的比值，Kmh=P_H/S_B |
-| T1 | `GN_T1` | 实数 [s] | 转速测量环节时间常数T1（秒） |
-| Tr1 | `GN_Tr1` | 实数 [s] | 频率测量的时间常数（ s） |
-| DB1\_NEG | `GN_DB1_NEG` | 实数 [p\.u\.] | 转速调节死区负向（ pu，额定频率为基准） |
-| DB1\_POS | `GN_DB1_POS` | 实数 [p\.u\.] | 转速调节死区正向（ pu，额定频率为基准） |
-| DB\_MAX1 | `GN_DB_MAX1` | 实数 [p\.u\.] | 一次调频上限（ pu，额定频率为基准） |
-| DB\_MIN1 | `GN_DB_MIN1` | 实数 [p\.u\.] | 一次调频下限（ pu，额定频率为基准） |
+| T1 | `GN_T1` | 实数 [s] | 转速测量环节时间常数 T1（秒） |
+| Tr1 | `GN_Tr1` | 实数 [s] | 频率测量的时间常数（s） |
+| DB1\_NEG | `GN_DB1_NEG` | 实数 [p\.u\.] | 转速调节死区负向（pu，额定频率为基准） |
+| DB1\_POS | `GN_DB1_POS` | 实数 [p\.u\.] | 转速调节死区正向（pu，额定频率为基准） |
+| DB\_MAX1 | `GN_DB_MAX1` | 实数 [p\.u\.] | 一次调频上限（pu，额定频率为基准） |
+| DB\_MIN1 | `GN_DB_MIN1` | 实数 [p\.u\.] | 一次调频下限（pu，额定频率为基准） |
 | Kw | `GN_Kw` | 实数 | 频率偏差放大倍数 |
-| Kp | `GN_Kp` | 实数 | PID比例环节倍数KP |
-| Kd | `GN_Kd` | 实数 | PID微分环节倍数KD |
-| Td | `GN_Td` | 实数 [s] | PID微分环节时间常数(s) |
-| Ki | `GN_Ki` | 实数 | PID积分环节倍数KI |
-| INTG\_MAX | `GN_INTG_MAX` | 实数 [p\.u\.] | PID积分环节限幅上限INTG_MAX |
-| INTG\_MIN | `GN_INTG_MIN` | 实数 [p\.u\.] | PID积分环节限幅下限INTG_MIN |
+| Kp | `GN_Kp` | 实数 | PID 比例环节倍数 KP |
+| Kd | `GN_Kd` | 实数 | PID 微分环节倍数 KD |
+| Td | `GN_Td` | 实数 [s] | PID 微分环节时间常数（s） |
+| Ki | `GN_Ki` | 实数 | PID 积分环节倍数 KI |
+| INTG\_MAX | `GN_INTG_MAX` | 实数 [p\.u\.] | PID 积分环节限幅上限 INTG_MAX |
+| INTG\_MIN | `GN_INTG_MIN` | 实数 [p\.u\.] | PID 积分环节限幅下限 INTG_MIN |
 
-#### 调节系统模型GN继续卡（GN\+）
+#### 调节系统模型 GN 继续卡（GN\+）
 
-调节系统模型GN继续卡（GN+）
+调节系统模型 GN 继续卡（GN+）
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| T2 | `GN_T2` | 实数 [s] | 功率测量的延迟时间（ s） |
-| Tr2 | `GN_Tr2` | 实数 [s] | 功率测量的时间常数（ s） |
+| T2 | `GN_T2` | 实数 [s] | 功率测量的延迟时间（s） |
+| Tr2 | `GN_Tr2` | 实数 [s] | 功率测量的时间常数（s） |
 | Ep | `GN_Ep` | 实数 | 功率模式系数 |
-| DP\_MAX | `GN_DP_MAX` | 实数 [p\.u\./s] | 功率速度限制上限（ pu/s） |
-| DP\_MIN | `GN_DP_MIN` | 实数 [p\.u\./s] | 功率速度限制下限（ pu/s） |
-| DB2\_NEG | `GN_DB2_NEG` | 实数 [p\.u\.] | 功率调节死区负向（ pu，本机额定功率为基准） |
-| DB2\_POS | `GN_DB2_POS` | 实数 [p\.u\.] | 功率调节死区正向（ pu，本机额定功率为基准） |
-| Kp2 | `GN_Kp2` | 实数 | PID比例环节放大系数2 |
-| Ki2 | `GN_Ki2` | 实数 | PID积分环节放大系数2 |
-| Kd2 | `GN_Kd2` | 实数 | PID微分环节放大系数2 |
-| Td2 | `GN_Td2` | 实数 [s] | PID微分环节时间常数2（ s） |
-| INTG\_MAX2 | `GN_INTG_MAX2` | 实数 [p\.u\.] | 积分环节输出限幅上限2 |
-| INTG\_MIN2 | `GN_INTG_MIN2` | 实数 [p\.u\.] | 积分环节输出限幅下限2 |
+| DP\_MAX | `GN_DP_MAX` | 实数 [p\.u\./s] | 功率速度限制上限（pu/s） |
+| DP\_MIN | `GN_DP_MIN` | 实数 [p\.u\./s] | 功率速度限制下限（pu/s） |
+| DB2\_NEG | `GN_DB2_NEG` | 实数 [p\.u\.] | 功率调节死区负向（pu，本机额定功率为基准） |
+| DB2\_POS | `GN_DB2_POS` | 实数 [p\.u\.] | 功率调节死区正向（pu，本机额定功率为基准） |
+| Kp2 | `GN_Kp2` | 实数 | PID 比例环节放大系数 2 |
+| Ki2 | `GN_Ki2` | 实数 | PID 积分环节放大系数 2 |
+| Kd2 | `GN_Kd2` | 实数 | PID 微分环节放大系数 2 |
+| Td2 | `GN_Td2` | 实数 [s] | PID 微分环节时间常数 2（s） |
+| INTG\_MAX2 | `GN_INTG_MAX2` | 实数 [p\.u\.] | 积分环节输出限幅上限 2 |
+| INTG\_MIN2 | `GN_INTG_MIN2` | 实数 [p\.u\.] | 积分环节输出限幅下限 2 |
 
 #### GN\#卡
 
@@ -53,24 +53,24 @@ GN#卡
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| T3 | `GN_T3` | 实数 [s] | 开度测量的延迟时间（ s） |
-| Tr3 | `GN_Tr3` | 实数 [s] | 开度测量的时间常数（ s） |
-| DB3\_NEG | `GN_DB3_NEG` | 实数 [p\.u\.] | 开度调节死区负向（ pu） |
-| DB3\_POS | `GN_DB3_POS` | 实数 [p\.u\.] | 开度调节死区正向（ pu） |
+| T3 | `GN_T3` | 实数 [s] | 开度测量的延迟时间（s） |
+| Tr3 | `GN_Tr3` | 实数 [s] | 开度测量的时间常数（s） |
+| DB3\_NEG | `GN_DB3_NEG` | 实数 [p\.u\.] | 开度调节死区负向（pu） |
+| DB3\_POS | `GN_DB3_POS` | 实数 [p\.u\.] | 开度调节死区正向（pu） |
 | Bp | `GN_Bp` | 实数 | 开度模式系数 |
-| PID\_MAX | `GN_PID_MAX` | 实数 [p\.u\.] | PID输出限幅上限 |
-| PID\_MIN | `GN_PID_MIN` | 实数 [p\.u\.] | PID输出限幅下限 |
-| PID\_MAX2 | `GN_PID_MAX2` | 实数 [p\.u\.] | PID输出限幅上限2 |
-| PID\_MIN2 | `GN_PID_MIN2` | 实数 [p\.u\.] | PID输出限幅下限2 |
-| DY\_MAX | `GN_DY_MAX` | 实数 [p\.u\./s] | 整体输出速度限制上限2（ pu/s） |
-| DY\_MIN | `GN_DY_MIN` | 实数 [p\.u\./s] | 整体输出速度限制下限2（ pu/s） |
-| \[TYP\] 模式选择 | `GN_TYP` | 选择 | 模式选择（ 1-功率模式， 2-开度模式） |
-| \[TYP2\] 反馈信号选择 | `GN_TYP2` | 选择 | 反馈信号选择（ 0-输入信号Y， 1-输入信号PIDOUT） |
-| \[YSIG\] 输入位置选择 | `GN_YSIG` | 选择 | 输入位置选择（ 1-积分输入， 2-PID输入） |
+| PID\_MAX | `GN_PID_MAX` | 实数 [p\.u\.] | PID 输出限幅上限 |
+| PID\_MIN | `GN_PID_MIN` | 实数 [p\.u\.] | PID 输出限幅下限 |
+| PID\_MAX2 | `GN_PID_MAX2` | 实数 [p\.u\.] | PID 输出限幅上限 2 |
+| PID\_MIN2 | `GN_PID_MIN2` | 实数 [p\.u\.] | PID 输出限幅下限 2 |
+| DY\_MAX | `GN_DY_MAX` | 实数 [p\.u\./s] | 整体输出速度限制上限 2（pu/s） |
+| DY\_MIN | `GN_DY_MIN` | 实数 [p\.u\./s] | 整体输出速度限制下限 2（pu/s） |
+| \[TYP\] 模式选择 | `GN_TYP` | 选择 | 模式选择（1-功率模式，2-开度模式） |
+| \[TYP2\] 反馈信号选择 | `GN_TYP2` | 选择 | 反馈信号选择（0-输入信号 Y，1-输入信号 PIDOUT） |
+| \[YSIG\] 输入位置选择 | `GN_YSIG` | 选择 | 输入位置选择（1-积分输入，2-PID 输入） |
 
-#### GNC卡
+#### GNC 卡
 
-GNC卡
+GNC 卡
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
@@ -79,25 +79,25 @@ GNC卡
 | FC\_POS | `GN_FC_POS` | 实数 [p\.u\.] | 切换频率频差（高频） |
 | Tdelay1 | `GN_Tdelay1` | 实数 [s] | 大网切换到孤网模式的判断时间（s） |
 | Tdelay2 | `GN_Tdelay2` | 实数 [s] | 孤网切换到大网模式的判断时间（s） |
-| DBI\_NEG | `GN_DBI_NEG` | 实数 [p\.u\.] | 孤网转速调节死区负向（ pu，额定频率为基准） |
-| DBI\_POS | `GN_DBI_POS` | 实数 [p\.u\.] | 孤网转速调节死区正向（ pu，额定频率为基准） |
-| DB\_MAXI | `GN_DB_MAXI` | 实数 [p\.u\.] | 孤网一次调频上限（ pu，额定频率为基准） |
-| DB\_MINI | `GN_DB_MINI` | 实数 [p\.u\.] | 孤网一次调频下限（ pu，额定频率为基准） |
-| Kpi | `GN_Kpi` | 实数 | 孤网PID比例环节放大系数 |
-| Kii | `GN_Kii` | 实数 | 孤网PID积分环节放大系数 |
-| Kdi | `GN_Kdi` | 实数 | 孤网PID微分环节放大系数 |
-| Tdi | `GN_Tdi` | 实数 [s] | 孤网PID微分环节时间常数（ s） |
+| DBI\_NEG | `GN_DBI_NEG` | 实数 [p\.u\.] | 孤网转速调节死区负向（pu，额定频率为基准） |
+| DBI\_POS | `GN_DBI_POS` | 实数 [p\.u\.] | 孤网转速调节死区正向（pu，额定频率为基准） |
+| DB\_MAXI | `GN_DB_MAXI` | 实数 [p\.u\.] | 孤网一次调频上限（pu，额定频率为基准） |
+| DB\_MINI | `GN_DB_MINI` | 实数 [p\.u\.] | 孤网一次调频下限（pu，额定频率为基准） |
+| Kpi | `GN_Kpi` | 实数 | 孤网 PID 比例环节放大系数 |
+| Kii | `GN_Kii` | 实数 | 孤网 PID 积分环节放大系数 |
+| Kdi | `GN_Kdi` | 实数 | 孤网 PID 微分环节放大系数 |
+| Tdi | `GN_Tdi` | 实数 [s] | 孤网 PID 微分环节时间常数（s） |
 | Bpi | `GN_Bpi` | 实数 | 孤网模式下的开度模式系数 |
 
-#### GN 模式D
+#### GN 模式 D
 
-GN 模式D
+GN 模式 D
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | dP1 | `GN_dP1` | 实数 [p\.u\.] | 功率差值门槛值 1 |
 | dP2 | `GN_dP2` | 实数 [p\.u\.] | 功率差值门槛值 2 |
-| Kp3 | `GN_Kp3` | 实数 | PID调节比例倍数 |
+| Kp3 | `GN_Kp3` | 实数 | PID 调节比例倍数 |
 | Ki3 | `GN_Ki3` | 实数 | PID 调节积分倍数 |
 | Kd3 | `GN_Kd3` | 实数 | PID 调节微分倍数 |
 | Td3 | `GN_Td3` | 实数 | PID 调节时间常数 |
@@ -115,13 +115,13 @@ GN 模式D
 | Pmax | `GA_Pmax` | 实数 [p\.u\.] | 最大原动机输出功率（油动机最大行程或调门最大开度） |
 | Pmin | `GA_Pmin` | 实数 [p\.u\.] | 最小原动机输出功率（油动机最小行程或调门最小开度） |
 | T1 | `GA_T1` | 实数 [s] | 油动机行程反馈环节（LVDT）时间（秒） |
-| Kp | `GA_Kp` | 实数 [p\.u\.] | PID模块比例放大环节倍数 |
-| Kd \(Td\) | `GA_Kd` | 实数 [p\.u\.] | PID模块微分环节倍数 |
-| Ki | `GA_Ki` | 实数 [p\.u\.] | PID模块积分环节倍数 |
-| INTG\_MAX | `GA_INTG_MAX` | 实数 [p\.u\.] | PID模块积分环节限幅最大值 |
-| INTG\_MIN | `GA_INTG_MIN` | 实数 [p\.u\.] | PID模块积分环节限幅最小值 |
-| PID\_MAX | `GA_PID_MAX` | 实数 [p\.u\.] | PID模块输出的限幅最大值 |
-| PID\_MIN | `GA_PID_MIN` | 实数 [p\.u\.] | PID模块输出的限幅最小值 |
+| Kp | `GA_Kp` | 实数 [p\.u\.] | PID 模块比例放大环节倍数 |
+| Kd \(Td\) | `GA_Kd` | 实数 [p\.u\.] | PID 模块微分环节倍数 |
+| Ki | `GA_Ki` | 实数 [p\.u\.] | PID 模块积分环节倍数 |
+| INTG\_MAX | `GA_INTG_MAX` | 实数 [p\.u\.] | PID 模块积分环节限幅最大值 |
+| INTG\_MIN | `GA_INTG_MIN` | 实数 [p\.u\.] | PID 模块积分环节限幅最小值 |
+| PID\_MAX | `GA_PID_MAX` | 实数 [p\.u\.] | PID 模块输出的限幅最大值 |
+| PID\_MIN | `GA_PID_MIN` | 实数 [p\.u\.] | PID 模块输出的限幅最小值 |
 
 #### 电液伺服系统模型（GA\+）
 
@@ -154,7 +154,7 @@ Numerical Integration Configuration
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| Enable Loop Iteration | `Enab_Loop_Iter` | 布尔 | 允许利用迭代解环，可以解决部分数值不稳定问题，提高计算精度，但会降低效率。建议在Kf>0时开启。 |
+| Enable Loop Iteration | `Enab_Loop_Iter` | 布尔 | 允许利用迭代解环，可以解决部分数值不稳定问题，提高计算精度，但会降低效率。建议在 Kf>0 时开启。 |
 | Max Loop Iteration | `Max_Loop_Iter` | 实数 | 解环时的最大迭代次数 |
 | Tolerance | `Tol_Loop_Iter` | 实数 | 解环迭代收敛的容许误差。 |
 

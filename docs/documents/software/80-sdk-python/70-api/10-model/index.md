@@ -142,7 +142,7 @@ model.save('newKey') # 另存为新的项目
 :::note
 - key 不为空时如果远程存在相同的资源名称时将覆盖远程项目。
 - key 为空时如果项目 rid 不存在则抛异常，需要重新设置 key。
-- 如果保存时，当前用户不是该项目的拥有者时，将重新创建项目，重建项目时如果参数的 key 为空将使用当前当前项目的 key 作为资源的 key ，当资源的 key 和远程冲突时保存失败
+- 如果保存时，当前用户不是该项目的拥有者时，将重新创建项目，重建项目时如果参数的 key 为空将使用当前当前项目的 key 作为资源的 key，当资源的 key 和远程冲突时保存失败
 :::
 
 ### `model.createJob(jobType, name)`
@@ -247,7 +247,7 @@ config = model.getModelConfig('config 1')
 ### `model.addComponent(definition, label, args, pins, canvas=None, position=None, size=None)`
 
 - 实例方法
-- `definition`: [String][String]；元件定义，元件的Rid
+- `definition`: [String][String]；元件定义，元件的 Rid
 - `label`: [String][String]；元件标签
 - `args`: [Dict][Dict]；元件参数数据
 - `pins`: [Dict][Dict]；元件引脚数据
@@ -281,7 +281,7 @@ component = model.addComponent(
 ### `model.updateComponent(key, label=None, args=None, pins=None, canvas=None, position=None, size=None)`
 
 - 实例方法
-- `key`: [String][String]；元件key
+- `key`: [String][String]；元件 key
 - `label`: [String][String]；元件标签，默认为 None
 - `args`: [Dict][Dict]；元件参数数据，默认为 None
 - `pins`: [Dict][Dict]；元件引脚数据，默认为 None
@@ -312,7 +312,7 @@ model.updateComponent(component.id, label='电阻2')
 ### `model.removeComponent(key)`
 
 - 实例方法
-- `key`: [String][String]；元件key
+- `key`: [String][String]；元件 key
 - Returns: [Boolean][Boolean]；True or False
 
 删除元件。
@@ -353,7 +353,7 @@ components = model.getAllComponents()
 - `key`: [String][String]；元件 key
 - Returns: [Component](#class-component)；返回指定 key 的元件实例
 
-获取指定key的元件。
+获取指定 key 的元件。
 
 ```python showLineNumbers
 model = Model.fetch("model/Demo/demo") # 获取指定 rid 的项目
@@ -378,7 +378,7 @@ component = model.getComponentsByRid('rid')
 ### `model.fetchTopology(implementType, config, maximumDepth)`
 
 - 实例方法
-- `implementType`: [String][String]；拓扑实现类型，默认为`emtp`
+- `implementType`: [String][String]；拓扑实现类型，默认为 `emtp`
 - `config`: [Dict][Dict]；拓扑实现配置
 - `maximumDepth`: [Number][Number]；拓扑最大递归深度，用于自定义项目中使用 diagram 实现元件展开情况
 - Returns: [ModelTopology](#class-modeltopology)；返回一个拓扑实例

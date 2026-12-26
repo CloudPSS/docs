@@ -12,7 +12,7 @@ Parameters
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| Mode | `Mode` | 选择 | 当A1 ~ A6都为0时，选择Disable A1 ~ A6，当A1 ~ A6都不为0时，选择Enable A1 ~ A6 |
+| Mode | `Mode` | 选择 | 当 A1 ~ A6 都为 0 时，选择 Disable A1 ~ A6，当 A1 ~ A6 都不为 0 时，选择 Enable A1 ~ A6 |
 | A1 | `A1` | 实数 | Notch filter parameters |
 | A2 | `A2` | 实数 | Notch filter parameters |
 | A3 | `A3` | 实数 | Notch filter parameters |

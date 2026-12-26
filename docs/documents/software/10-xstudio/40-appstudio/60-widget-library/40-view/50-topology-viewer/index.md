@@ -23,7 +23,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 背景 | `style/background` |  | 显示背景 | 颜色选择器 | 点击背景颜色，弹出颜色选择器自定义背景颜色，同时允许用户上传图片自定义背景 |
 | 高亮颜色 | `style/--highlight` |  | 显示高亮颜色 | 颜色选择器 | 点击高亮颜色，弹出颜色选择器自定义高亮颜色，默认为 yellow |
@@ -34,7 +34,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 内容
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 模型 RID | `rid` |   | 模型 RID | 字符串 | 模型 RID，格式为 model\/\<owner\>\/\<key\> |
 | 图纸 | `canvas` |   | 图纸 key | 字符串 | 图纸 key，默认为 canvas_0 |
@@ -51,9 +51,9 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 1. 创建一个拓扑展示控件，在右侧的属性配置区内给拓扑展示命名为 A，调整下拓扑展示控件的大小
 
-2. 鼠标选中拓扑展示 A 的内容/模型 RID 属性栏，输入 `model/Maxwell/IEEE` 绑定 **3机9节点标准测试系统**仿真算例；调整控件大小位置
+2. 鼠标选中拓扑展示 A 的内容/模型 RID 属性栏，输入 `model/Maxwell/IEEE` 绑定 **3 机 9 节点标准测试系统**仿真算例；调整控件大小位置
 
-3. 点击工具栏的预览快捷按钮(或者 <kbd>Ctrl</kbd> + <kbd>P</kbd> )，进入预览模式，显示出绑定的算例模型
+3. 点击工具栏的预览快捷按钮（或者 <kbd>Ctrl</kbd> <kbd>P</kbd>），进入预览模式，显示出绑定的算例模型
 
 
 ![创建拓扑展示控件](create-topology-viewer-control.png "创建拓扑展示控件")

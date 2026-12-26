@@ -26,10 +26,10 @@ Limit
 |:------ |:---- |:-----------:|:---- |
 | Limit Output? | `Limit` | 选择 | 是否限制输出<br/>选择是否限制二阶传递函数的输出 |
 | Limit Output Speed? | `LimitS` | 选择 | 是否限制输出速度<br/>选择是否限制二阶传递函数的输出速度 |
-| Output Up Limit | `Up` | 实数 | 输出上限<br/>二阶传递函数的输出上限，仅当`是否限制输出`项为`Yes`时有效 |
-| Output Down Limit | `Do` | 实数 | 输出下限<br/>二阶传递函数的输出下限，仅当`是否限制输出`项为`Yes`时有效 |
-| Output Speed Up Limit | `Ups` | 实数 | 输出速度上限<br/>二阶传递函数的输出速度上限，仅当`是否限制输出速度`项为`Yes`时有效 |
-| Output Speed Down Limit | `Dos` | 实数 | 输出速度下限<br/>二阶传递函数的输出速度下限，仅当`是否限制输出速度`项为`Yes`时有效 |
+| Output Up Limit | `Up` | 实数 | 输出上限<br/>二阶传递函数的输出上限，仅当 `是否限制输出` 项为 `Yes` 时有效 |
+| Output Down Limit | `Do` | 实数 | 输出下限<br/>二阶传递函数的输出下限，仅当 `是否限制输出` 项为 `Yes` 时有效 |
+| Output Speed Up Limit | `Ups` | 实数 | 输出速度上限<br/>二阶传递函数的输出速度上限，仅当 `是否限制输出速度` 项为 `Yes` 时有效 |
+| Output Speed Down Limit | `Dos` | 实数 | 输出速度下限<br/>二阶传递函数的输出速度下限，仅当 `是否限制输出速度` 项为 `Yes` 时有效 |
 
 
 </slot>

@@ -6,44 +6,44 @@ All changes will be overwritten by regeneration.
 
 <slot class="model-parameters">
 
-#### 调节系统模型1（GI）
+#### 调节系统模型 1（GI）
 
-调节系统模型1（GI）
+调节系统模型 1（GI）
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | Kmh | `GI_Kmh` | 实数 | 发电机额定功率与电机容量的比值 |
-| T1 | `GI_T1` | 实数 [s] | 转速测量环节时间常数T1（秒） |
+| T1 | `GI_T1` | 实数 [s] | 转速测量环节时间常数 T1（秒） |
 | ε | `GI_eps` | 实数 [p\.u\.] | 转速偏差死区ε（相对系统频率的标么值，死区为±0.5ε） |
-| K | `GI_K` | 实数 [p\.u\.] | 转速偏差放大倍数K |
+| K | `GI_K` | 实数 [p\.u\.] | 转速偏差放大倍数 K |
 | 负荷自动开关 | `GI_I_la` | 选择 | 控制方式选择，（各种方式下，一次调频均能自动投入） |
-| Kp1 | `GI_Kp1` | 实数 [p\.u\.] | 负荷控制器PID比例环节倍数1 |
-| Kd1 | `GI_Kd1` | 实数 [p\.u\.] | 负荷控制器PID微分环节倍1 |
-| Ki1 | `GI_Ki1` | 实数 [p\.u\.] | 负荷控制器PID积分环节倍数1 |
-| INTG\_MAX1 | `GI_INTG_MAX1` | 实数 [p\.u\.] | PID积分环节限幅上限INTG_MAX1 |
-| INTG\_MIN1 | `GI_INTG_MIN1` | 实数 [p\.u\.] | PID积分环节限幅下限INTG_MIN1 |
-| PID\_MAX1 | `GI_PID_MAX1` | 实数 [p\.u\.] | 调压器放大器的时间常数1（秒） |
-| PID\_MIN1 | `GI_PID_MIN1` | 实数 [p\.u\.] | PID输出限幅环节的下限PID_MIN1 |
-| 负荷前馈开关位置 | `GI_I_lf` | 选择 | 负荷前馈开关位置， 1-投入， 2-切除，无缺省值，必须填写。 |
+| Kp1 | `GI_Kp1` | 实数 [p\.u\.] | 负荷控制器 PID 比例环节倍数 1 |
+| Kd1 | `GI_Kd1` | 实数 [p\.u\.] | 负荷控制器 PID 微分环节倍 1 |
+| Ki1 | `GI_Ki1` | 实数 [p\.u\.] | 负荷控制器 PID 积分环节倍数 1 |
+| INTG\_MAX1 | `GI_INTG_MAX1` | 实数 [p\.u\.] | PID 积分环节限幅上限 INTG_MAX1 |
+| INTG\_MIN1 | `GI_INTG_MIN1` | 实数 [p\.u\.] | PID 积分环节限幅下限 INTG_MIN1 |
+| PID\_MAX1 | `GI_PID_MAX1` | 实数 [p\.u\.] | 调压器放大器的时间常数 1（秒） |
+| PID\_MIN1 | `GI_PID_MIN1` | 实数 [p\.u\.] | PID 输出限幅环节的下限 PID_MIN1 |
+| 负荷前馈开关位置 | `GI_I_lf` | 选择 | 负荷前馈开关位置，1-投入，2-切除，无缺省值，必须填写。 |
 | Wmax | `GI_Wmax` | 实数 [p\.u\.] | 一次调频负荷上限 |
 | Wmin | `GI_Wmin` | 实数 [p\.u\.] | 一次调频负荷下限 |
 
-#### 调节系统模型1继续卡（GI\+）
+#### 调节系统模型 1 继续卡（GI\+）
 
-调节系统模型1继续卡（GI+）
+调节系统模型 1 继续卡（GI+）
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| 调节级压力自动开关 | `GI_I_p` | 选择 | 调节级压力自动开关； 1-投入， 2-切除；无缺省值，必须填写 |
-| Kp2 | `GI_Kp2` | 实数 | 调节级压力控制器PID比例环节倍数KP2 |
+| 调节级压力自动开关 | `GI_I_p` | 选择 | 调节级压力自动开关；1-投入，2-切除；无缺省值，必须填写 |
+| Kp2 | `GI_Kp2` | 实数 | 调节级压力控制器 PID 比例环节倍数 KP2 |
 | Kd2 | `GI_Kd2` | 实数 [s] | 功率反馈信号的纯延迟时间（秒） |
-| Ki2 | `GI_Ki2` | 实数 | 调节级压力控制器PID积分环节倍数KI2 |
-| INTG\_MAX2 | `GI_INTG_MAX2` | 实数 [p\.u\.] | 调节级压力控制器PID积分环节限幅上限2 |
-| INTG\_MIN2 | `GI_INTG_MIN2` | 实数 [p\.u\.] | 调节级压力控制器PID积分环节限幅下限2 |
-| PID\_MAX2 | `GI_PID_MAX2` | 实数 [p\.u\.] | 调节级压力控制器PID输出限幅环节的上限 |
-| PID\_MIN2 | `GI_PID_MIN2` | 实数 [p\.u\.] | 调节级压力控制器PID输出限幅环节的下限 |
-| CON\_MAX | `GI_CON_MAX` | 实数 [p\.u\.] | 电液调节系统输出上限，标幺值(p.u.) |
-| CON\_MIN | `GI_CON_MIN` | 实数 [p\.u\.] | 电液调节系统输出下限，标幺值(p.u.) |
+| Ki2 | `GI_Ki2` | 实数 | 调节级压力控制器 PID 积分环节倍数 KI2 |
+| INTG\_MAX2 | `GI_INTG_MAX2` | 实数 [p\.u\.] | 调节级压力控制器 PID 积分环节限幅上限 2 |
+| INTG\_MIN2 | `GI_INTG_MIN2` | 实数 [p\.u\.] | 调节级压力控制器 PID 积分环节限幅下限 2 |
+| PID\_MAX2 | `GI_PID_MAX2` | 实数 [p\.u\.] | 调节级压力控制器 PID 输出限幅环节的上限 |
+| PID\_MIN2 | `GI_PID_MIN2` | 实数 [p\.u\.] | 调节级压力控制器 PID 输出限幅环节的下限 |
+| CON\_MAX | `GI_CON_MAX` | 实数 [p\.u\.] | 电液调节系统输出上限，标幺值（p.u.） |
+| CON\_MIN | `GI_CON_MIN` | 实数 [p\.u\.] | 电液调节系统输出下限，标幺值（p.u.） |
 
 #### 电液伺服系统模型（GA）
 
@@ -58,13 +58,13 @@ All changes will be overwritten by regeneration.
 | Pmax | `GA_Pmax` | 实数 [p\.u\.] | 最大原动机输出功率（油动机最大行程或调门最大开度） |
 | Pmin | `GA_Pmin` | 实数 [p\.u\.] | 最小原动机输出功率（油动机最小行程或调门最小开度） |
 | T1 | `GA_T1` | 实数 [s] | 油动机行程反馈环节（LVDT）时间（秒） |
-| Kp | `GA_Kp` | 实数 [p\.u\.] | PID模块比例放大环节倍数 |
-| Kd \(Td\) | `GA_Kd` | 实数 [p\.u\.] | PID模块微分环节倍数 |
-| Ki | `GA_Ki` | 实数 [p\.u\.] | PID模块积分环节倍数 |
-| INTG\_MAX | `GA_INTG_MAX` | 实数 [p\.u\.] | PID模块积分环节限幅最大值 |
-| INTG\_MIN | `GA_INTG_MIN` | 实数 [p\.u\.] | PID模块积分环节限幅最小值 |
-| PID\_MAX | `GA_PID_MAX` | 实数 [p\.u\.] | PID模块输出的限幅最大值 |
-| PID\_MIN | `GA_PID_MIN` | 实数 [p\.u\.] | PID模块输出的限幅最小值 |
+| Kp | `GA_Kp` | 实数 [p\.u\.] | PID 模块比例放大环节倍数 |
+| Kd \(Td\) | `GA_Kd` | 实数 [p\.u\.] | PID 模块微分环节倍数 |
+| Ki | `GA_Ki` | 实数 [p\.u\.] | PID 模块积分环节倍数 |
+| INTG\_MAX | `GA_INTG_MAX` | 实数 [p\.u\.] | PID 模块积分环节限幅最大值 |
+| INTG\_MIN | `GA_INTG_MIN` | 实数 [p\.u\.] | PID 模块积分环节限幅最小值 |
+| PID\_MAX | `GA_PID_MAX` | 实数 [p\.u\.] | PID 模块输出的限幅最大值 |
+| PID\_MIN | `GA_PID_MIN` | 实数 [p\.u\.] | PID 模块输出的限幅最小值 |
 
 #### 电液伺服系统模型（GA\+）
 

@@ -155,9 +155,9 @@ import Pins from './_pins.md'
 ### 使用说明
 #### ModelType 与 ConstGMat 工作模式说明
 
-**ModelType**用于选择电机端口形式，**ConstGMat**用于选择导纳矩阵更新方式。二者共同决定绕线式感应电机的工作模式。
+**ModelType** 用于选择电机端口形式，**ConstGMat** 用于选择导纳矩阵更新方式。二者共同决定绕线式感应电机的工作模式。
 
-需要注意的是：当**ModelType**选择电气端口时，导纳矩阵可选择定导纳矩阵或变导纳矩阵；当**ModelType**选择外部控制端口时，元件仅采用定导纳矩阵。因此，该元件实际包含以下三种工作模式。
+需要注意的是：当 **ModelType** 选择电气端口时，导纳矩阵可选择定导纳矩阵或变导纳矩阵；当 **ModelType** 选择外部控制端口时，元件仅采用定导纳矩阵。因此，该元件实际包含以下三种工作模式。
 
 | 工作模式 | **ModelType** |**ConstGMat**| 端口形式 | 导纳矩阵方式 | 核心特性 | 适用场景 | 使用建议 |
 |---|---:|---:|---|---|---|---|---|
@@ -167,13 +167,13 @@ import Pins from './_pins.md'
 
 ## 案例
 
-### 1. （变导纳矩阵）算例
-[**双馈风机01型-快速详细模型-标准模型-v1**](cloudpss:/model/open-cloudpss/WTG_DFIG_01-fdm-std-v1b3)  
+### 1.（变导纳矩阵）算例
+[**双馈风机 01 型-快速详细模型-标准模型-v1**](cloudpss:/model/open-cloudpss/WTG_DFIG_01-fdm-std-v1b3)  
 
-### 2. （定导纳矩阵）算例
-[**双馈风机01型-平均模型-标准模型-v1**](cloudpss:/model/open-cloudpss/WTG_DFIG_01-avm-std-v1b3)  
+### 2.（定导纳矩阵）算例
+[**双馈风机 01 型-平均模型-标准模型-v1**](cloudpss:/model/open-cloudpss/WTG_DFIG_01-avm-std-v1b3)  
 
-### 3. （外部控制端口）算例
+### 3.（外部控制端口）算例
 [**双馈电机双 PWM 平均化控制**](https://cloudpss.net/model/zzx18193725965/DFIG_AVM)  
 
 ## 常见问题

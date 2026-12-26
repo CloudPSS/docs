@@ -36,7 +36,7 @@ runner.result.modify(data, model)
 ### `result.getMessagesByKey(key)`
 
 - 实例方法
-- `key`: [String][String] 消息key
+- `key`: [String][String] 消息 key
 - Returns: [List][List] 对应 key 的数据数组
 
 获取指定 key 的消息数据。
@@ -197,7 +197,7 @@ result = emtResult.getPlotChannelNames(0)
 - 实例方法
 - `index`: [Number][Number] 输出通道位置
 - `channelName`: [String][String] 输出通道名称
-- Returns: [Dict][Dict] 通道数据, trace 数据
+- Returns: [Dict][Dict] 通道数据，trace 数据
 
 获取一组输出分组下的所有通道名称。
 
@@ -291,7 +291,7 @@ emtResult.saveSnapshot(0, log='保存断面成功')
 - `snapshotNumber`: [Number][Number] 断面序号
 - `log` [String][String] 加载断面成功的日志
 
-通过事件链接口加载断面 （未最终确定，后续版本进行修改）。
+通过事件链接口加载断面（未最终确定，后续版本进行修改）。
 
 ```python showLineNumbers
 model = cloudpss.Model.fetch('model/Demo/demo')
@@ -308,7 +308,7 @@ emtResult.loadSnapshot(0, log='加载断面成功')
 - `eventTime`: [Number][Number] 事件时间，默认为 -1
 - `eventTimeType`: [Number][Number] 事件时间类型，默认为 1
 
-通过事件链接口修改元件数据 （未最终确定，后续版本进行修改）。
+通过事件链接口修改元件数据（未最终确定，后续版本进行修改）。
 
 ```python showLineNumbers
 model = cloudpss.Model.fetch('model/Demo/demo')
@@ -326,7 +326,7 @@ emtResult.control(controlParam, eventTime='-1', eventTimeType='1')
 - `eventTime`: [Number][Number] 事件时间，默认为 -1
 - `eventTimeType`: [Number][Number] 事件时间类型，默认为 1
 
-通过事件链接口停止仿真 （未最终确定，后续版本进行修改）
+通过事件链接口停止仿真（未最终确定，后续版本进行修改）
 
 ```python showLineNumbers
 model = cloudpss.Model.fetch('model/Demo/demo')
@@ -345,7 +345,7 @@ emtResult.monitor(monitorParam,eventTime='-1',eventTimeType='1')
 ### `powerflowResult.getBuses()`
 
 - 实例方法
-- Returns: [List][List] 通道数据, trace 数据
+- Returns: [List][List] 通道数据，trace 数据
 
 获取潮流结果 buses 数据。
 
@@ -360,7 +360,7 @@ result = powerflowResult.getBuses()
 ### `powerflowResult.getBranches()`
 
 - 实例方法
-- Returns: [List][List] 通道数据, trace 数据
+- Returns: [List][List] 通道数据，trace 数据
 
 获取潮流结果 branches 数据。
 
@@ -398,7 +398,7 @@ result = powerflowResult.powerFlowModify(model)
 - `name`: [String][String] 数据类型，标识负荷可靠性指标、系统可靠性指标的参数类型
 - Returns: [Dict][Dict] 返回指定类型的可靠性指标字典
 
-获取名称为name的可靠性指标数据。
+获取名称为 name 的可靠性指标数据。
 
 ```python showLineNumbers
 dsProject =  cloudpss.DSLab.fetch(simuId)
@@ -439,7 +439,7 @@ result = reliabilityResult.getLoadIndicesByID('component_load_1')
 - `name`: [String][String] 数据类型，标识系统时序故障概率等参数类型
 - Returns: [Dict][Dict] 以字典形式返回指定表格内容
 
-获取名称为name的可靠性指标数据。
+获取名称为 name 的可靠性指标数据。
 
 ```python showLineNumbers
 dsProject =  cloudpss.DSLab.fetch(simuId)
@@ -549,7 +549,7 @@ ieslabTypicalDayResult.GetTypicalDayNum()
 - `dayID`: [Number][Number] 典型日 ID，数值位于 0 ~ 典型日数量 之间
 - Returns: [Dict][Dict] 返回 dayID 对应典型日的基础信息，包括典型日所代表的日期范围、典型日的名称等
 
-获取dayID对应典型日的基础信息。
+获取 dayID 对应典型日的基础信息。
 
 ```python showLineNumbers
 iesplanProject = cloudpss.IESLabPlan.fetch(id)

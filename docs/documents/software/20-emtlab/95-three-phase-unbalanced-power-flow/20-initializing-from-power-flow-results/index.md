@@ -74,17 +74,17 @@ EMTLab 的电磁暂态仿真中电气系统的启动主要包含两种方式：�
 使用从给定潮流断面直接启动功能前，需要运行一次**三相不平衡潮流计算**，并将**三相不平衡潮流数据回写**，然后对元件进行相应的配置，以下为元件的设置说明：
 
 #### 配电网母线
-配电网母线的 `Configuration` 参数组中，额定频率填入`Rated Frequency [Hz]`；`Ramping Time (s)` 一项可留空；`Phase A Voltage Magnitude [p.u.]` 、 `Phase A Voltage Angle [Deg]`，`Phase B Voltage Magnitude [p.u.]` 、 `Phase B Voltage Angle [Deg]`等在**潮流数据回写**后自动填入；潮流计算所用的线电压基值填入`Bus Voltage (L-L, RMS) [kV]`。
+配电网母线的 `Configuration` 参数组中，额定频率填入 `Rated Frequency [Hz]`；`Ramping Time (s)` 一项可留空；`Phase A Voltage Magnitude [p.u.]`、`Phase A Voltage Angle [Deg]`，`Phase B Voltage Magnitude [p.u.]`、`Phase B Voltage Angle [Deg]` 等在**潮流数据回写**后自动填入；潮流计算所用的线电压基值填入 `Bus Voltage (L-L, RMS) [kV]`。
 
 ![配网母线启动参数设置](./Dbussetting.png)
 
 #### 配电网交流电压源
-配电网交流电压源的 `Configuration` 参数组中，`Function Type` 需设置为 `Cosine`；`Initial Phase [Deg]`、和`Rated Voltage (L-L, RMS) [kV]`在**潮流数据回写**后自动填入；启动方式 `Start-up Type` 选择`Linear Ramp`，`Voltage Ramp Up Time [s]` 设置为 0。
+配电网交流电压源的 `Configuration` 参数组中，`Function Type` 需设置为 `Cosine`；`Initial Phase [Deg]`、和 `Rated Voltage (L-L, RMS) [kV]` 在**潮流数据回写**后自动填入；启动方式 `Start-up Type` 选择 `Linear Ramp`，`Voltage Ramp Up Time [s]` 设置为 0。
 
 ![配电网交流电压源启动参数设置](./Dsourecesetting.png)
 
 #### 配电网静态负荷
-配电网静态负荷的 `Configuration` 参数组中；`Phase A Initial Voltage [p.u.]`、`Phase B Initial Voltage [p.u.]`和`Phase C Initial Voltage [p.u.]`在**潮流数据回写**后自动填入。
+配电网静态负荷的 `Configuration` 参数组中；`Phase A Initial Voltage [p.u.]`、`Phase B Initial Voltage [p.u.]` 和 `Phase C Initial Voltage [p.u.]` 在**潮流数据回写**后自动填入。
 
 ![配电网静态负荷启动参数设置](./Dloadsetting.png)
 
@@ -109,4 +109,4 @@ EMTLab 的电磁暂态仿真中电气系统的启动主要包含两种方式：�
 为什么出现了电磁暂态仿真结果和潮流计算结果不一致
 
 :
-    - 如果算例中有含有**配电网交流电压源**，在潮流回写数据后，需要将三相交流电压源的 `Configuration` 参数组中的`Function Type` 设置为 `Cosine`，否则会因为相角问题导致电磁暂态仿真与潮流计算的结果不一致。
+    - 如果算例中有含有**配电网交流电压源**，在潮流回写数据后，需要将三相交流电压源的 `Configuration` 参数组中的 `Function Type` 设置为 `Cosine`，否则会因为相角问题导致电磁暂态仿真与潮流计算的结果不一致。

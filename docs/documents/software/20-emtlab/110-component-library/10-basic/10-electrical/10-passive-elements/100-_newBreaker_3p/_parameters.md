@@ -27,13 +27,13 @@ Breaker Control
 |:------ |:---- |:-----------:|:---- |
 | Single Phase Operation | `ctrlType` | 选择 | 是否独立控制每相断路器 |
 | 3 Phase Control Signal Name | `ctrlsignal` | 虚拟引脚（输入） | 三相断路器控制信号  <br/>  输入三相断路器控制信号名，比如 breakerCtrl |
-| Phase A Control Signal Name | `ctrlsignal_A` | 虚拟引脚（输入） | A相断路器控制信号  <br/>  输入 A 相断路器控制信号名，比如 ctrlsignal_A |
-| Phase B Control Signal Name | `ctrlsignal_B` | 虚拟引脚（输入） | B相断路器控制信号  <br/>  输入 B 相断路器控制信号名，比如 ctrlsignal_B |
-| Phase C Control Signal Name | `ctrlsignal_C` | 虚拟引脚（输入） | C相断路器控制信号  <br/>  输入 C 相断路器控制信号名，比如 ctrlsignal_C |
+| Phase A Control Signal Name | `ctrlsignal_A` | 虚拟引脚（输入） | A 相断路器控制信号  <br/>  输入 A 相断路器控制信号名，比如 ctrlsignal_A |
+| Phase B Control Signal Name | `ctrlsignal_B` | 虚拟引脚（输入） | B 相断路器控制信号  <br/>  输入 B 相断路器控制信号名，比如 ctrlsignal_B |
+| Phase C Control Signal Name | `ctrlsignal_C` | 虚拟引脚（输入） | C 相断路器控制信号  <br/>  输入 C 相断路器控制信号名，比如 ctrlsignal_C |
 | Initial Breaker Status \(3 Phase\) | `Init` | 选择 | 断路器三相初始状态 |
-| Initial Breaker Status \(Phase A\) | `Init_A` | 选择 | 断路器A相初始状态 |
-| Initial Breaker Status \(Phase B\) | `Init_B` | 选择 | 断路器B相初始状态 |
-| Initial Breaker Status \(Phase C\) | `Init_C` | 选择 | 断路器C相初始状态 |
+| Initial Breaker Status \(Phase A\) | `Init_A` | 选择 | 断路器 A 相初始状态 |
+| Initial Breaker Status \(Phase B\) | `Init_B` | 选择 | 断路器 B 相初始状态 |
+| Initial Breaker Status \(Phase C\) | `Init_C` | 选择 | 断路器 C 相初始状态 |
 
 #### Monitoring
 

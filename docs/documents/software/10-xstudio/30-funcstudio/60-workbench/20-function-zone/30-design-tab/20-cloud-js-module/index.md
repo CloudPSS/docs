@@ -9,7 +9,7 @@ tags:
 - introduce
 ---
 
-本节主要介绍如何在云端JavaScript 模块实现函数。
+本节主要介绍如何在云端 JavaScript 模块实现函数。
 
 除了将本地计算内核接入 FuncStudio 外，还可以将代码提交到远程服务器，使用远程服务器的资源运行函数。实现目前只支持 JavaScript。
 
@@ -33,7 +33,7 @@ export default async function* (args,signal,env) {
 
 :::tip
 
-注意**args.键名**的参数调用形式。
+注意 **args.键名**的参数调用形式。
 
 :::
 

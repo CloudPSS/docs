@@ -64,10 +64,10 @@ Initial Condition
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | Ramping Time | `RampingTime` | 实数 [s] | 爬坡时间<br/>输入斜坡启动时间，仅当“启动方式"项为“Linear Ramp”时生效 |
-| Initial Voltage Magnitude | `V_mag` | 实数 [p\.u\.] | 初始相电压标幺值<br/>电压源在t=0时的相电压标幺值 |
-| Initial Voltage Phase | `V_ph` | 实数 [Deg] | 初始相电压相位<br/>电压源在t=0时的相电压相位 |
-| Initial Active Power | `AP` | 实数 [MW] | 初始有功功率<br/>电压源在t=0时的有功功率 |
-| Initial Reactive Power | `RP` | 实数 [MVar] | 初始无功功率<br/>电压源在t=0时的无功功率 |
+| Initial Voltage Magnitude | `V_mag` | 实数 [p\.u\.] | 初始相电压标幺值<br/>电压源在 t=0 时的相电压标幺值 |
+| Initial Voltage Phase | `V_ph` | 实数 [Deg] | 初始相电压相位<br/>电压源在 t=0 时的相电压相位 |
+| Initial Active Power | `AP` | 实数 [MW] | 初始有功功率<br/>电压源在 t=0 时的有功功率 |
+| Initial Reactive Power | `RP` | 实数 [MVar] | 初始无功功率<br/>电压源在 t=0 时的无功功率 |
 
 #### Power Flow Data
 
@@ -91,12 +91,12 @@ Monitoring
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| 3 Phase Source Voltage Vector \[kV\] | `V` | 虚拟引脚（输出） | 电压源端电压<br/>此处输入电压源电压量测信号的标签（3×1维），如 Vabc |
-| 3 Phase Source Current Vector \[kA\] | `I` | 虚拟引脚（输出） | 电压源输出电流<br/>此处输入电压源输出电流量测信号的标签（3×1维），如 Iabc |
-| RMS Source Voltage \[kV\] | `Vrms` | 虚拟引脚（输出） | 电压源电压均方根值<br/>此处输入电压源电压均方根值量测信号的标签（1×1维），如 Vrms |
-| RMS Source Current \[kA\] | `Irms` | 虚拟引脚（输出） | 电压源电流均方根值<br/>此处输入电压源电流均方根值量测信号的标签（1×1维），如 Irms |
-| Active Power \[MW\] | `P` | 虚拟引脚（输出） | 有功功率<br/>此处输入电压源有功功率量测信号的标签（1×1维），如 P |
-| Reactive Power \[MVar\] | `Q` | 虚拟引脚（输出） | 无功功率<br/>此处输入电压源无功功率量测信号的标签（1×1维），如 Q |
+| 3 Phase Source Voltage Vector \[kV\] | `V` | 虚拟引脚（输出） | 电压源端电压<br/>此处输入电压源电压量测信号的标签（3×1 维），如 Vabc |
+| 3 Phase Source Current Vector \[kA\] | `I` | 虚拟引脚（输出） | 电压源输出电流<br/>此处输入电压源输出电流量测信号的标签（3×1 维），如 Iabc |
+| RMS Source Voltage \[kV\] | `Vrms` | 虚拟引脚（输出） | 电压源电压均方根值<br/>此处输入电压源电压均方根值量测信号的标签（1×1 维），如 Vrms |
+| RMS Source Current \[kA\] | `Irms` | 虚拟引脚（输出） | 电压源电流均方根值<br/>此处输入电压源电流均方根值量测信号的标签（1×1 维），如 Irms |
+| Active Power \[MW\] | `P` | 虚拟引脚（输出） | 有功功率<br/>此处输入电压源有功功率量测信号的标签（1×1 维），如 P |
+| Reactive Power \[MVar\] | `Q` | 虚拟引脚（输出） | 无功功率<br/>此处输入电压源无功功率量测信号的标签（1×1 维），如 Q |
 
 
 </slot>

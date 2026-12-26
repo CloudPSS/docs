@@ -13,7 +13,7 @@ tags:
 
 
 ### 1.2 代码解析
-导入必要的库。确保已安装 `cloudpss` 库。 `cloudpss` 库的更新可参考 [SDK升级](../../../30-installation-and-uninstallation/index.md#升级)。
+导入必要的库。确保已安装 `cloudpss` 库。 `cloudpss` 库的更新可参考 [SDK 升级](../../../30-installation-and-uninstallation/index.md#升级)。
 ```python showLineNumbers  
 import time
 import os
@@ -22,7 +22,7 @@ from cloudpss.job.DSLabPowerFlowResult import DSLabPowerFlowResult
 ```
 使用 `cloudpss.setToken()` 方法设置有效的 API 访问令牌。通过 `os.environ['CLOUDPSS_API_URL']` 设置正确的 API 地址。  
 :::warning
-注意令牌需要是有效且未过期的,否则无法调用云端时序潮流服务。地址 URL 需要准确，并以 '/' 结尾。  
+注意令牌需要是有效且未过期的，否则无法调用云端时序潮流服务。地址 URL 需要准确，并以 '/' 结尾。  
 ::: 
 ```python showLineNumbers
 if __name__ == '__main__':    
@@ -89,9 +89,9 @@ if __name__ == '__main__':
 
 常见问题
 如何解决 "API 访问令牌无效或过期" 的问题？
-:   如果您的令牌已过期，您需要重新获取一个有效的 API 令牌。具体获取方法可以参考 [SDK Token管理](../../../../50-user-center/40-general-account-settings/30-sdk-token-managemment/index.md)。
+:   如果您的令牌已过期，您需要重新获取一个有效的 API 令牌。具体获取方法可以参考 [SDK Token 管理](../../../../50-user-center/40-general-account-settings/30-sdk-token-managemment/index.md)。
 
-我不知道算例ID，在哪里可以获取我的算例ID？
+我不知道算例 ID，在哪里可以获取我的算例 ID？
 :   如果您不知道具体的算例 ID，可以通过**查看算例上方的 URL 地址**，如本算例 URL 地址 https://cloudpss.net/dslab/diagram?simu_id=8fe959a5-d8a5-4e9e-ba0c-f93468 中的 '8fe959a5-d8a5-4e9e-ba0c-f93468' 即为算例 ID。
 
 时序潮流一直在 "running" 状态，没有完成，我该怎么办？
@@ -99,4 +99,4 @@ if __name__ == '__main__':
 
 为什么我无法获取到我想要的绘图数据？
 :   确保您传入 `getComponentPlot` 方法的元件 ID 与模型中定义的完全一致。任何拼写错误或格式错误都可能导致无法检索到数据。**如果您确认信息无误但仍然无法获取数据，可能是因为模型时序潮流结果中不存在该数据**。组件 ID 和标签名称获取方法如下：
-![获取元件ID](./acquire_id.png "获取元件ID")
+![获取元件 ID](./acquire_id.png "获取元件ID")

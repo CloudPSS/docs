@@ -54,7 +54,7 @@ tags:
 通过一个完整的案例来展示如何基于上述 API 编写 Python 脚本实现断面存储，以及通过断面载入实现电磁暂态仿真从给定断面开始仿真的功能。
 
 ### 代码解析
-以 [IEEE-3机9节点项目](../../../../20-emtlab/30-quick-start/10-start-from-template/index.md#典型模板案例) 为例，使用 `Model.fetch` 方法获取该项目实例。
+以 [IEEE-3 机 9 节点项目](../../../../20-emtlab/30-quick-start/10-start-from-template/index.md#典型模板案例) 为例，使用 `Model.fetch` 方法获取该项目实例。
 
 ```python title="获取IEEE 3机9节点项目实例" showLineNumbers
 import os
@@ -136,7 +136,7 @@ for i in range(len(plots)):
 ```
 
 ### 结果展示
-执行**存储断面**相关的代码， 以下为可以在终端查看到的部分日志：
+执行**存储断面**相关的代码，以下为可以在终端查看到的部分日志：
 
 ```
 {'data': {'content': 'Thread 0: snapshot saved at 2s \n', 'level': 'info'}, 'type': 'log', 'verb': 'create', 'version': 1, 'when': datetime.datetime(2024, 7, 30, 10, 14, 19, 602020)}

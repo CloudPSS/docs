@@ -18,8 +18,8 @@ All changes will be overwritten by regeneration.
 | Rated Voltage \(L\-G, RMS\) | `V` | 实数 [kV] | 额定相电压有效值<br/>电机额定相电压有效值 |
 | Base Operation Frequency | `freq` | 实数 [Hz] | 额定频率<br/>电机额定电频率，非转子转动频率 |
 | Neutral Resistance | `R0` | 实数 [p\.u\.] | 中性点电阻<br/>电机定子侧中性点的接地电阻，基值同定子绕组参数的基值 |
-| Parameter Format | `ParamType` | 选择 | 参数输入方式<br/>可选择Equivalent Circuit Data（等效电路参数）和Experimental Data（试验参数）两种参数输入方法 |
-| Model Type | `ModelType` | 选择 | 选择电机模型<br/>可选择PD(Constant Conductance) 和VBR-dq0 两种电机模型 |
+| Parameter Format | `ParamType` | 选择 | 参数输入方式<br/>可选择 Equivalent Circuit Data（等效电路参数）和 Experimental Data（试验参数）两种参数输入方法 |
+| Model Type | `ModelType` | 选择 | 选择电机模型<br/>可选择 PD(Constant Conductance) 和 VBR-dq0 两种电机模型 |
 
 #### Configuration\-SFEMT
 
@@ -37,16 +37,16 @@ Equivalent Circuit Data
 |:------ |:---- |:-----------:|:---- |
 | Stator Resistance | `Rs` | 实数 [p\.u\.] | 定子电阻 |
 | Stator Leakage Reactance | `Xls` | 实数 [p\.u\.] | 定子漏电抗 |
-| Q\-Axis Synch\. Reactance | `Xq` | 实数 [p\.u\.] | q轴同步电抗 |
-| D\-Axis Synch\. Reactance | `Xd` | 实数 [p\.u\.] | d轴同步电抗 |
-| Field Resistance | `Rfd` | 实数 [p\.u\.] | d轴励磁绕组电阻 |
-| Field Leakage Reactance | `Xlfd` | 实数 [p\.u\.] | d轴励磁绕组漏电抗 |
-| D\-Axis Damper Resistance | `Rkd` | 实数 [p\.u\.] | d轴阻尼D绕组电阻 |
-| D\-Axis Damper Leakage Reactance | `Xlkd` | 实数 [p\.u\.] | d轴阻尼D绕组漏电抗 |
-| Q\-Axis Damper No\. 1 Resistance | `Rkqg` | 实数 [p\.u\.] | q轴阻尼绕组1电阻（g绕组） |
-| Q\-Axis Damper No\. 1 Leakage Reactance | `Xlkqg` | 实数 [p\.u\.] | q轴阻尼绕组1漏电抗（g绕组） |
-| Q\-Axis Damper No\. 2 Resistance | `RkqQ` | 实数 [p\.u\.] | q轴阻尼绕组2电阻（Q绕组） |
-| Q\-Axis Damper No\. 2 Leakage Reactance | `XlkqQ` | 实数 [p\.u\.] | q轴阻尼绕组2漏电抗（Q绕组） |
+| Q\-Axis Synch\. Reactance | `Xq` | 实数 [p\.u\.] | q 轴同步电抗 |
+| D\-Axis Synch\. Reactance | `Xd` | 实数 [p\.u\.] | d 轴同步电抗 |
+| Field Resistance | `Rfd` | 实数 [p\.u\.] | d 轴励磁绕组电阻 |
+| Field Leakage Reactance | `Xlfd` | 实数 [p\.u\.] | d 轴励磁绕组漏电抗 |
+| D\-Axis Damper Resistance | `Rkd` | 实数 [p\.u\.] | d 轴阻尼 D 绕组电阻 |
+| D\-Axis Damper Leakage Reactance | `Xlkd` | 实数 [p\.u\.] | d 轴阻尼 D 绕组漏电抗 |
+| Q\-Axis Damper No\. 1 Resistance | `Rkqg` | 实数 [p\.u\.] | q 轴阻尼绕组 1 电阻（g 绕组） |
+| Q\-Axis Damper No\. 1 Leakage Reactance | `Xlkqg` | 实数 [p\.u\.] | q 轴阻尼绕组 1 漏电抗（g 绕组） |
+| Q\-Axis Damper No\. 2 Resistance | `RkqQ` | 实数 [p\.u\.] | q 轴阻尼绕组 2 电阻（Q 绕组） |
+| Q\-Axis Damper No\. 2 Leakage Reactance | `XlkqQ` | 实数 [p\.u\.] | q 轴阻尼绕组 2 漏电抗（Q 绕组） |
 
 #### Experimental Data
 
@@ -56,16 +56,16 @@ Experimental Data
 |:------ |:---- |:-----------:|:---- |
 | Stator Resistance | `Rs_2` | 实数 [p\.u\.] | 定子电阻 |
 | Stator Leakage Reactance | `Xls_2` | 实数 [p\.u\.] | 定子漏电抗 |
-| D\-Axis Synch\. Reactance | `Xd_2` | 实数 [p\.u\.] | d轴同步电抗 |
-| D\-Axis Transient Reactance | `Xdp_2` | 实数 [p\.u\.] | d轴暂态电抗 |
-| D\-Axis Sub\-Transient Reactance | `Xdpp_2` | 实数 [p\.u\.] | d轴次暂态电抗 |
-| Q\-Axis Sync\. Reactance | `Xq_2` | 实数 [p\.u\.] | q轴同步电抗 |
-| Q\-Axis Transient Reactance | `Xqp_2` | 实数 [p\.u\.] | q轴暂态电抗 |
-| Q\-Axis Sub\-Transient Reactance | `Xqpp_2` | 实数 [p\.u\.] | q轴次暂态电抗 |
-| D\-Axis Transient Time \(Open Circuit\) | `Td0p_2` | 实数 [s] | d轴励磁f绕组、定子开路时间常数 |
-| D\-Axis Sub\-Transient Time \(Open Circuit\) | `Td0pp_2` | 实数 [s] | d轴阻尼D绕组、定子开路时间常数 |
-| Q\-Axis Transient Time \(Open Circuit\) | `Tq0p_2` | 实数 [s] | q轴阻尼g绕组、定子开路时间常数 |
-| Q\-Axis Sub\-Transient Time \(Open Circuit\) | `Tq0pp_2` | 实数 [s] | q轴阻尼Q绕组、定子开路时间常数 |
+| D\-Axis Synch\. Reactance | `Xd_2` | 实数 [p\.u\.] | d 轴同步电抗 |
+| D\-Axis Transient Reactance | `Xdp_2` | 实数 [p\.u\.] | d 轴暂态电抗 |
+| D\-Axis Sub\-Transient Reactance | `Xdpp_2` | 实数 [p\.u\.] | d 轴次暂态电抗 |
+| Q\-Axis Sync\. Reactance | `Xq_2` | 实数 [p\.u\.] | q 轴同步电抗 |
+| Q\-Axis Transient Reactance | `Xqp_2` | 实数 [p\.u\.] | q 轴暂态电抗 |
+| Q\-Axis Sub\-Transient Reactance | `Xqpp_2` | 实数 [p\.u\.] | q 轴次暂态电抗 |
+| D\-Axis Transient Time \(Open Circuit\) | `Td0p_2` | 实数 [s] | d 轴励磁 f 绕组、定子开路时间常数 |
+| D\-Axis Sub\-Transient Time \(Open Circuit\) | `Td0pp_2` | 实数 [s] | d 轴阻尼 D 绕组、定子开路时间常数 |
+| Q\-Axis Transient Time \(Open Circuit\) | `Tq0p_2` | 实数 [s] | q 轴阻尼 g 绕组、定子开路时间常数 |
+| Q\-Axis Sub\-Transient Time \(Open Circuit\) | `Tq0pp_2` | 实数 [s] | q 轴阻尼 Q 绕组、定子开路时间常数 |
 
 #### Rotor Equation
 
@@ -73,8 +73,8 @@ Rotor Equation
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| Control Type | `Control` | 选择 | 选择控制类型<br/>选择Speed Control（转速控制）或Torque Control（转矩控制）模式 |
-| Inertia Constant | `Tj` | 实数 [s] | 发电机转子惯性时间常数<br/>此处应填写惯性时间常数 $T_J=2H$，其中$H$为惯性常数（北美和欧洲参数形式） |
+| Control Type | `Control` | 选择 | 选择控制类型<br/>选择 Speed Control（转速控制）或 Torque Control（转矩控制）模式 |
+| Inertia Constant | `Tj` | 实数 [s] | 发电机转子惯性时间常数<br/>此处应填写惯性时间常数 $T_J=2H$，其中 $H$ 为惯性常数（北美和欧洲参数形式） |
 | Damping Constant | `Dm` | 实数 [s] | 机械阻尼时间常数 |
 
 #### Initial Condition
@@ -83,14 +83,14 @@ Initial Condition
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| Startup Type | `StartupType` | 选择 | 初始化类型<br/>选择发电机初始化类型，分为from Zero-state（平启动），from Steady-state（稳态启动）和Source to Machine（电压源转电机）三种方式 |
-| Ramping Time | `RampingTime` | 实数 [s] | 爬坡时间<br/>Source to Machine启动方式下，需指定电压爬升时间 |
-| Initial Voltage Magnitude | `V_mag` | 实数 [p\.u\.] | 初始相电压标幺值<br/>来自潮流计算结果，选择from Steady-state模式和Source to Machine模式时需指定 |
-| Initial Voltage Phase | `V_ph` | 实数 [Deg] | 初始相电压相位<br/>来自潮流计算结果，选择from Steady-state模式和Source to Machine模式时需指定 |
-| Initial Active Power | `AP` | 实数 [MW] | 初始有功功率<br/>来自潮流计算结果，选择from Steady-state模式时需指定 |
-| Initial Reactive Power | `RP` | 实数 [MVar] | 初始无功功率<br/>来自潮流计算结果，选择from Steady-state模式时需指定 |
-| Initial Source Resistance | `source_resistance` | 实数 [Ω] | 初始等效电压源内阻<br/>S2M启动方式下的初始等效电压源内阻，选择Source to Machine模式时需指定 |
-| Source to Machine Transition Signal | `s2m` | 虚拟引脚（输入） | 电压源-电机切换信号<br/>电压源向电机切换的触发信号名称，填写以@符号开头的字符串名，如@S2M。选择Source to Machine模式时需指定 |
+| Startup Type | `StartupType` | 选择 | 初始化类型<br/>选择发电机初始化类型，分为 from Zero-state（平启动），from Steady-state（稳态启动）和 Source to Machine（电压源转电机）三种方式 |
+| Ramping Time | `RampingTime` | 实数 [s] | 爬坡时间<br/>Source to Machine 启动方式下，需指定电压爬升时间 |
+| Initial Voltage Magnitude | `V_mag` | 实数 [p\.u\.] | 初始相电压标幺值<br/>来自潮流计算结果，选择 from Steady-state 模式和 Source to Machine 模式时需指定 |
+| Initial Voltage Phase | `V_ph` | 实数 [Deg] | 初始相电压相位<br/>来自潮流计算结果，选择 from Steady-state 模式和 Source to Machine 模式时需指定 |
+| Initial Active Power | `AP` | 实数 [MW] | 初始有功功率<br/>来自潮流计算结果，选择 from Steady-state 模式时需指定 |
+| Initial Reactive Power | `RP` | 实数 [MVar] | 初始无功功率<br/>来自潮流计算结果，选择 from Steady-state 模式时需指定 |
+| Initial Source Resistance | `source_resistance` | 实数 [Ω] | 初始等效电压源内阻<br/>S2M 启动方式下的初始等效电压源内阻，选择 Source to Machine 模式时需指定 |
+| Source to Machine Transition Signal | `s2m` | 虚拟引脚（输入） | 电压源-电机切换信号<br/>电压源向电机切换的触发信号名称，填写以@符号开头的字符串名，如@S2M。选择 Source to Machine 模式时需指定 |
 | Rotor Unlocking Signal | `l2n` | 虚拟引脚（输入） | 转子方程解锁信号<br/>控制转子运动方程解锁的信号名，填写以@符号开头的字符串名，如@L2N。若此处为空，则电机转子始终处于转速锁定状态 |
 
 #### Power Flow Data
@@ -117,12 +117,12 @@ Monitoring
 |:------ |:---- |:-----------:|:---- |
 | Source to Machine Signal | `s2m_o` | 虚拟引脚（输出） | 电压源-电机切换信号<br/>此处输入电压源-电机切换信号量测信号的标签，如 S2M |
 | Rotor Unlocking Signal | `l2n_o` | 虚拟引脚（输出） | 转子方程解锁信号<br/>此处输入转子方程解锁信号量测信号的标签，如 L2N |
-| Initial Open\-Circuit Voltage \(Ef\) \[p\.u\.\] | `Ef0_o` | 虚拟引脚（输出） | 稳态开路电势Ef0量测信号<br/>此处输入稳态开路电势Ef0量测信号的标签，如 Ef0 |
-| Initial Mechanical Torque \[p\.u\.\] | `Tm0_o` | 虚拟引脚（输出） | 稳态机械转矩Tm0量测信号<br/>此处输入稳态机械转矩Tm0量测信号的标签，如 Tm0 |
+| Initial Open\-Circuit Voltage \(Ef\) \[p\.u\.\] | `Ef0_o` | 虚拟引脚（输出） | 稳态开路电势 Ef0 量测信号<br/>此处输入稳态开路电势 Ef0 量测信号的标签，如 Ef0 |
+| Initial Mechanical Torque \[p\.u\.\] | `Tm0_o` | 虚拟引脚（输出） | 稳态机械转矩 Tm0 量测信号<br/>此处输入稳态机械转矩 Tm0 量测信号的标签，如 Tm0 |
 | Rotor Speed \[p\.u\.\] | `wr_o` | 虚拟引脚（输出） | 转速量测信号<br/>此处输入转速量测信号的标签，如 w |
 | Rotor Angle \[Rad\] | `theta_o` | 虚拟引脚（输出） | 转子角量测信号<br/>此处输入转子角量测信号的标签，如 Theta |
-| Load Angle \(Q\-axis Leads Va\)\[Rad\] | `loadangle_o` | 虚拟引脚（输出） | Q轴与端电压相量夹角<br/>此处输入Q轴与端电压相量夹角量测信号的标签，如 LA |
-| Load Angle \(Q\-axis Leads ωₛ\*t\)\[Rad\] | `loadangle_so` | 虚拟引脚（输出） | Q轴与同步旋转坐标系夹角<br/>此处输入Q轴与同步旋转坐标系夹角量测信号的标签，如 LA1 |
+| Load Angle \(Q\-axis Leads Va\)\[Rad\] | `loadangle_o` | 虚拟引脚（输出） | Q 轴与端电压相量夹角<br/>此处输入 Q 轴与端电压相量夹角量测信号的标签，如 LA |
+| Load Angle \(Q\-axis Leads ωₛ\*t\)\[Rad\] | `loadangle_so` | 虚拟引脚（输出） | Q 轴与同步旋转坐标系夹角<br/>此处输入 Q 轴与同步旋转坐标系夹角量测信号的标签，如 LA1 |
 | Terminal RMS Voltage \[p\.u\.\] | `VT_o` | 虚拟引脚（输出） | 定子端电压有效值量测信号<br/>此处输入定子端电压有效值量测信号的标签，如 Vrms |
 | Terminal RMS Current \[p\.u\.\] | `IT_o` | 虚拟引脚（输出） | 定子端电流有效值量测信号<br/>此处输入定子端电流有效值量测信号的标签，如 Irms |
 | Terminal Active Power \[MW\] | `PT_o` | 虚拟引脚（输出） | 定子端输出有功功率信号<br/>此处输入定子端输出有功功率信号量测信号的标签，如 Pmsr |

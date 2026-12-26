@@ -17,7 +17,7 @@ tags:
 
 - [String][String]
 
-任务ID。
+任务 ID。
 
 ### `job.args`
 
@@ -145,7 +145,7 @@ job = Job.create(revisionHash, job, config, name=None, rid="", policy=None, **kw
 - 静态方法
 - `job`: [Job](#class-job) 任务实例
 - `file`: [String][String] 保存文件路径
-- `format`: [String][String] 保存文件格式， 默认为 yaml 格式
+- `format`: [String][String] 保存文件格式，默认为 yaml 格式
 - `compress`: [String][String] 保存文件压缩格式，默认为 gzip 格式
 
 下载 job。
@@ -158,7 +158,7 @@ Job.dump(job, file, format="yaml", compress="gzip")
 
 - 静态方法
 - `file`: [String][String] 保存文件路径
-- `format`: [String][String] 保存文件格式， 默认为 yaml 格式
+- `format`: [String][String] 保存文件格式，默认为 yaml 格式
 - Returns: [Job](#class-job) 返回一个仿真任务
 
 加载 job。

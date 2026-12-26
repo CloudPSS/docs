@@ -12,7 +12,7 @@ All changes will be overwritten by regeneration.
 | O | `1` | 电气 | <samp>1</samp> × <samp>1</samp> | 直流侧接线端口的中性点 |
 | N | `2` | 电气 | <samp>1</samp> × <samp>1</samp> | 直流侧接线端口的负端 |
 | A | `3` | 电气 | <samp>1</samp> × <samp>1</samp> | 交流侧接线端口 |
-| GS | `4` | 输入 | <samp>4</samp> × <samp>1</samp> | 开关输入信号，按照开关1~4号依次排列 |
-| KB | `5` | 输入 | <samp>1</samp> × <samp>1</samp> | 模块闭锁信号输入端，输入0则闭锁全部开关信号，输入非零则不闭锁 |
+| GS | `4` | 输入 | <samp>4</samp> × <samp>1</samp> | 开关输入信号，按照开关 1~4 号依次排列 |
+| KB | `5` | 输入 | <samp>1</samp> × <samp>1</samp> | 模块闭锁信号输入端，输入 0 则闭锁全部开关信号，输入非零则不闭锁 |
 
 </slot>

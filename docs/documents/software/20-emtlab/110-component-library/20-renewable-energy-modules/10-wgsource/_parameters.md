@@ -17,12 +17,12 @@ All changes will be overwritten by regeneration.
 | 电压初始相位 | `Init_Phase` | 实数 [Deg] | 电压初始相位 |
 | 启动时间 | `Startup_Time` | 实数 [s] | 启动时间 |
 | 风机台数 | `WT_Num` | 实数 | 风机台数 |
-| 功率控制方式 | `Ctrlmode` | 选择 | 功率控制方式（单机最大1.5MW） |
+| 功率控制方式 | `Ctrlmode` | 选择 | 功率控制方式（单机最大 1.5MW） |
 | 控制模式 | `mode` | 选择 | 控制模式 |
 | 连接电抗 | `Xtrans` | 实数 [Ω] | 连接电抗 |
-| Udc比例控制系数 | `Kp_udc` | 实数 | 直流电压比例控制系数 |
-| Udc积分控制系数 | `Ki_udc` | 实数 [s] | 直流电压积分控制系数 |
-| 低穿判断起始时间 | `LVRT_Startup` | 实数 [s] | 低穿判断起始时间。禁用低穿时可填99999 |
+| Udc 比例控制系数 | `Kp_udc` | 实数 | 直流电压比例控制系数 |
+| Udc 积分控制系数 | `Ki_udc` | 实数 [s] | 直流电压积分控制系数 |
+| 低穿判断起始时间 | `LVRT_Startup` | 实数 [s] | 低穿判断起始时间。禁用低穿时可填 99999 |
 
 #### Power Flow Data
 

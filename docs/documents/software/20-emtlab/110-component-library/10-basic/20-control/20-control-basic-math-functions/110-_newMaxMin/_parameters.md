@@ -14,13 +14,13 @@ Configuration
 |:------ |:---- |:-----------:|:---- |
 | Name | `Name` | 文本 | 元件名称<br/> 此处输入最大/最小值的名称（可缺省） |
 | Function | `Type` | 选择 | 函数类型<br/>选择该函数为最大值或最小值 |
-| Input A Enabled? | `A` | 选择 | A端口是否可用？ |
-| Input B Enabled? | `B` | 选择 | B端口是否可用？ |
-| Input C Enabled? | `C` | 选择 | C端口是否可用？ |
-| Input D Enabled? | `D` | 选择 | D端口是否可用？ |
-| Input E Enabled? | `E` | 选择 | E端口是否可用？ |
-| Input F Enabled? | `F` | 选择 | F端口是否可用？ |
-| Input G Enabled? | `G` | 选择 | G端口是否可用？ |
+| Input A Enabled? | `A` | 选择 | A 端口是否可用？ |
+| Input B Enabled? | `B` | 选择 | B 端口是否可用？ |
+| Input C Enabled? | `C` | 选择 | C 端口是否可用？ |
+| Input D Enabled? | `D` | 选择 | D 端口是否可用？ |
+| Input E Enabled? | `E` | 选择 | E 端口是否可用？ |
+| Input F Enabled? | `F` | 选择 | F 端口是否可用？ |
+| Input G Enabled? | `G` | 选择 | G 端口是否可用？ |
 
 
 </slot>

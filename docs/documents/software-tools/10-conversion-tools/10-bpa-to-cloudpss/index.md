@@ -36,11 +36,11 @@ import TabItem from '@theme/TabItem';
 <Tabs>
 <TabItem value="feature1" label="模型丰富">
 
-针对 BPA 软件中的每一种设备模型， CloudPSS 均建立了一一对应的设备模型模板，并设计了参数转换及补全方法，实现了由潮流/机电暂态元件模型向全电磁暂态元件模型的映射。所建立的设备模板与 BPA 进行了详细对比，保证了稳态和暂态计算精度。下图展示了 CloudPSS 同步发电机设备模板，包含了完整的电机、励磁、调速、 PSS 元件及连接关系。
+针对 BPA 软件中的每一种设备模型，CloudPSS 均建立了一一对应的设备模型模板，并设计了参数转换及补全方法，实现了由潮流/机电暂态元件模型向全电磁暂态元件模型的映射。所建立的设备模板与 BPA 进行了详细对比，保证了稳态和暂态计算精度。下图展示了 CloudPSS 同步发电机设备模板，包含了完整的电机、励磁、调速、PSS 元件及连接关系。
 
 ![同步发电机设备模板](./image-13.png "同步发电机设备模板")
 
-目前， BPA→CloudPSS 算例转换工具已支持含同步发电机（包括励磁、调速和 PSS ）、负荷、传输线、变压器、串/并补、 SVC 、特高压直流输电系统，风机、光伏发电系统等 64 种设备元件的算例转换。
+目前，BPA→CloudPSS 算例转换工具已支持含同步发电机（包括励磁、调速和 PSS）、负荷、传输线、变压器、串/并补、SVC、特高压直流输电系统，风机、光伏发电系统等 64 种设备元件的算例转换。
 
 ![已支持设备清单](image.png)
 
@@ -218,7 +218,7 @@ BPA 算例转换得到的算例报错：变压器引脚悬空。
 
 :   
     **1. 根据潮流仿真报错信息检查相应的元件，常见的潮流仿真报错信息包括：**
-    - 缺少 PV 节点或平衡节点，报错码为： `Buses xxx, and xxx are isolated, with neither a slack bus nor a PV bus found in this area.`
+    - 缺少 PV 节点或平衡节点，报错码为：`Buses xxx, and xxx are isolated, with neither a slack bus nor a PV bus found in this area.`
     - 母线间短路，报错码为：`xxx is a short circuit. Try eliminating it.`
     - 元件连接了非母线节点，报错码为：`Pin Pin - of xxx is connected to a non-bus node.`
     - 一条传输线连接了不同电压等级的母线，需要检查 BPA 数据准确性，报错码为：`The base voltage of XXX(525kV) and XXX(800kV) which are on ether side of xxx. does not match`.
@@ -239,11 +239,11 @@ BPA 算例转换得到的算例报错：变压器引脚悬空。
 
     ![KLU Error: singularin block 145](image-27.png)
 
-    - 新能源出力为 0 ，修改后正常运行。  
+    - 新能源出力为 0，修改后正常运行。  
 
         ![新能源出力为 0](image-26.png)
 
-    - 高压直流输电系统直流线路电感参数为 0 ，修改后正常运行。
+    - 高压直流输电系统直流线路电感参数为 0，修改后正常运行。
 
         ![直流线路电感参数为 0](image-28.png)
 
@@ -259,7 +259,7 @@ BPA 算例转换得到的算例报错：变压器引脚悬空。
 :   
     **一般是由于 GA、GM、GN 等电机控制器参数异常导致：**  
 
-    - GA 控制器的 PGV DELAY （功率输出信号的纯延迟时间参数）过大，修改为 0.1 后正常运行。
+    - GA 控制器的 PGV DELAY（功率输出信号的纯延迟时间参数）过大，修改为 0.1 后正常运行。
   
         ![功率波形振荡](PGV-DELAY-2.png)
 
@@ -275,7 +275,7 @@ BPA 算例转换得到的算例报错：变压器引脚悬空。
 
         ![修改为功率模式后正常运行](PGV-DELAY-3.png)
 
-    - GM 调节系统模型的 DBMAX （一次调频上限）小于 0，修改为 1 后正常运行。
+    - GM 调节系统模型的 DBMAX（一次调频上限）小于 0，修改为 1 后正常运行。
   
         ![一次调频上限小于 0](GM-ERROR.png)
 
@@ -303,7 +303,7 @@ BPA 算例转换得到的算例报错：变压器引脚悬空。
         
         ![CloudPSS 元件参数 json 文件配置](image-32.png)
 
-        其中 `RID` 为**元件资源 ID**，如 `model/CloudPSS/DFIG_WindFarm_Equivalent_Model` 代表 `CloudPSS` 用户下的 `DFIG_WindFarm_Equivalent_Model` 元件，可以在 **SimStudio 实现标签页**-**属性栏**处获取。
+        其中 `RID` 为**元件资源 ID**，如 `model/CloudPSS/DFIG_WindFarm_Equivalent_Model` 代表 `CloudPSS` 用户下的 `DFIG_WindFarm_Equivalent_Model` 元件，可以在 **SimStudio 实现标签页** - **属性栏** 处获取。
 
         ![元件 RID 获取](image-33.png)
 

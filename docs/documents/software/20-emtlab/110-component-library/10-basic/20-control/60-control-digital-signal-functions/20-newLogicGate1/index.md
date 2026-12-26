@@ -28,7 +28,7 @@ import Pins from './_pins.md'
 
 ### 使用说明
 1. 与门（AND）
-  当且仅当所有输入信号为1，输出信号为1。逻辑函数表示为 Output = Input1 * Input2 。真值表如下：
+  当且仅当所有输入信号为 1，输出信号为 1。逻辑函数表示为 Output = Input1 * Input2。真值表如下：
 
   | Input1 | Input2 | Output |
   | :--- | :--- | :--- | 
@@ -37,8 +37,8 @@ import Pins from './_pins.md'
   | 1 | 0 | 0 |
   | 1 | 1 | 1 |
 
-2. 或门(OR)
-   若任一输入信号为1，则输出信号为1。逻辑函数表示为 Output = Input1 + Input2 。真值表如下：
+2. 或门（OR）
+   若任一输入信号为 1，则输出信号为 1。逻辑函数表示为 Output = Input1 + Input2。真值表如下：
 
   | Input1 | Input2 | Output |
   | :--- | :--- | :--- | 
@@ -47,8 +47,8 @@ import Pins from './_pins.md'
   | 1 | 0 | 1 |
   | 1 | 1 | 1 |
 
-3. 异或门(XOR)
-   如果两个输入信号不相同，则输出信号为1；如果两个输入信号相同，输出信号为0。逻辑函数表示为 Output = Input1' * Input2 + Input1 * Input2'。真值表如下：
+3. 异或门（XOR）
+   如果两个输入信号不相同，则输出信号为 1；如果两个输入信号相同，输出信号为 0。逻辑函数表示为 Output = Input1' * Input2 + Input1 * Input2'。真值表如下：
    
   | Input1 | Input2 | Output |
   | :--- | :--- | :--- | 
@@ -58,7 +58,7 @@ import Pins from './_pins.md'
   | 1 | 1 | 0 |  
 
 4. 非门（NOT）
-   如果输入信号为1，则输出信号为0；如果输入信号为0，则输出信号为1。逻辑函数表示为 Output = Input'
+   如果输入信号为 1，则输出信号为 0；如果输入信号为 0，则输出信号为 1。逻辑函数表示为 Output = Input'
    | Input | Output |
    | :--- | :--- | 
    | 0 | 1 |

@@ -7,8 +7,8 @@ tags: [update-notes]
 ## XStudio 更新至 v5.0 版本
 
 1. 公共更新
-   1. 表达式引擎从 MathJS 迁移到 MiraScript, 具体语法可查阅 [MiraScript 速查表](https://mira.cloudpss.net/cheatsheet/)
-   2. 优化接口页面切换参数类型时的行为, 避免切换参数类型导致的默认值类型不匹配问题
+   1. 表达式引擎从 MathJS 迁移到 MiraScript，具体语法可查阅 [MiraScript 速查表](https://mira.cloudpss.net/cheatsheet/)
+   2. 优化接口页面切换参数类型时的行为，避免切换参数类型导致的默认值类型不匹配问题
    3. 支持在空间不足时为右键菜单添加滚动条
    4. 修复表格编辑对话框的“删除行”功能在选择多行时功能异常问题
    5. 修复表格编辑对话框撤销功能无法恢复删除的行的问题
@@ -33,7 +33,7 @@ tags: [update-notes]
 {/* truncate */}
 
 2. SimStudio 更新
-   1. 传输线潮流模型添加 “参数已修正” 选项
+   1. 传输线潮流模型添加“参数已修正”选项
    2. 修复撤销包含连接线的图形编辑时的异常
    3. 修复通过连接线上箭头调整连接关系导致无法继续编辑的问题
    4. 电磁暂态实时仿真录波支持录制为 COMTRADE 格式

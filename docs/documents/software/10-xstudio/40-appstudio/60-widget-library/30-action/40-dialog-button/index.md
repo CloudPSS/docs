@@ -24,19 +24,19 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 内容
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 按钮文本 | `innerText` |  | 按钮文本 | 输入框 |  按钮文本，默认值 Click Me! |
 | 对话标题 | `dialogTitle` |  | 对话标题 | 输入框 |  对话标题，默认值标题 |
 | 对话框大小 | `dialogSize` |  | 对话框大小 | 选择框 |  对话框大小：S、M、L；默认为 M |
 | 确认按钮文本 | `positiveText` |  | 确认按钮文本 | 输入框 |  确认按钮文本，默认为确认 |
 | 取消按钮文本 | `negativeText` |  | 取消按钮文本 | 输入框 |  取消按钮文本，默认为取消 |
-| 场景 | `key` |  | 场景 | 选择框 | 选择场景， 详情参见[场景](../../../40-workbench/20-function-zone/30-scene-tab/index.md) |
+| 场景 | `key` |  | 场景 | 选择框 | 选择场景，详情参见 [场景](../../../40-workbench/20-function-zone/30-scene-tab/index.md) |
 | 对话文本 | `srcDoc` |  | 对话文本 | 点击编辑数据 |  编辑对话控件弹出的文本内容 |
 
 ### 按钮样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 大小 | `size` |  | 对话框按钮大小 | 选择框 |  对话框按钮大小：S、M、L、XL；默认为 M  |
 | 变体 | `variant` |  | 对话框按钮变体样式 | 选择框 | 对话框按钮变体样式：CTA、主要、次要、否定；默认为 CTA |
@@ -44,7 +44,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 按钮文本样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 文字字体 | `style/font-family` |  | 选择文字字体 | 选择 | 标签文字字体样式，字体类型包括：默认、宋体、黑体、楷体、微软雅黑、Georgia、Palatino Linotype、Times New Roman、Arial、Arial Black、Verdana、Courier New、Trebuchet MS |
 | 文字间距 | `style/font-size` |  | 输入文字字号 | 常量 | 输入文字字号 |
@@ -54,7 +54,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 边框按钮样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 边框圆角半径 | `style/border-radius` |  | 输入边框圆角半径  | 常量 | 输入边框圆角半径 |
 | 边框宽度 | `style/border-width` |  | 输入边框宽度  | 常量 | 输入边框宽度 |
@@ -64,7 +64,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 事件
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 确定 | `@confirm` |  | 点击时触发  | 函数 | 当点对话框确定键触发 |
 | 取消 | `@secondary` |  | 点击时触发  | 函数 | 当点对话框取消键触发 |
@@ -77,7 +77,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 1. 创建一个对话框控件，在右侧的属性配置区内给对话框控件命名为 record
 
-2. 创建一个场景，将新场景命名为 dialogContent，配置改为宽度 `400`，高度 `400`，背景契合度改为`填充`
+2. 创建一个场景，将新场景命名为 dialogContent，配置改为宽度 `400`，高度 `400`，背景契合度改为 `填充`
    
 3. 在 dialogContent 场景内，新建一个输入框控件 A，修改配置如下
 

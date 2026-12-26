@@ -31,7 +31,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 背景 | `style/background` |  | 样式背景 | 颜色选择器 | 点击文字颜色，弹出颜色选择器自定义背景颜色 |
 | 边框圆角半径 | `style/border-radius` | px、cm、em、rem | 输入边框圆角半径 | 常量 | 输入边框圆角半径 |
@@ -41,13 +41,13 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 内容
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 文本 | `innerText` |  | 盒子控件文本内容 | 常量 | 盒子控件文本内容 |
 
 ### 文字样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 文字字体 | `style/font-family` |  | 选择文字字体 | 选择 | 文字字体样式，字体类型包括：默认、宋体、黑体、楷体、微软雅黑、Georgia、Palatino Linotype、Times New Roman、Arial、Arial Black、Verdana、Courier New、Trebuchet MS |
 | 文字间距 | `style/letter-spacing` |  | 输入文字间距 | 常量 | 文字间距 |
@@ -59,7 +59,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 事件
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 点击 | `@click` |  | 当点击时触发 | 函数 | 采用点击方式触发函数 |
 
@@ -86,7 +86,7 @@ import TabItem from '@theme/TabItem';
 <Tabs>
 <TabItem value="case1" label="实时仿真输出向导配置">
 
-1. 在资源标签页内添加需要进行实时仿真的 SimStudio 模型资源，具体的模型资源添加方法参见[资源标签页](../../../40-workbench/20-function-zone/20-asset-tab/index.md)。
+1. 在资源标签页内添加需要进行实时仿真的 SimStudio 模型资源，具体的模型资源添加方法参见 [资源标签页](../../../40-workbench/20-function-zone/20-asset-tab/index.md)。
 
 2. 可通过向导功能进行**实时仿真输出**的属性配置
    
@@ -98,7 +98,7 @@ import TabItem from '@theme/TabItem';
 
 - 选中模型资源后，**绑定信号**选择器的选项中会自动加载出该模型的所有虚拟输出端口名称，选择需要绑定的端口名称；
 
-- 填写小数位数;
+- 填写小数位数；
   
 - 点击向导界面的确定按钮后，会将向导中设置的方案按照特定的表达式写入盒子控件的属性框中。
   
@@ -118,7 +118,7 @@ import TabItem from '@theme/TabItem';
 
 {/* ![将输出信号的向导配置通过表达式写入输入框控件的属性输入框](./param-list1.png) */}
 
-具体的操作流程参见[实时仿真案例](../../../70-case-study/50-emt-rt-apps/index.md)。
+具体的操作流程参见 [实时仿真案例](../../../70-case-study/50-emt-rt-apps/index.md)。
 
   {/* ![向导界面 =x600](./guide.png) */}
 

@@ -39,7 +39,7 @@ tags:
 + 使用 `IESLabSimulation.createProject(name, project_group, desc=None, createById=None)` 方法，创建新项目。注意，创建新项目需要已存在项目组下创建，可通过输入 `createById` 参数在已有项目基础上新建项目。
 + 通过 `IESLabSimulation.fetch(simulationId)` 方法可以可获取算例信息。
 
-以上为 IESLab 仿真建模平台的项目管理方法，使用的类为 `IESLabSimulation`。IESLab 规划优化平台项目管理方法类似，使用的类为 `IESLabPlan`。需注意，IESLab 规划优化平台通过 `IESLabPlan.createProject(name, project_group, start_date, end_date, construction_cycle, desc=None, createById=None)` 方法创建项目时，需输入 `start_date`（项目建设开始时间）、`end_date`（项目建设结束时间）、 `construction_cycle` （项目建设周期）这些参数。
+以上为 IESLab 仿真建模平台的项目管理方法，使用的类为 `IESLabSimulation`。IESLab 规划优化平台项目管理方法类似，使用的类为 `IESLabPlan`。需注意，IESLab 规划优化平台通过 `IESLabPlan.createProject(name, project_group, start_date, end_date, construction_cycle, desc=None, createById=None)` 方法创建项目时，需输入 `start_date`（项目建设开始时间）、`end_date`（项目建设结束时间）、`construction_cycle`（项目建设周期）这些参数。
    
 ## 案例介绍
 接下来，通过一个完整的案例来展示如何**基于上述 API 编写 Python 脚本完成新建项目组/项目，获取创建的算例信息**。
@@ -57,7 +57,7 @@ if __name__ == '__main__':
     # 将地址替换为用户当前使用的平台网址地址
     os.environ['CLOUDPSS_API_URL'] = 'https://cloudpss.net/'
 ```
-在仿真平台中，创建一个新的仿真算例组，名称为 `testGroup`。然后，创建两个新的仿真项目，属于 `testGroup` 算例组，其中， `test2` 是在 `test1` 的基础上所创建的仿真项目。
+在仿真平台中，创建一个新的仿真算例组，名称为 `testGroup`。然后，创建两个新的仿真项目，属于 `testGroup` 算例组，其中，`test2` 是在 `test1` 的基础上所创建的仿真项目。
 ```python showLineNumbers
     ## 仿真平台操作 ##
     # 创建一个新的仿真算例组，名称为 'testGroup'

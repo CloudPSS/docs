@@ -8,7 +8,7 @@ All changes will be overwritten by regeneration.
 
 #### 双馈异步电机参数组
 
-双馈异步电机DFIG相关参数
+双馈异步电机 DFIG 相关参数
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
@@ -27,7 +27,7 @@ All changes will be overwritten by regeneration.
 
 #### 风力机参数组
 
-风力机WindTurbine相关参数
+风力机 WindTurbine 相关参数
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
@@ -39,14 +39,14 @@ All changes will be overwritten by regeneration.
 | 参考机械速度 | `Wref_WT` | 实数 [p\.u\.] | 参考机械速度 |
 | 切入风速 | `VwCutIn_WT` | 实数 [m/s] | 切入风速 |
 | 切出风速 | `VwCutOut_WT` | 实数 [m/s] | 切出风速 |
-| 桨距角控制PI比例增益系数 | `KpPitch_WT` | 实数 [p\.u\.] | 桨距角控制PI比例增益系数 |
-| 桨距角控制PI积分时间常数 | `TiPitch_WT` | 实数 [s] | 桨距角控制PI积分时间常数 |
+| 桨距角控制 PI 比例增益系数 | `KpPitch_WT` | 实数 [p\.u\.] | 桨距角控制 PI 比例增益系数 |
+| 桨距角控制 PI 积分时间常数 | `TiPitch_WT` | 实数 [s] | 桨距角控制 PI 积分时间常数 |
 | 风速 | `Vwind_WT` | 实数 [m/s] | 风速 |
 | 空气密度 | `Rho_WT` | 实数 [kg/m3] | 空气密度 |
 
 #### 变流器及其控制参数组
 
-变流器及其控制Converter_and_converter_controller相关参数
+变流器及其控制 Converter_and_converter_controller 相关参数
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
@@ -59,33 +59,33 @@ All changes will be overwritten by regeneration.
 | 网侧滤波器截止频率 | `FreqCutOff_LV` | 实数 [Hz] | 网侧滤波器截止频率 |
 | 转子侧最大电流标幺值 | `Imaxpu_RSC` | 实数 [p\.u\.] | 转子侧最大电流标幺值 |
 | 网侧最大电流标幺值 | `Imaxpu_GSC` | 实数 [p\.u\.] | 网侧最大电流标幺值 |
-| 网侧电流限制优先级 | `IlimPriority_GSC` | 选择 | 网侧电流限制优先级(0:无功优先,1:有功优先) |
+| 网侧电流限制优先级 | `IlimPriority_GSC` | 选择 | 网侧电流限制优先级（0：无功优先，1：有功优先） |
 | 转子侧锁相环比例增益系数 | `KpPll_RSC` | 实数 [p\.u\.] | 转子侧锁相环比例增益系数 |
 | 转子侧锁相环积分增益系数 | `KiPll_RSC` | 实数 [p\.u\.] | 转子侧锁相环积分增益系数 |
-| 转子侧Id控制PI比例增益系数 | `KpId_RSC` | 实数 [p\.u\.] | 转子侧Id控制PI比例增益系数 |
-| 转子侧Id控制PI积分时间常数 | `TiId_RSC` | 实数 [s] | 转子侧Id控制PI积分时间常数 |
-| 转子侧Q控制PI比例增益系数 | `KpQ_RSC` | 实数 [p\.u\.] | 转子侧Q控制PI比例增益系数 |
-| 转子侧Q控制PI积分时间常数 | `TiQ_RSC` | 实数 [s] | 转子侧Q控制PI积分时间常数 |
-| 转子侧Iq控制PI比例增益系数 | `KpIq_RSC` | 实数 [p\.u\.] | 转子侧Iq控制PI比例增益系数 |
-| 转子侧Iq控制PI积分时间常数 | `TiIq_RSC` | 实数 [s] | 转子侧Iq控制PI积分时间常数 |
-| 转子侧Vd控制PI比例增益系数 | `KpVd_RSC` | 实数 [p\.u\.] | 转子侧Vd控制PI比例增益系数 |
-| 转子侧Vd控制PI积分时间常数 | `TiVd_RSC` | 实数 [s] | 转子侧Vd控制PI积分时间常数 |
-| 转子侧Vq控制PI比例增益系数 | `KpVq_RSC` | 实数 [p\.u\.] | 转子侧Vq控制PI比例增益系数 |
-| 转子侧Vq控制PI积分时间常数 | `TiVq_RSC` | 实数 [s] | 转子侧Vq控制PI积分时间常数 |
+| 转子侧 Id 控制 PI 比例增益系数 | `KpId_RSC` | 实数 [p\.u\.] | 转子侧 Id 控制 PI 比例增益系数 |
+| 转子侧 Id 控制 PI 积分时间常数 | `TiId_RSC` | 实数 [s] | 转子侧 Id 控制 PI 积分时间常数 |
+| 转子侧 Q 控制 PI 比例增益系数 | `KpQ_RSC` | 实数 [p\.u\.] | 转子侧 Q 控制 PI 比例增益系数 |
+| 转子侧 Q 控制 PI 积分时间常数 | `TiQ_RSC` | 实数 [s] | 转子侧 Q 控制 PI 积分时间常数 |
+| 转子侧 Iq 控制 PI 比例增益系数 | `KpIq_RSC` | 实数 [p\.u\.] | 转子侧 Iq 控制 PI 比例增益系数 |
+| 转子侧 Iq 控制 PI 积分时间常数 | `TiIq_RSC` | 实数 [s] | 转子侧 Iq 控制 PI 积分时间常数 |
+| 转子侧 Vd 控制 PI 比例增益系数 | `KpVd_RSC` | 实数 [p\.u\.] | 转子侧 Vd 控制 PI 比例增益系数 |
+| 转子侧 Vd 控制 PI 积分时间常数 | `TiVd_RSC` | 实数 [s] | 转子侧 Vd 控制 PI 积分时间常数 |
+| 转子侧 Vq 控制 PI 比例增益系数 | `KpVq_RSC` | 实数 [p\.u\.] | 转子侧 Vq 控制 PI 比例增益系数 |
+| 转子侧 Vq 控制 PI 积分时间常数 | `TiVq_RSC` | 实数 [s] | 转子侧 Vq 控制 PI 积分时间常数 |
 | 网侧锁相环比例增益系数 | `KpPll_GSC` | 实数 [p\.u\.] | 网侧锁相环比例增益系数 |
 | 网侧锁相环积分增益系数 | `KiPll_GSC` | 实数 [p\.u\.] | 网侧锁相环积分增益系数 |
-| 网侧Id控制PI比例增益系数 | `KpId_GSC` | 实数 [p\.u\.] | 网侧Id控制PI比例增益系数 |
-| 网侧Id控制PI积分时间常数 | `TiId_GSC` | 实数 [s] | 网侧Id控制PI积分时间常数 |
-| 网侧Iq控制PI比例增益系数 | `KpIq_GSC` | 实数 [p\.u\.] | 网侧Iq控制PI比例增益系数 |
-| 网侧Iq控制PI积分时间常数 | `TiIq_GSC` | 实数 [s] | 网侧Iq控制PI积分时间常数 |
-| 网侧Vd控制PI比例增益系数 | `KpVd_GSC` | 实数 [p\.u\.] | 网侧Vd控制PI比例增益系数 |
-| 网侧Vd控制PI积分时间常数 | `TiVd_GSC` | 实数 [s] | 网侧Vd控制PI积分时间常数 |
-| 网侧Vq控制PI比例增益系数 | `KpVq_GSC` | 实数 [p\.u\.] | 网侧Vq控制PI比例增益系数 |
-| 网侧Vq控制PI积分时间常数 | `TiVq_GSC` | 实数 [s] | 网侧Vq控制PI积分时间常数 |
+| 网侧 Id 控制 PI 比例增益系数 | `KpId_GSC` | 实数 [p\.u\.] | 网侧 Id 控制 PI 比例增益系数 |
+| 网侧 Id 控制 PI 积分时间常数 | `TiId_GSC` | 实数 [s] | 网侧 Id 控制 PI 积分时间常数 |
+| 网侧 Iq 控制 PI 比例增益系数 | `KpIq_GSC` | 实数 [p\.u\.] | 网侧 Iq 控制 PI 比例增益系数 |
+| 网侧 Iq 控制 PI 积分时间常数 | `TiIq_GSC` | 实数 [s] | 网侧 Iq 控制 PI 积分时间常数 |
+| 网侧 Vd 控制 PI 比例增益系数 | `KpVd_GSC` | 实数 [p\.u\.] | 网侧 Vd 控制 PI 比例增益系数 |
+| 网侧 Vd 控制 PI 积分时间常数 | `TiVd_GSC` | 实数 [s] | 网侧 Vd 控制 PI 积分时间常数 |
+| 网侧 Vq 控制 PI 比例增益系数 | `KpVq_GSC` | 实数 [p\.u\.] | 网侧 Vq 控制 PI 比例增益系数 |
+| 网侧 Vq 控制 PI 积分时间常数 | `TiVq_GSC` | 实数 [s] | 网侧 Vq 控制 PI 积分时间常数 |
 
 #### 启动时序参数组
 
-启动时序参数组Start_sequence相关参数
+启动时序参数组 Start_sequence 相关参数
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
@@ -96,24 +96,24 @@ All changes will be overwritten by regeneration.
 
 #### 直流斩波器参数组
 
-直流斩波器Chopper_DC相关参数
+直流斩波器 Chopper_DC 相关参数
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| chopper电路导通电压 | `VdcChopOn_DC` | 实数 [p\.u\.] | chopper电路导通电压 |
-| chopper电路断开电压 | `VdcChopOff_DC` | 实数 [p\.u\.] | chopper电路断开电压 |
+| chopper 电路导通电压 | `VdcChopOn_DC` | 实数 [p\.u\.] | chopper 电路导通电压 |
+| chopper 电路断开电压 | `VdcChopOff_DC` | 实数 [p\.u\.] | chopper 电路断开电压 |
 
 #### 撬棒电路参数组
 
-撬棒电路Crowbar_RS相关参数
+撬棒电路 Crowbar_RS 相关参数
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| Crowbar电路投入标志位 | `CrowEnab_RS` | 布尔 | Crowbar电路投入标志位(0:不投入,1:投入) |
-| Crowbar电路导通电压 | `VdcCrowOn_RS` | 实数 [kV] | Crowbar电路导通电压 |
-| Crowbar电阻 | `RCrow_RS` | 实数 [Ω] | Crowbar电阻 |
-| Crowbar电感 | `LCrow_RS` | 实数 [H] | Crowbar电感 |
-| Crowbar触发持续时间 | `TimeCrow_RS` | 实数 [s] | Crowbar触发持续时间 |
+| Crowbar 电路投入标志位 | `CrowEnab_RS` | 布尔 | Crowbar 电路投入标志位（0：不投入，1：投入） |
+| Crowbar 电路导通电压 | `VdcCrowOn_RS` | 实数 [kV] | Crowbar 电路导通电压 |
+| Crowbar 电阻 | `RCrow_RS` | 实数 [Ω] | Crowbar 电阻 |
+| Crowbar 电感 | `LCrow_RS` | 实数 [H] | Crowbar 电感 |
+| Crowbar 触发持续时间 | `TimeCrow_RS` | 实数 [s] | Crowbar 触发持续时间 |
 | 最大转子电流 | `ICrow_RS` | 实数 [kA] | 最大转子电流 |
 
 #### 脱网保护控制
@@ -124,14 +124,14 @@ All changes will be overwritten by regeneration.
 |:------ |:---- |:-----------:|:---- |
 | 是否启用脱网保护控制 | `Trip_Enable_VRT` | 布尔 | 是否启用脱网保护控制 |
 | 脱网后是否再次并网 | `Reflag_VRT` | 选择 | 脱网后是否再次并网 |
-| 低压保护拐点1时刻 | `TL1_LV` | 实数 [s] | 低电压穿越保护曲线拐点1时刻 |
-| 低压保护拐点1电压值 | `VL1_LV` | 实数 [p\.u\.] | 低电压穿越保护曲线拐点1电压值 |
-| 低压保护拐点2时刻 | `TL2_LV` | 实数 [s] | 低电压穿越保护曲线拐点2时刻 |
-| 低压保护拐点2电压值 | `VL2_LV` | 实数 [p\.u\.] | 低电压穿越保护曲线拐点2电压值 |
-| 高压保护拐点1时刻 | `TH1_HV` | 实数 [s] | 高电压穿越保护曲线拐点1时刻 |
-| 高压保护拐点1电压值 | `VH1_HV` | 实数 [p\.u\.] | 高电压穿越保护曲线拐点1电压值 |
-| 高压保护2时刻 | `TH2_HV` | 实数 [s] | 高电压穿越保护曲线拐点2时刻 |
-| 高压保护2电压值 | `VH2_HV` | 实数 [p\.u\.] | 高电压穿越保护曲线拐点2电压值 |
+| 低压保护拐点 1 时刻 | `TL1_LV` | 实数 [s] | 低电压穿越保护曲线拐点 1 时刻 |
+| 低压保护拐点 1 电压值 | `VL1_LV` | 实数 [p\.u\.] | 低电压穿越保护曲线拐点 1 电压值 |
+| 低压保护拐点 2 时刻 | `TL2_LV` | 实数 [s] | 低电压穿越保护曲线拐点 2 时刻 |
+| 低压保护拐点 2 电压值 | `VL2_LV` | 实数 [p\.u\.] | 低电压穿越保护曲线拐点 2 电压值 |
+| 高压保护拐点 1 时刻 | `TH1_HV` | 实数 [s] | 高电压穿越保护曲线拐点 1 时刻 |
+| 高压保护拐点 1 电压值 | `VH1_HV` | 实数 [p\.u\.] | 高电压穿越保护曲线拐点 1 电压值 |
+| 高压保护 2 时刻 | `TH2_HV` | 实数 [s] | 高电压穿越保护曲线拐点 2 时刻 |
+| 高压保护 2 电压值 | `VH2_HV` | 实数 [p\.u\.] | 高电压穿越保护曲线拐点 2 电压值 |
 
 #### 功率参数
 
@@ -180,7 +180,7 @@ Monitoring
 | 双馈风机风场名称 | `DFIG_Name` | 文本 | 双馈风机风场名称（用于输出电压穿越相关事件日志） |
 | 输出有功功率（MW） | `P_WT` | 虚拟引脚（输出） | 输出有功功率（MW） |
 | 输出无功功率（MVar） | `Q_WT` | 虚拟引脚（输出） | 输出无功功率（MVar） |
-| Crowbar标志位 | `S_Crowbar` | 虚拟引脚（输出） | Crowbar标志位（0：未触发，1：触发） |
+| Crowbar 标志位 | `S_Crowbar` | 虚拟引脚（输出） | Crowbar 标志位（0：未触发，1：触发） |
 | 电压穿越标志位 | `Voltage_dip` | 虚拟引脚（输出） | 电压穿越标志位（0：正常，1：电压穿越状态） |
 
 #### 测试单元参数

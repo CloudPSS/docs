@@ -24,7 +24,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 文字字号 | `style/font-size` |  | 输入文字字号 | 常量 | 输入文字字号 |
 | 文字颜色 | `style/color` |  | 选择文字颜色 | 颜色选择器 | 点击文字颜色，弹出颜色选择器自定义颜色 |
@@ -32,8 +32,8 @@ import CommonStyle from '../../60-grid/_common-style.md'
 | 链接悬浮颜色 | `style/--cwe-markdown-link-hover-color` |  | 链接悬浮颜色 | 颜色选择器 | 点击文字颜色，弹出颜色选择器自定义链接悬浮颜色 |
 | 链接活动颜色 | `style/--cwe-markdown-link-active-color` |  | 链接活动颜色 | 颜色选择器 | 点击文字颜色，弹出颜色选择器自定义链接活动颜色 |
 | 标题颜色 | `style/--cwe-markdown-header-color` |  | 标题颜色 | 颜色选择器 | 点击文字颜色，弹出颜色选择器自定义标题颜色 |
-| pre边框颜色 | `style/--cwe-markdown-pre-border-color` |  | pre边框颜色 | 颜色选择器 | 点击文字颜色，弹出颜色选择器自定义pre边框颜色 |
-| pre背景颜色 | `style/--cwe-markdown-pre-background-color` |  | pre背景颜色 | 颜色选择器 | 点击文字颜色，弹出颜色选择器自定义pre背景颜色 |
+| pre 边框颜色 | `style/--cwe-markdown-pre-border-color` |  | pre 边框颜色 | 颜色选择器 | 点击文字颜色，弹出颜色选择器自定义 pre 边框颜色 |
+| pre 背景颜色 | `style/--cwe-markdown-pre-background-color` |  | pre 背景颜色 | 颜色选择器 | 点击文字颜色，弹出颜色选择器自定义 pre 背景颜色 |
 | 代码颜色 | `style/--cwe-markdown-code-color` |  | 代码颜色 | 颜色选择器 | 点击文字颜色，弹出颜色选择器自定义代码颜色 |
 | 代码块边框颜色 | `style/--cwe-markdown-code-border-color` |  | 代码块边框颜色 | 颜色选择器 | 点击文字颜色，弹出颜色选择器自定义代码块边框颜色 |
 | 引用主题颜色 | `style/--cwe-markdown-blockquote-theme-color` |  | 引用主题颜色 | 颜色选择器 | 点击文字颜色，弹出颜色选择器自定义引用主题颜色 |
@@ -44,7 +44,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 内容
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 值 | `srcdoc` |  | Markdown 文本框控件内容 | 表格 | 点击**编辑数据**按钮，弹出 Markdown 文本框控件内容表格 |
 | 溢出显示 | `style/overflow` |  | Markdown 文本框控件溢出显示方式 | 选择 | 文本溢出显示方式分为：自动、滚动、可见、隐藏，默认为自动 |
@@ -60,7 +60,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
    
 3. 将输入框 A 的内容/值属性切换到 fx 表达式模式，设置为 `$asset1.value`
 
-4. 点击工具栏的预览快捷按钮(或者 <kbd>Ctrl</kbd> + <kbd>P</kbd> )，进入预览模式，在预览模式下显示 MarkDown 文本框 A 的内容
+4. 点击工具栏的预览快捷按钮（或者 <kbd>Ctrl</kbd> <kbd>P</kbd>），进入预览模式，在预览模式下显示 MarkDown 文本框 A 的内容
 
 ![创建 MarkDown 文本框控件](create-markdown-text-box-control.png "创建 MarkDown 文本框控件")
 

@@ -23,7 +23,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 布局
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 标题-文本 | `layoutConfig/title/text` |  | 控件标题内容 | 常量 | 图标标题，默认为 新建图表 |
 | 标题-文本字体 | `layoutConfig/title/font/family` |  | 控件标题文本字体 | 选择 | 标题文字字体样式，字体类型包括：默认、宋体、黑体、楷体、微软雅黑、Georgia、Palatino Linotype、Times New Roman、Arial、Arial Black、Verdana、Courier New、Trebuchet MS |
@@ -36,7 +36,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 | 图例-布局方向 | `layoutConfig/legend/orientation` |  | 控件图例布局方向 | 选择 | 自定义图表图例布局方向：水平、垂直；默认为 水平 |
 | 整体背景颜色 | `style/--cwe-plot-background` |  | 控件整体背景颜色 | 常量 | 自定义图表整体背景颜色；默认为 #fff |
 | 图表背景颜色 | `layoutConfig/plot_bgcolor` |  | 控件图表背景颜色 | 常量 | 图表背景颜色；默认为 #fff |
-| 鼠标悬浮效果 | `layoutConfig/hovermode` |  | 控件鼠标悬浮效果 | 选择 | 自定义图表鼠标悬浮效果：x 轴、y 轴、靠近、x 轴统一显示、y 轴统一显示、关闭 ；默认为 x 轴 |
+| 鼠标悬浮效果 | `layoutConfig/hovermode` |  | 控件鼠标悬浮效果 | 选择 | 自定义图表鼠标悬浮效果：x 轴、y 轴、靠近、x 轴统一显示、y 轴统一显示、关闭；默认为 x 轴 |
 | 鼠标拖曳效果 | `layoutConfig/dragmodemode` |  | 控件鼠标拖曳效果 | 选择 | 自定义图表鼠标拖曳效果：放大、移动、框选、套索、画封闭路径、画开放路径、画线段、画矩形、画圆；默认为 放大 |
 | 鼠标悬浮距离 | `layoutConfig/hoverdistance` |  | 控件鼠标悬浮距离 | 常量 | 自定义图表鼠标悬浮距离，默认为 20 |
 | 是否隐藏工具栏 | `layoutConfig/displayModeBar` |  | 控件是否隐藏工具栏开关 | 开关 | 自定义图表是否隐藏工具栏开关，默认为 关 |
@@ -44,7 +44,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 内容
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 列定义 | `column` |  | 列定义 | 表格 | 点击 `编辑数据`，弹出控件列定义内容表格 |
 | 数据集 | `dataSet` |  | 数据集 | 表格 | 点击 `编辑数据`，弹出控件数据集内容表格 |
@@ -54,12 +54,12 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 上方从左到右，依次是撤销（`Ctrl` `Z`），重做（`Ctrl` `Y`），在上方插入行（`Ctrl` `I`），在下方插入行（`Ctrl` `Alt` `I`），删除行（`Ctrl` `D`），导入 CSV，导出 CSV
 
-下方显示的是自定义图表控件列定义:
+下方显示的是自定义图表控件列定义：
 
 - 模式：lines、markers、text、lines+markers、text+markers、text+lines、text+lines+markers；默认为 line+markers 
 - 类型：bar、barpolar、box、choropleth、cone、contour、contourcarpet、contourgl、densitymapbox、funnel、funnelarea、heatmap、heatmapgl、histogram、histogram2d、histogram2dcontour、image、indicator、isosurface、mesh3d、ohlc、parcats、parcoords、pie、pointcloud、sankey、scatter、scatter3d、scattercarpet、scattergeo、scattergl、scattermapbox、scatterpolar、scatterpolargl、scatterternary、splom、streamtube、sunburst、surface、table、treemap、violin、volume、waterfall；默认为 scatter
 - 名称
-- 文字位置： 默认为 top center
+- 文字位置：默认为 top center
 - marker 大小：默认为 12
 - x 坐标
 - y 坐标
@@ -71,7 +71,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 上方从左到右，依次是撤销（`Ctrl` `Z`），重做（`Ctrl` `Y`），在上方插入行（`Ctrl` `I`），在下方插入行（`Ctrl` `Alt` `I`），删除行（`Ctrl` `D`），导入 CSV，导出 CSV
 
-下方显示的是自定义图表控件数据集:
+下方显示的是自定义图表控件数据集：
 
 - 名称
 - 数据：表格嵌套数据

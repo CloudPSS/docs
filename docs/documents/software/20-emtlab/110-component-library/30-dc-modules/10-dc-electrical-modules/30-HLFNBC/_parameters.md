@@ -13,8 +13,8 @@ Common
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | Rated Power | `RatedPower` | 实数 [MVA] | 变压器额定功率 |
-| Winding \#1 Rated Voltage | `wind1` | 实数 [kV] | 绕组#1额定电压 |
-| Winding \#2 Rated Voltage | `wind2` | 实数 [kV] | 绕组#1额定电压 |
+| Winding \#1 Rated Voltage | `wind1` | 实数 [kV] | 绕组#1 额定电压 |
+| Winding \#2 Rated Voltage | `wind2` | 实数 [kV] | 绕组#1 额定电压 |
 | Leakage Reactance | `Leakage` | 实数 [p\.u\.] | 漏电抗 |
 | Initial Tap Ratio | `Tap0` | 实数 | 初始分接头档位 |
 | Tap Ratio | `Tap` | 实数 | 分接头档位 |

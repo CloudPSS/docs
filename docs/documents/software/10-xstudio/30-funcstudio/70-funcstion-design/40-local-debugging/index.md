@@ -135,7 +135,7 @@ Python IDE 里面的调试环境必须和 FuncStudio 中指定的 Python 环境�
 
       报错原因：旧版本 SDK 的 `cloudpss.function.currentJob()` 接口没有 log 方法。
 
-      解决方法： 使用 log 方法要用 `cloudpss.currentJob()` 接口。
+      解决方法：使用 log 方法要用 `cloudpss.currentJob()` 接口。
 
     </TabItem>
     <TabItem value="6" label="其他问题">
@@ -146,7 +146,7 @@ Python IDE 里面的调试环境必须和 FuncStudio 中指定的 Python 环境�
 
       问题原因：Python 内核用 print 输出中文以及 Matlab 内核用 disp 输出中文在 FuncStudio 中都会显示乱码。
 
-      解决方法： 使用 log 方法输出中文。
+      解决方法：使用 log 方法输出中文。
 
     </TabItem>
     </Tabs>

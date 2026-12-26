@@ -14,7 +14,7 @@ Configuration
 |:------ |:---- |:-----------:|:---- |
 | \[Rc\] Load Compensating Resistance | `Rc` | 实数 [p\.u\.] | 负荷补偿电阻 |
 | \[Xc\] Load Compensating Reactance | `Xc` | 实数 [p\.u\.] | 负荷补偿电抗 |
-| \[TR\] Transducer Time Constant | `TR` | 实数 [s] | Vc滤波时间常数 |
+| \[TR\] Transducer Time Constant | `TR` | 实数 [s] | Vc 滤波时间常数 |
 
 #### EXST1\_PTI Forward Lead\-Lag Parameters
 

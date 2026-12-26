@@ -16,7 +16,7 @@ tags:
 
 用户首先需注册并登录 **CloudPSS 个人中心**。根据 CloudPSS 平台部署方式的不同，注册及登录方法略有区别，具体如下
 
-+ **CloudPSS公网主站（`www.cloudpss.net`）** 的用户，可参见 [注册并登录 CloudPSS 公网主站](../../10-register-and-login/10-cloudpss-public/index.md "注册并登录 CloudPSS 公网主站")。
++ **CloudPSS 公网主站（`www.cloudpss.net`）** 的用户，可参见 [注册并登录 CloudPSS 公网主站](../../10-register-and-login/10-cloudpss-public/index.md "注册并登录 CloudPSS 公网主站")。
 + **CloudPSS Mini、CloudPSS Pro** 等私有部署平台的用户，可参见 [登录 CloudPSS 私有部署平台](../../10-register-and-login/20-cloudpss-private/index.md "登录 CloudPSS 私有部署平台")。
 
 成功登录后，在 **CloudPSS 个人中心** 点击 **AppStudio** 的图标后，页面将跳转至 **AppStudio 云空间**。如图所示，该界面包含快速开始、项目中心两部分区域。
@@ -29,8 +29,8 @@ tags:
 **AppStudio 云空间** 提供了多种快速开始 AppStudio 项目的方法。
 
 + **打开空白项目**：点击**打开空白项目**，进入 **AppStudio 工作台** 并自动打开 **欢迎使用向导**。用户可进一步基于向导新建/打开/快速入门 **AppStudio** 项目。
-+ **通过模板创建**：点击**通过模板创建**，进入 **AppStudio** 模板页面选择模板，点击进入**AppStudio 工作台**。
-+ **上传文件**：点击**上传文件**，选择待上传的项目文件，文件支持 **zip** 和 **capp** 格式，详情参看[项目导入](#项目导入)。
++ **通过模板创建**：点击**通过模板创建**，进入 **AppStudio** 模板页面选择模板，点击进入 **AppStudio 工作台**。
++ **上传文件**：点击**上传文件**，选择待上传的项目文件，文件支持 **zip** 和 **capp** 格式，详情参看 [项目导入](#项目导入)。
 
 ![AppStudio 模板](appstudio-template.png "AppStudio 模板")
 
@@ -122,8 +122,8 @@ tags:
 
 **AppStudio** 项目中心支持以下方法导入项目应用。
 
-+ **上传应用压缩包**：用于上传导出到本地的应用压缩包( **zip** 格式)。
-+ **上传应用文件**：用于上传并打开保存在本地的项目文件( **capp** 格式)。
++ **上传应用压缩包**：用于上传导出到本地的应用压缩包（**zip** 格式）。
++ **上传应用文件**：用于上传并打开保存在本地的项目文件（**capp** 格式）。
 
 #### 上传应用压缩包
 

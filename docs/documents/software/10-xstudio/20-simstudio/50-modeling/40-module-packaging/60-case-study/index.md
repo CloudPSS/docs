@@ -11,7 +11,7 @@ tags:
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
-本文档共两个案例，分别为[从零开始建立一个 SimStudio 元件模块项目](#从零开始建立一个-simstudio-元件模块项目)（以交流滤波器模块为例）、 [将一个现有的 SimStudio 模型封装为模块](#将一个-simstudio-模型项目封装为模块)（以光伏为例），并在光伏封装模块的基础上介绍模块的单元测试方法。
+本文档共两个案例，分别为 [从零开始建立一个 SimStudio 元件模块项目](#从零开始建立一个-simstudio-元件模块项目)（以交流滤波器模块为例）、[将一个现有的 SimStudio 模型封装为模块](#将一个-simstudio-模型项目封装为模块)（以光伏为例），并在光伏封装模块的基础上介绍模块的单元测试方法。
 
 <Tabs>
 <TabItem value="case1" label="案例 1 ">
@@ -26,9 +26,9 @@ import TabItem from '@theme/TabItem';
 
 ### 接口标签页配置
 
-首先，[新建](../../../40-workbench/10-toolbar/index.md#新建)一个**空白电力系统元件(model/CloudPSS/Blank_Component)**。
+首先，[新建](../../../40-workbench/10-toolbar/index.md#新建) 一个**空白电力系统元件（model/CloudPSS/Blank_Component）**。
 
-进入[接口标签页](../../../40-workbench/20-function-zone/20-interface-tab/index.md)，按 [参数列表相关文档](../10-define-module-param-list/index.md)所述的方法，新建名为 **RLC设置** 的参数组，分别按下表建立三个参数：
+进入 [接口标签页](../../../40-workbench/20-function-zone/20-interface-tab/index.md)，按 [参数列表相关文档](../10-define-module-param-list/index.md) 所述的方法，新建名为 **RLC 设置** 的参数组，分别按下表建立三个参数：
 
 | 配置项 | 电阻 | 电感 | 电容 |
 | :--- | :--- | :--- | :--- | 
@@ -55,12 +55,12 @@ import TabItem from '@theme/TabItem';
 | **类型** | 虚拟引脚 | 虚拟引脚 |
 | **输入类型** | 常量 | 常量 |
 | **默认值** |  |  |
-| **数据X维数** | 3 | 3 |
-| **数据Y维数** | 1 | 1 |
+| **数据 X 维数** | 3 | 3 |
+| **数据 Y 维数** | 1 | 1 |
 | **数据类型** | 实数 | 实数 |
 | **连接类型** | 输出 | 输出 |
 
-按[引脚列表相关文档](../20-define-module-pin-list/index.md)所属的方法，建立键名为```ele```、```P```、```Q```的引脚，引脚配置如下
+按 [引脚列表相关文档](../20-define-module-pin-list/index.md) 所属的方法，建立键名为 ```ele```、```P```、```Q``` 的引脚，引脚配置如下
 
 | 配置项 | 三相电气端口 | 有功量测 | 无功量测 |
 | :--- | :--- | :--- | :--- | 
@@ -69,8 +69,8 @@ import TabItem from '@theme/TabItem';
 | **详细描述** | 交流滤波器的三相电气端口 | 交流滤波器的有功量测 | 交流滤波器的无功量测 |
 | **可见** | true | true | true |
 | **条件** | true | true | true |
-| **数据X维数** | 3 | 1 | 1 |
-| **数据Y维数** | 1 | 1 | 1 |
+| **数据 X 维数** | 3 | 1 | 1 |
+| **数据 Y 维数** | 1 | 1 | 1 |
 | **数据类型** | 实数 | 实数 | 实数 |
 | **连接类型** | 电气 | 输出 | 输出 |
 
@@ -78,9 +78,9 @@ import TabItem from '@theme/TabItem';
 
 ![参数和引脚列表](image.png)
 
-在[图标绘制工作区](../30-design-module-icon/index.md)中，拖入一个**矩形**，设置大小和位置为：X=0, Y=0, 宽度=40, 高度=60
+在 [图标绘制工作区](../30-design-module-icon/index.md) 中，拖入一个**矩形**，设置大小和位置为：X=0, Y=0，宽度=40，高度=60
 
-拖入一个**路径**组件，该路径用来绘制引脚的标识。参考[路径配置文档](../30-design-module-icon/40-path/index.md)，设置位置为：X=0, Y=0，设置路径的配置项如下：
+拖入一个**路径**组件，该路径用来绘制引脚的标识。参考 [路径配置文档](../30-design-module-icon/40-path/index.md)，设置位置为：X=0, Y=0，设置路径的配置项如下：
 
 ```
 M 20 0
@@ -114,7 +114,7 @@ v 3.2 h -6
 
 此时图标绘制区如下图所示：
 
-![绘图区示意1](image-1.png)
+![绘图区示意 1](image-1.png)
 
 拖入一个**文本**组件，用来放在图中作为滤波器标识。设置位置为：X=0, Y=5，设置文本为 Filter。
 
@@ -132,19 +132,19 @@ v 3.2 h -6
 | **横向基础偏移** | 0.5em | 0.5em |
 | **纵向基础偏移** | -0.6em  | -0.6em |
 
-然后，再拖入三个**引脚**组件，参考[绑定引脚相关文档](../30-design-module-icon/index.md#在图标中添加引脚并绑定)所述方法，将三个引脚绑定到引脚列表中的三个引脚，并放置在对应的位置上。
+然后，再拖入三个**引脚**组件，参考 [绑定引脚相关文档](../30-design-module-icon/index.md#在图标中添加引脚并绑定) 所述方法，将三个引脚绑定到引脚列表中的三个引脚，并放置在对应的位置上。
 
 最终，绘图区中，元件图标的示意图如下：
 
 ![绘图区元件图标](image-2.png)
 
-采用[图标检查](../30-design-module-icon/70-simstudio-icon-guideline/index.md#图标检查)所述方法，打开图形预览，可以看到该图形满足绘图规范：
+采用 [图标检查](../30-design-module-icon/70-simstudio-icon-guideline/index.md#图标检查) 所述方法，打开图形预览，可以看到该图形满足绘图规范：
 
 ![图标检查](image-3.png)
 
 ### 实现标签页配置
 
-在[实现标签页](../../../40-workbench/20-function-zone/30-design-tab/index.md)中，分别拖入一个电感、电阻、电容元件以及一个接地点元件，配置参数如下：
+在 [实现标签页](../../../40-workbench/20-function-zone/30-design-tab/index.md) 中，分别拖入一个电感、电阻、电容元件以及一个接地点元件，配置参数如下：
 
 | **参数** | 电感 | **参数** | 电阻 | **参数** | 电容 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -152,13 +152,13 @@ v 3.2 h -6
 | **Inductance** | ```$L``` | **Resistance** | ```$R``` | **Capacitance** | ```$C``` |
 | **Branch Current** |  | **Branch Current** |  | **Branch Current** | ```#Ic``` |
 
-注意，配置 RLC 参数时，请参考[“表达式”模式相关文档](../../10-params-variables-pins/index.md#表达式模式)所述内容，将参数列表中的 R、L、C 参数输入到这三个元件中。
+注意，配置 RLC 参数时，请参考 [“表达式”模式相关文档](../../10-params-variables-pins/index.md#表达式模式) 所述内容，将参数列表中的 R、L、C 参数输入到这三个元件中。
 
-再按[在模型实现中添加引脚并绑定](../20-define-module-pin-list/index.md#在模型实现中添加引脚并绑定)文档所述内容，添加 3 个模块端口元件到图纸中，分别绑定 ```ele```、```P```、```Q``` 三个引脚。
+再按 [在模型实现中添加引脚并绑定](../20-define-module-pin-list/index.md#在模型实现中添加引脚并绑定) 文档所述内容，添加 3 个模块端口元件到图纸中，分别绑定 ```ele```、```P```、```Q``` 三个引脚。
 
-按[虚拟引脚调用](../10-define-module-param-list/90-virtual-pin/index.md#引用虚拟引脚)相关说明，将 2 个虚拟引脚端口添加到图纸中，分别绑定 ```Vmeasure```, ```Imeasure``` 引脚。
+按 [虚拟引脚调用](../10-define-module-param-list/90-virtual-pin/index.md#引用虚拟引脚) 相关说明，将 2 个虚拟引脚端口添加到图纸中，分别绑定 ```Vmeasure```, ```Imeasure``` 引脚。
 
-参考[量测相关文档](../../../../../20-emtlab/50-emts/30-meters-and-outputs/index.md)，在模型库的**量测**标签下，找到并添加**电压表(model/CloudPSS/_NewVoltageMeter)元件**，设定量测电压信号名为 ```#V```，Dimension参数为 ```Three Phase```；同样在模型库的**量测**标签下，找到并添加**三相功率量测(model/CloudPSS/_newPowerMeter_3p)元件**，设定 **Three Phase Voltage** 引脚赋值为 ```#V```, **Three Phase Current** 引脚赋值为 ```#Ic```。
+参考 [量测相关文档](../../../../../20-emtlab/50-emts/30-meters-and-outputs/index.md)，在模型库的**量测**标签下，找到并添加**电压表（model/CloudPSS/_NewVoltageMeter）元件**，设定量测电压信号名为 ```#V```，Dimension 参数为 ```Three Phase```；同样在模型库的**量测**标签下，找到并添加**三相功率量测（model/CloudPSS/_newPowerMeter_3p）元件**，设定 **Three Phase Voltage** 引脚赋值为 ```#V```, **Three Phase Current** 引脚赋值为 ```#Ic```。
 
 最后，按下图所示配置各个元件的连接关系：
 
@@ -166,16 +166,16 @@ v 3.2 h -6
 
 ### 总览标签页配置以及保存
 
-在[总览标签页](../../../40-workbench/20-function-zone/10-summary-tab//index.md)中配置好模块的名称为“三相交流滤波器封装演示”，并设置**元件标签**为**模块封装演示**。这里的名称和元件标签均可以自行修改，其作用参考 [元件标签相关文档](../50-save/index.md#元件标签)。此外，还可以按需求编写描述以及元件文档。
+在 [总览标签页](../../../40-workbench/20-function-zone/10-summary-tab//index.md) 中配置好模块的名称为“三相交流滤波器封装演示”，并设置**元件标签**为**模块封装演示**。这里的名称和元件标签均可以自行修改，其作用参考 [元件标签相关文档](../50-save/index.md#元件标签)。此外，还可以按需求编写描述以及元件文档。
 
-进一步，点击[工具栏](../../../40-workbench/10-toolbar/index.md)中的 [保存](../../../40-workbench/10-toolbar/index.md#保存)或
-[另存为](../../../40-workbench/10-toolbar/index.md#另存为)按钮，在弹出的保存选项配置窗口中配置元件资源 ID，这里填入与其它元件不同的**唯一标识符**，例如样例中填入 ```myRLCFilter```。
+进一步，点击 [工具栏](../../../40-workbench/10-toolbar/index.md) 中的 [保存](../../../40-workbench/10-toolbar/index.md#保存) 或
+[另存为](../../../40-workbench/10-toolbar/index.md#另存为) 按钮，在弹出的保存选项配置窗口中配置元件资源 ID，这里填入与其它元件不同的**唯一标识符**，例如样例中填入 ```myRLCFilter```。
 
 总览标签页的设置如下：
 
 ![总览标签页](image-5.png)
 
-点击**保存**按钮，即可保存该模块。此后，就可以在其它项目中，从模型库中[调用](../../50-module-reuse/index.md)这个封装好的模块，如下图所示。
+点击**保存**按钮，即可保存该模块。此后，就可以在其它项目中，从模型库中 [调用](../../50-module-reuse/index.md) 这个封装好的模块，如下图所示。
 
 ![模块调用](image-6.png)
 
@@ -194,7 +194,7 @@ v 3.2 h -6
 - 可通过虚拟引脚量测光伏并网点的有功、无功功率。
 
 
-首先，[新建](../../../40-workbench/10-toolbar/index.md#新建)一个**光伏平均化模型**，如下图所示。
+首先，[新建](../../../40-workbench/10-toolbar/index.md#新建) 一个**光伏平均化模型**，如下图所示。
 
 ![新建光伏平均化模型](image-7.png)
 
@@ -202,7 +202,7 @@ v 3.2 h -6
 
 ### 总览标签页配置
 
-进入[总览标签页](../../../40-workbench/20-function-zone/10-summary-tab/index.md)，将**模型类型**改为**元件**，并设置一个**元件标签**。这里将元件标签设置为**模块封装演示**。
+进入 [总览标签页](../../../40-workbench/20-function-zone/10-summary-tab/index.md)，将**模型类型**改为**元件**，并设置一个**元件标签**。这里将元件标签设置为**模块封装演示**。
 
 此外，可按需求更改模块名称，本案例中保持不变。
 
@@ -212,7 +212,7 @@ v 3.2 h -6
 
 ### 接口标签页配置
 
-进入[接口标签页](../../../40-workbench/20-function-zone/20-interface-tab/index.md)。这里的模板项目已经具有名为**光伏环境条件**的参数组，用于设置光照和温度的变化频率。由于我们需要从引脚直接输入光照和温度系数，因此这里可直接 [删除](../10-define-module-param-list/index.md#删除参数组)该参数组。此外，按 [参数列表相关文档](../10-define-module-param-list/index.md)所述的方法，在**控制信息**的参数组下，分别按下表添加三个参数：
+进入 [接口标签页](../../../40-workbench/20-function-zone/20-interface-tab/index.md)。这里的模板项目已经具有名为**光伏环境条件**的参数组，用于设置光照和温度的变化频率。由于我们需要从引脚直接输入光照和温度系数，因此这里可直接 [删除](../10-define-module-param-list/index.md#删除参数组) 该参数组。此外，按 [参数列表相关文档](../10-define-module-param-list/index.md) 所述的方法，在**控制信息**的参数组下，分别按下表添加三个参数：
 
 | 配置项 | Ki | Ti | Ilim |
 | :--- | :--- | :--- | :--- | 
@@ -228,7 +228,7 @@ v 3.2 h -6
 | **区间** | [闭区间] | [闭区间] | (左开区间] |
 | **单位** |  | s | p.u. |
 
-新建名为**基本设置**的参数组，分别按下表添加2个参数：
+新建名为**基本设置**的参数组，分别按下表添加 2 个参数：
 
 | 配置项 | 并联数量 | 额定电压 |
 | :--- | :--- | :--- |
@@ -244,7 +244,7 @@ v 3.2 h -6
 | **区间** | (左开区间] | (左开区间] |
 | **单位** |  | kV |
 
-新建名为**量测**的参数组，分别按下表建立2个虚拟引脚参数：
+新建名为**量测**的参数组，分别按下表建立 2 个虚拟引脚参数：
 
 | 配置项 | 有功量测 | 无功量测 |
 | :--- | :--- | :--- |
@@ -255,13 +255,13 @@ v 3.2 h -6
 | **类型** | 虚拟引脚 | 虚拟引脚 |
 | **输入类型** | 常量 | 常量 |
 | **默认值** |  |  |
-| **数据X维数** | 1 | 1 |
-| **数据Y维数** | 1 | 1 |
+| **数据 X 维数** | 1 | 1 |
+| **数据 Y 维数** | 1 | 1 |
 | **数据类型** | 实数 | 实数 |
 | **连接类型** | 输出 | 输出 |
 
 
-按[引脚列表相关文档](../20-define-module-pin-list/index.md)所属的方法，建立三个引脚，引脚配置如下
+按 [引脚列表相关文档](../20-define-module-pin-list/index.md) 所属的方法，建立三个引脚，引脚配置如下
 
 | 配置项 | 三相电气端口 | 光照条件 | 温度条件 |
 | :--- | :--- | :--- | :--- | 
@@ -270,8 +270,8 @@ v 3.2 h -6
 | **详细描述** | 光伏的三相电气端口 | 交流滤波器的有功量测 | 交流滤波器的无功量测 |
 | **可见** | true | false | false |
 | **条件** | true | true | true |
-| **数据X维数** | 3 | 1 | 1 |
-| **数据Y维数** | 1 | 1 | 1 |
+| **数据 X 维数** | 3 | 1 | 1 |
+| **数据 Y 维数** | 1 | 1 | 1 |
 | **数据类型** | 实数 | 实数 | 实数 |
 | **连接类型** | 电气 | 输入 | 输入 |
 
@@ -283,9 +283,9 @@ v 3.2 h -6
 
 下面绘制该模块的图标。
 
-在[图标绘制工作区](../30-design-module-icon/index.md)中，拖入一个**矩形**，设置大小和位置为：X=0, Y=0, 宽度=60, 高度=60
+在 [图标绘制工作区](../30-design-module-icon/index.md) 中，拖入一个**矩形**，设置大小和位置为：X=0, Y=0，宽度=60，高度=60
 
-拖入一个**路径**组件，该路径用来绘制引脚的标识。参考[路径配置文档](../30-design-module-icon/40-path/index.md)，设置位置为：X=0, Y=0，设置路径的配置项如下：
+拖入一个**路径**组件，该路径用来绘制引脚的标识。参考 [路径配置文档](../30-design-module-icon/40-path/index.md)，设置位置为：X=0, Y=0，设置路径的配置项如下：
 
 ```
 M 0 30
@@ -324,7 +324,7 @@ m -22.5 -5 h 25
 
 拖入一个**文本**组件，用来放在图中作为光伏的文字标识。设置大小和位置为：X=60，Y=30，宽度=60，高度=30，设置文本为 PV Station。
 
-然后，再拖入一个**引脚**组件，参考[绑定引脚相关文档](../30-design-module-icon/index.md#在图标中添加引脚并绑定)所述方法，将引脚图标组件绑定到引脚列表中的 **pcc** 引脚上，并放置在对应的位置。
+然后，再拖入一个**引脚**组件，参考 [绑定引脚相关文档](../30-design-module-icon/index.md#在图标中添加引脚并绑定) 所述方法，将引脚图标组件绑定到引脚列表中的 **pcc** 引脚上，并放置在对应的位置。
 
 注意，由于引脚 **Tctrl** 和 **Gctrl** 引脚设定的**可见性**为 false，故不需要在绘图区配置这两个引脚。
 
@@ -332,7 +332,7 @@ m -22.5 -5 h 25
 
 ![光伏图标](image-11.png)
 
-采用[图标检查](../30-design-module-icon/70-simstudio-icon-guideline/index.md#图标检查)所述方法，打开图形预览，可以看到该图形满足绘图规范：
+采用 [图标检查](../30-design-module-icon/70-simstudio-icon-guideline/index.md#图标检查) 所述方法，打开图形预览，可以看到该图形满足绘图规范：
 
 ![光伏-图标检查](image-12.png)
 
@@ -352,13 +352,13 @@ m -22.5 -5 h 25
 
 本模块共有 3 个引脚，即 **pcc** 电气引脚、**Gctrl** 和 **Tctrl** 控制输入引脚。
 
-首先绑定电气引脚，这里按[在模型实现中添加引脚并绑定](../20-define-module-pin-list/index.md#在模型实现中添加引脚并绑定)文档所述内容，添加 1 个模块端口元件到图纸中，绑定 **pcc** 引脚。
+首先绑定电气引脚，这里按 [在模型实现中添加引脚并绑定](../20-define-module-pin-list/index.md#在模型实现中添加引脚并绑定) 文档所述内容，添加 1 个模块端口元件到图纸中，绑定 **pcc** 引脚。
 
 在拓扑中，光伏器件将通过该引脚与外部电气系统相连，因此该模块端口元件将代替目前的电压源位置。可以删除电压源，并将模块端口接在并网点上，如下图所示：
 
 ![绑定引脚](image-14.png)
 
-此外，在原模板项目的**光伏电池设定**[图纸](../../../40-workbench/20-function-zone/30-design-tab/10-canvas/index.md)中，已有产生光照和温度信号的相关控制环节，这里可以将其删除或 [关闭启用](../../../40-workbench/20-function-zone/30-design-tab/30-param-panel/index.md#启用)，并按 [在模型实现中添加引脚并绑定](../20-define-module-pin-list/index.md#在模型实现中添加引脚并绑定)文档所述内容，添加2个模块端口元件到图纸中，分别绑定 **Gctrl** 和 **Tctrl** 引脚，如下图所示：
+此外，在原模板项目的**光伏电池设定** [图纸](../../../40-workbench/20-function-zone/30-design-tab/10-canvas/index.md) 中，已有产生光照和温度信号的相关控制环节，这里可以将其删除或 [关闭启用](../../../40-workbench/20-function-zone/30-design-tab/30-param-panel/index.md#启用)，并按 [在模型实现中添加引脚并绑定](../20-define-module-pin-list/index.md#在模型实现中添加引脚并绑定) 文档所述内容，添加 2 个模块端口元件到图纸中，分别绑定 **Gctrl** 和 **Tctrl** 引脚，如下图所示：
 
 ![控制引脚绑定](image-16.png)
 
@@ -366,7 +366,7 @@ m -22.5 -5 h 25
 
 **(2) 通过单机模型倍乘的方法实现自定义光伏并联数量及额定电压功能**
 
-由于这里采用的是平均化模型，整个光伏系统可以被分为**VSC交流测的电气部分**、**VSC平均化模型受控源计算**、**VSC直流侧电气部分**、**VSC控制系统**四个部分，如下图所示。
+由于这里采用的是平均化模型，整个光伏系统可以被分为 **VSC 交流测的电气部分**、**VSC 平均化模型受控源计算**、**VSC 直流侧电气部分**、**VSC 控制系统**四个部分，如下图所示。
 
 import Flowchart1 from './flowchart1.svg'
 
@@ -383,32 +383,32 @@ import Flowchart2 from './flowchart2.svg'
 可见，图中只将 VSC 交流测的电气部分进行了倍乘处理，同时将量测的电压电流进行倍乘输送给平均化模型受控源计算以及 VSC 控制系统模块。处理量测的电压时，应除以接入点额定电压、乘以原模型的单机额定电压，即 $$V_{single}=\frac{V_0}{\$V_{pcc}}V_{measure}=\frac{0.35kV}{\$V_{pcc}}V_{measure}$$；
 处理量测的电流时，应除以并联光伏设备台数 `$num`，再除以电压的倍乘系数，即 $$I_{single}=\frac{I_{measure}}{\$num} \frac{\$V_{pcc}}{0.35kV}$$。
 
-具体来说，在[实现标签页](../../../40-workbench/20-function-zone/30-design-tab/index.md)中，首先将 #Ea_avm、#Eb_avm、#Ec_avm、#Va_vsc、#Vb_vsc、#Vc_vsc、#Ia_avm、#Ib_avm、#Ic_avm、#Ia_vsc、#Ib_vsc、#Ic_vsc 这些量测信号分别改为 #Ea_avm_raw、#Eb_avm_raw、#Ec_avm_raw、#Va_vsc_raw、#Vb_vsc_raw、#Vc_vsc_raw、#Ia_avm_raw、#Ib_avm_raw、#Ic_avm_raw、#Ia_vsc_raw、#Ib_vsc_raw、#Ic_vsc_raw，将三个受控电压源的控制信号 Va_ctrl、Vb_ctrl、Vc_ctrl分别改为 Va_ctrl_mult、Vb_ctrl_mult、Vc_ctrl_mult。
+具体来说，在 [实现标签页](../../../40-workbench/20-function-zone/30-design-tab/index.md) 中，首先将 #Ea_avm、#Eb_avm、#Ec_avm、#Va_vsc、#Vb_vsc、#Vc_vsc、#Ia_avm、#Ib_avm、#Ic_avm、#Ia_vsc、#Ib_vsc、#Ic_vsc 这些量测信号分别改为 #Ea_avm_raw、#Eb_avm_raw、#Ec_avm_raw、#Va_vsc_raw、#Vb_vsc_raw、#Vc_vsc_raw、#Ia_avm_raw、#Ib_avm_raw、#Ic_avm_raw、#Ia_vsc_raw、#Ib_vsc_raw、#Ic_vsc_raw，将三个受控电压源的控制信号 Va_ctrl、Vb_ctrl、Vc_ctrl 分别改为 Va_ctrl_mult、Vb_ctrl_mult、Vc_ctrl_mult。
 
-然后，从模型库中的**控制-线性传递函数**标签下找到**增益(model/CloudPSS/_newGain)**元件，将 6 个该元件添加至图纸中。选中这 6 个**增益**元件，使用[“表达式”模式](../../10-params-variables-pins/index.md#表达式模式)统一设置增益参数 Gain Constant为 `0.35/$Vpcc`（原模型的额定电压为 0.35kV），并分别配置引脚为 #Ea_avm_raw → #Ea_avm, #Eb_avm_raw → #Eb_avm, #Ec_avm_raw → #Ec_avm, #Va_vsc_raw → #Va_vsc, #Vb_vsc_raw → #Vb_vsc, #Vc_vsc_raw → #Vc_vsc。
+然后，从模型库中的**控制-线性传递函数**标签下找到**增益（model/CloudPSS/_newGain）**元件，将 6 个该元件添加至图纸中。选中这 6 个**增益**元件，使用 [“表达式”模式](../../10-params-variables-pins/index.md#表达式模式) 统一设置增益参数 Gain Constant 为 `0.35/$Vpcc`（原模型的额定电压为 0.35kV），并分别配置引脚为 #Ea_avm_raw → #Ea_avm, #Eb_avm_raw → #Eb_avm, #Ec_avm_raw → #Ec_avm, #Va_vsc_raw → #Va_vsc, #Vb_vsc_raw → #Vb_vsc, #Vc_vsc_raw → #Vc_vsc。
 
-另外将 6 个**增益**元件添加至图纸中。选中这 6 个**增益**元件，使用[“表达式”模式](../../10-params-variables-pins/index.md#表达式模式)统一设置增益参数Gain Constant为 `$Vpcc/0.35*1/$num`，并分别配置引脚为 #Ia_avm_raw → #Ia_avm, #Ib_avm_raw → #Ib_avm, #Ic_avm_raw → #Ic_avm, #Ia_vsc_raw → #Ia_vsc, #Ib_vsc_raw → #Ib_vsc, #Ic_vsc_raw → #Ic_vsc。
+另外将 6 个**增益**元件添加至图纸中。选中这 6 个**增益**元件，使用 [“表达式”模式](../../10-params-variables-pins/index.md#表达式模式) 统一设置增益参数 Gain Constant 为 `$Vpcc/0.35*1/$num`，并分别配置引脚为 #Ia_avm_raw → #Ia_avm, #Ib_avm_raw → #Ib_avm, #Ic_avm_raw → #Ic_avm, #Ia_vsc_raw → #Ia_vsc, #Ib_vsc_raw → #Ib_vsc, #Ic_vsc_raw → #Ic_vsc。
 
 在处理受控电压源的电压信号 Va_ctrl, Vb_ctrl, Vc_ctrl 时，应当乘以乘以接入点额定电压、除以原模型的单机额定电压，即 $$V_{ctrl}=\frac{\$V_{pcc}}{V_0}V_{ctrl-single}$$。
 
-因此，另外将 3 个**增益**元件添加至图纸中。选中这 3 个**增益**元件，使用[“表达式”模式](../../10-params-variables-pins/index.md#表达式模式)统一设置增益参数 Gain Constant 为 
+因此，另外将 3 个**增益**元件添加至图纸中。选中这 3 个**增益**元件，使用 [“表达式”模式](../../10-params-variables-pins/index.md#表达式模式) 统一设置增益参数 Gain Constant 为 
  `$Vpcc/0.35`，并分别配置引脚为 Va_ctrl_mult → Va_ctrl, Vb_ctrl_mult → Vb_ctrl, Vc_ctrl_mult → Vc_ctrl。
 
 此外，对于电气部分（电感、电阻、电容等），需要进行倍乘处理。即修改电阻和电感为原来的 $$\frac{(\$Vpcc/0.35)^2}{\$num}$$ 倍，修改电容为原来的 $$\frac{\$num}{(\$Vpcc/0.35)^2}$$ 倍。
 
-最终，**VSC交流测的电气部分**部分如下图所示（图中为 **Vpcc=0.7kV, num=10** 的情形。）：
+最终，**VSC 交流测的电气部分**部分如下图所示（图中为 **Vpcc=0.7kV, num=10** 的情形。）：
 
-![VSC交流测倍乘操作修改结果](image-15.png)
+![VSC 交流测倍乘操作修改结果](image-15.png)
 
-**(3) 将电流环的PI控制环节参数与参数列表中的对应参数绑定。**
+**(3) 将电流环的 PI 控制环节参数与参数列表中的对应参数绑定。**
 
 在参数列表中，定义了三个电流环相关参数：Ki, Ti, Ilim。现在需要将拓扑中电流环的相关元件参数绑定为这三个全局参数。
 
-在**平均化模型**[图纸](../../../40-workbench/20-function-zone/30-design-tab/10-canvas/index.md)中，找到电流环相关的两个**PI环节**，使用 [“表达式”模式](../../10-params-variables-pins/index.md#表达式模式)将 **Proportional Gain** 参数改为```$Ki```，将 **Integral Time Constant** 参数改为 ```$Ti```，将 **Maximum Limit** 参数改为 ```$Ilim```，将 **Minimum Limit** 参数改为 ```-$Ilim```，如下图所示：
+在**平均化模型** [图纸](../../../40-workbench/20-function-zone/30-design-tab/10-canvas/index.md) 中，找到电流环相关的两个 **PI 环节**，使用 [“表达式”模式](../../10-params-variables-pins/index.md#表达式模式) 将 **Proportional Gain** 参数改为 ```$Ki```，将 **Integral Time Constant** 参数改为 ```$Ti```，将 **Maximum Limit** 参数改为 ```$Ilim```，将 **Minimum Limit** 参数改为 ```-$Ilim```，如下图所示：
 
-![PI环节设置](image-17.png)
+![PI 环节设置](image-17.png)
 
-此外，还可以将 PI 环节之后的限幅环节也同样设置 **Upper Limit**和**Lower Limit** 参数，如下图所示：
+此外，还可以将 PI 环节之后的限幅环节也同样设置 **Upper Limit** 和 **Lower Limit** 参数，如下图所示：
 
 ![限幅环节设置](image-18.png)
 
@@ -416,11 +416,11 @@ import Flowchart2 from './flowchart2.svg'
 
 在参数列表中，定义了两个虚拟引脚用于输出光伏的有功、无功。对应地，需要在实现标签页中完成这部分逻辑实现。
 
-在模型库的**控制-基础**标签下，找到并添加**多路信号合并(model/CloudPSS/_ChannelMerge)元件**，用于合并三相电压量测信号和三相电流量测信号。
+在模型库的**控制-基础**标签下，找到并添加**多路信号合并（model/CloudPSS/_ChannelMerge）元件**，用于合并三相电压量测信号和三相电流量测信号。
 
-在模型库的**量测**标签下，找到并添加**三相功率量测(model/CloudPSS/_newPowerMeter_3p)元件**。
+在模型库的**量测**标签下，找到并添加**三相功率量测（model/CloudPSS/_newPowerMeter_3p）元件**。
 
-按[虚拟引脚调用](../10-define-module-param-list/90-virtual-pin/index.md)相关说明，将 2 个虚拟引脚端口添加到图纸中，分别绑定 ```Pmeasure```, ```Qmeasure``` 虚拟引脚。
+按 [虚拟引脚调用](../10-define-module-param-list/90-virtual-pin/index.md) 相关说明，将 2 个虚拟引脚端口添加到图纸中，分别绑定 ```Pmeasure```, ```Qmeasure``` 虚拟引脚。
 
 最后，按下图所示方案配置多路信号合并、三相功率量测和虚拟引脚端口元件的引脚连接关系：
 
@@ -428,11 +428,11 @@ import Flowchart2 from './flowchart2.svg'
 
 ### 保存
 
-点击[工具栏](../../../40-workbench/10-toolbar/index.md)中的 [保存](../../../40-workbench/10-toolbar/index.md#保存)或 [另存为](../../../40-workbench/10-toolbar/index.md)按钮，在弹出的保存选项配置窗口中配置元件资源 ID，这里填入与其它元件不同的**唯一标识符**，例如该样例中填入 ```myPVmodel```。
+点击 [工具栏](../../../40-workbench/10-toolbar/index.md) 中的 [保存](../../../40-workbench/10-toolbar/index.md#保存) 或 [另存为](../../../40-workbench/10-toolbar/index.md) 按钮，在弹出的保存选项配置窗口中配置元件资源 ID，这里填入与其它元件不同的**唯一标识符**，例如该样例中填入 ```myPVmodel```。
 
 ![保存窗口](image-20.png)
 
-点击**保存**按钮，即可保存该模块。此后，就可以在其它项目中，从模型库中[调用](../../50-module-reuse/index.md)这个封装好的模块，如下图所示。
+点击**保存**按钮，即可保存该模块。此后，就可以在其它项目中，从模型库中 [调用](../../50-module-reuse/index.md) 这个封装好的模块，如下图所示。
 
 ![光伏模块调用](image-21.png)
 
@@ -446,31 +446,31 @@ import Flowchart2 from './flowchart2.svg'
 - 可测试在不同的参数下模块的正确性。
 - 便于日后的调试和维护。
 
-模块的单元测试方法具体来说分为下面几个步骤：(1)在接口标签页中添加 ```UnitTest``` 参数；(2)在实现标签页中搭建测试回路；(3)在运行标签页中设置参数，运行仿真测试。
+模块的单元测试方法具体来说分为下面几个步骤：(1) 在接口标签页中添加 ```UnitTest``` 参数；(2) 在实现标签页中搭建测试回路；(3) 在运行标签页中设置参数，运行仿真测试。
 
 下面以案例 2 封装的光伏模块为例，逐一介绍封装模块后的单元测试步骤。
 
-**(1)在接口标签页中添加UnitTest参数**
+**(1) 在接口标签页中添加 UnitTest 参数**
 
-进入[接口标签页](../../../40-workbench/20-function-zone/20-interface-tab/index.md)，按 [参数列表相关文档](../10-define-module-param-list/index.md)所述的方法，添加一个名为**单元测试**的参数组，在参数组下建立一个 [布尔参数](../10-define-module-param-list/50-boolean/index.md)```UnitTest```，如下图所示进行配置。
+进入 [接口标签页](../../../40-workbench/20-function-zone/20-interface-tab/index.md)，按 [参数列表相关文档](../10-define-module-param-list/index.md) 所述的方法，添加一个名为**单元测试**的参数组，在参数组下建立一个 [布尔参数](../10-define-module-param-list/50-boolean/index.md) ```UnitTest```，如下图所示进行配置。
 
-![UnitTest参数](image-22.png)
+![UnitTest 参数](image-22.png)
 
 该布尔参数的**选项**可以不进行配置，或者如下图所示进行配置：
 
 ![布尔选项设置](image-23.png)
 
-**(2)在实现标签页中搭建测试回路**
+**(2) 在实现标签页中搭建测试回路**
 
 这里构建一个外接电压源的简单测试回路。
 
-进入[实现标签页](../../../40-workbench/20-function-zone/30-design-tab/index.md)，从模型库的**电气-三相交流元件**中找到**三相交流电压源(model/CloudPSS/_newACVoltageSource_3p)**元件，添加到拓扑中，连接在风机的 **pcc** 端口处。使用 [“表达式”模式](../../10-params-variables-pins/index.md#表达式模式)将该电压源的**启用**属性改为 `$UnitTest`，并对应配置该电压源的其它参数，如下图所示。
+进入 [实现标签页](../../../40-workbench/20-function-zone/30-design-tab/index.md)，从模型库的**电气-三相交流元件**中找到**三相交流电压源（model/CloudPSS/_newACVoltageSource_3p）**元件，添加到拓扑中，连接在风机的 **pcc** 端口处。使用 [“表达式”模式](../../10-params-variables-pins/index.md#表达式模式) 将该电压源的**启用**属性改为 `$UnitTest`，并对应配置该电压源的其它参数，如下图所示。
 
 ![单元测试电压源元件设置](image-24.png)
 
 可见，在默认的 `$UnitTest=0` 的状态下，该电压源不启用，即正常作为模块调用时，该电压源在仿真计算中被注释掉了。
 
-此外，可以添加一些输出通道，用于输出单元测试的结果。这里输出该电压源的三相交流电流，将电压源的 Monitoring 参数组下的 ```3 Phase Source Current Vector [kA]``` 参数设为```#I_test```；从模型库的**输出**标签下添加**输出通道**元件至图纸，设置维数为 3，设置**启用**属性改为 ```$UnitTest```，并配置好通道名称和引脚名，如下图所示：
+此外，可以添加一些输出通道，用于输出单元测试的结果。这里输出该电压源的三相交流电流，将电压源的 Monitoring 参数组下的 ```3 Phase Source Current Vector [kA]``` 参数设为 ```#I_test```；从模型库的**输出**标签下添加**输出通道**元件至图纸，设置维数为 3，设置**启用**属性改为 ```$UnitTest```，并配置好通道名称和引脚名，如下图所示：
 
 ![电压源输出电流](image-26.png)
 
@@ -478,25 +478,25 @@ import Flowchart2 from './flowchart2.svg'
 
 此外，对于 Gctrl 和 Tctrl 端口，我们也从模型库的**控制-基础**标签下添加**常量输入**元件至图纸，将**启用**属性改为 `$UnitTest`，分别作为两个控制端口的单元测试输入。对应地，将两个控制信号的模块端口的**启用**属性改为 ```not $UnitTest```，如下图所示：
 
-![Gctrl 和Tctrl 端口](image-31.png)
+![Gctrl 和 Tctrl 端口](image-31.png)
 
-![Gctrl 和Tctrl 端口的单元测试输入](image-27.png)
+![Gctrl 和 Tctrl 端口的单元测试输入](image-27.png)
 
-**(3)在运行标签页中设置参数，运行仿真测试。**
+**(3) 在运行标签页中设置参数，运行仿真测试。**
 
-进入[运行标签页](../../../40-workbench/20-function-zone/40-run-tab/index.md)，可以在这里的 [参数方案](../../../40-workbench/20-function-zone/40-run-tab/index.md#参数方案)找到 [接口标签页](../../../40-workbench/20-function-zone/20-interface-tab/index.md)中定义的参数。
+进入 [运行标签页](../../../40-workbench/20-function-zone/40-run-tab/index.md)，可以在这里的 [参数方案](../../../40-workbench/20-function-zone/40-run-tab/index.md#参数方案) 找到 [接口标签页](../../../40-workbench/20-function-zone/20-interface-tab/index.md) 中定义的参数。
 
 这里需要将 ```UnitTest``` 参数设定为**打开**，其它参数可根据需求设置，如下图所示。
 
 ![参数方案配置](image-29.png)
 
-在[计算方案](../../../40-workbench/20-function-zone/40-run-tab/index.md#计算方案)方面，目前已经存在默认的电磁暂态仿真方案，我们可以 [重新创建](../../../40-workbench/20-function-zone/40-run-tab/index.md#新建计算方案)一个 [电磁暂态仿真方案](../../../../../20-emtlab/50-emts/20-job-config/index.md)，设置结束时间为 10s、积分步长为 0.00005s，在 [配置输出通道](../../../../../20-emtlab/50-emts/30-meters-and-outputs/index.md#配置示波器输出通道)中配置好刚才配置的**三相电流**量测通道，如下图所示：
+在 [计算方案](../../../40-workbench/20-function-zone/40-run-tab/index.md#计算方案) 方面，目前已经存在默认的电磁暂态仿真方案，我们可以 [重新创建](../../../40-workbench/20-function-zone/40-run-tab/index.md#新建计算方案) 一个 [电磁暂态仿真方案](../../../../../20-emtlab/50-emts/20-job-config/index.md)，设置结束时间为 10s、积分步长为 0.00005s，在 [配置输出通道](../../../../../20-emtlab/50-emts/30-meters-and-outputs/index.md#配置示波器输出通道) 中配置好刚才配置的**三相电流**量测通道，如下图所示：
 
 ![计算方案配置](image-30.png)
 
 ![输出通道配置](image-28.png)
 
-完成配置后，点击**启动任务**按钮或使用快捷键 <kbd>ctrl+R</kbd>，可以开始仿真计算，其结果如下：
+完成配置后，点击**启动任务**按钮或使用快捷键 <kbd>ctrl</kbd> <kbd>R</kbd>，可以开始仿真计算，其结果如下：
 
 ![运行测试结果](image-32.png)
 
@@ -508,6 +508,6 @@ import Flowchart2 from './flowchart2.svg'
 
 ## 示例模型下载连接
 
-案例1：[三相交流滤波器封装演示](./case-1.cmdl)
+案例 1：[三相交流滤波器封装演示](./case-1.cmdl)
 
-案例2：[光伏模型封装演示](./case-2.cmdl)
+案例 2：[光伏模型封装演示](./case-2.cmdl)

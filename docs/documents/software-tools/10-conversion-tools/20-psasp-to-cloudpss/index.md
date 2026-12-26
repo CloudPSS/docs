@@ -38,12 +38,12 @@ import TabItem from '@theme/TabItem';
 <Tabs>
 <TabItem value="feature1" label="模型丰富">
 
-针对  PSASP 软件中的每一种设备模型， CloudPSS 均建立了一一对应的设备模型模板，并设计了参数转换及补全方法，实现了由潮流/机电暂态元件模型向全电磁暂态元件模型的映射。所建立的设备模板与 PSASP 进行了详细对比，保证了稳态和暂态计算精度。
-下图展示了 CloudPSS 同步发电机设备模板，包含了完整的电机、励磁、调速、 PSS 元件及连接关系。
+针对 PSASP 软件中的每一种设备模型，CloudPSS 均建立了一一对应的设备模型模板，并设计了参数转换及补全方法，实现了由潮流/机电暂态元件模型向全电磁暂态元件模型的映射。所建立的设备模板与 PSASP 进行了详细对比，保证了稳态和暂态计算精度。
+下图展示了 CloudPSS 同步发电机设备模板，包含了完整的电机、励磁、调速、PSS 元件及连接关系。
 
 ![同步发电机设备模板](./gen-template.jpg "同步发电机设备模板")
 
-目前， PSASP→CloudPSS 算例转换工具已支持含同步发电机（包括励磁、调速和 PSS ）、负荷、传输线、变压器、串/并补、 SVC 、特高压直流输电系统，风机、光伏发电系统等 64 种设备元件的算例转换。
+目前，PSASP→CloudPSS 算例转换工具已支持含同步发电机（包括励磁、调速和 PSS）、负荷、传输线、变压器、串/并补、SVC、特高压直流输电系统，风机、光伏发电系统等 64 种设备元件的算例转换。
 
 ![已支持设备清单](image.png)
 
@@ -199,7 +199,7 @@ PSASP-CloudPSS 算例转换流程如下图所示，包括了 **PSASP 工程文�
 
 :   
     **1、根据潮流仿真报错信息检查相应的元件，常见的潮流仿真报错信息包括：**
-    - 缺少 PV 节点或平衡节点，报错码为： `Buses xxx, and xxx are isolated, with neither a slack bus nor a PV bus found in this area.`
+    - 缺少 PV 节点或平衡节点，报错码为：`Buses xxx, and xxx are isolated, with neither a slack bus nor a PV bus found in this area.`
     - 母线间短路，报错码为：`xxx is a short circuit. Try eliminating it.`
     - 元件连接了非母线节点，报错码为：`Pin Pin - of xxx is connected to a non-bus node.`
       

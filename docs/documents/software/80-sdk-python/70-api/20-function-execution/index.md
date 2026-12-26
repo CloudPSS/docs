@@ -17,19 +17,19 @@ tags:
 
 - [String][String]
 
-执行器被创建时的任务ID。
+执行器被创建时的任务 ID。
 
 ### `functionExecution.functionId`
 
 - [String][String]
 
-执行器被创建时的任务函数ID。
+执行器被创建时的任务函数 ID。
 
 ### `functionExecution.executorId`
 
 - [String][String]
 
-执行器被创建时的执行器ID。
+执行器被创建时的执行器 ID。
 
 ### `functionExecution.executorName`
 
@@ -47,25 +47,25 @@ tags:
 
 - [String][String]
 
-执行器被创建时的api地址。
+执行器被创建时的 api 地址。
 
 ### `functionExecution.gqlUrl`
 
 - [String][String]
 
-执行器被创建时的gql地址。
+执行器被创建时的 gql 地址。
 
 ### `functionExecution.token`
 
 - [String][String]
 
-执行器被创建时的任务token。
+执行器被创建时的任务 token。
 
 ### `functionExecution.functionToken`
 
 - [String][String]
 
-执行器被创建时的函数token。
+执行器被创建时的函数 token。
 
 ### `functionExecution.args`
 
@@ -110,7 +110,7 @@ f.exit(0)
 - `traces`: [List][List] 图表数据
 - `layout`: [Dict][Dict] 图表布局
 - `title`: [String][String] 图表标题
-- `key`: [String][String] 图表key
+- `key`: [String][String] 图表 key
 - `verb`: [String][String] 特殊谓词，图表操作类型：
   - `replace` 插入内容
   - `append` 追加内容
@@ -209,7 +209,7 @@ f.tabsContainer([
 
 - 实例方法
 - `item`: [List][List] 分组成员，如 `[{title: 'item1', placeholder: 'Data loading', html: false, query: {type: 'message', key: 'item-1'}}]`
-- `grid`: [String][String] grid 布局，如 `'item1 . item2' 1fr 'item1 item3 item4' 1fr / 1fr auto 2fr`，详情参见 [grid布局](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template)
+- `grid`: [String][String] grid 布局，如 `'item1 . item2' 1fr 'item1 item3 item4' 1fr / 1fr auto 2fr`，详情参见 [grid 布局](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template)
 - `key`: [String][String] 消息 key，用于在多个消息中引用同一消息实体，以便进行更新，或将指定 key 的消息放入容器
 
 发送 grid 布局分组消息。
@@ -231,7 +231,7 @@ f.gridContainer([
 - 实例方法
 - `value`: [Number][Number] 当前进度值，取值范围 0~1
 - `title`: [String][String] 进度标题
-- `key`: [String][String] 消息 key，用于在多个消息中引用同一消息实体，以便进行更新，或将指定 key 的消息放入容器，默认为: `progress-1`
+- `key`: [String][String] 消息 key，用于在多个消息中引用同一消息实体，以便进行更新，或将指定 key 的消息放入容器，默认为：`progress-1`
 
 发送进度信息。
 
@@ -269,7 +269,7 @@ f.on_abort(exitCallback, args=(1, 2), kwargs={"c": 3, "d": {'e': 4}})
 - 实例方法
 - `func`: 响应后的回调函数
 
-监听input事件。
+监听 input 事件。
 
 ```python showLineNumbers
 def handle_input(data):

@@ -13,7 +13,7 @@ All changes will be overwritten by regeneration.
 | Neutral Point | `2` | 电气 | <samp>1</samp> × <samp>1</samp> | 中性点引脚 |
 | Input Rotor Voltage \[kV\] | `3` | 输入 | <samp>3</samp> × <samp>1</samp> | 转子端输入控制引脚（单线图） |
 | Input Speed | `4` | 输入 | <samp>1</samp> × <samp>1</samp> | 转速信号输入引脚，转速控制模式 |
-| Control Switch Signal | `5` | 输入 | <samp>1</samp> × <samp>1</samp> | 切换控制模式，0为转速控制，1为转矩控制 |
+| Control Switch Signal | `5` | 输入 | <samp>1</samp> × <samp>1</samp> | 切换控制模式，0 为转速控制，1 为转矩控制 |
 | Input Torque | `6` | 输入 | <samp>1</samp> × <samp>1</samp> | 转矩信号输入引脚，转矩控制模式 |
 | Measured Rotor Current \[kA\] | `7` | 输出 | <samp>3</samp> × <samp>1</samp> | 转矩信号输入引脚，转矩控制模式 |
 

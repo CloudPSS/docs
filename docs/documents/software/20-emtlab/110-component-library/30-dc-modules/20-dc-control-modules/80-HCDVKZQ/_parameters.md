@@ -41,9 +41,9 @@ All changes will be overwritten by regeneration.
 | Kp\_vca | `Kp_vca` | 实数 | 定电压控制比例增益 |
 | Ti\_vca | `Ti_vca` | 实数 [s] | 定电压控制积分时间常数 |
 
-#### VDCOL控制参数
+#### VDCOL 控制参数
 
-VDCOL控制参数
+VDCOL 控制参数
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
@@ -77,9 +77,9 @@ VDCOL控制参数
 | T\_amax | `T_amax` | 实数 [s] | 最大触发角控制时间常数 |
 | Gammamin | `Gammamin` | 实数 [Deg] | 熄弧角最小值 |
 
-#### gama0控制参数
+#### gama0 控制参数
 
-gama0控制参数
+gama0 控制参数
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |

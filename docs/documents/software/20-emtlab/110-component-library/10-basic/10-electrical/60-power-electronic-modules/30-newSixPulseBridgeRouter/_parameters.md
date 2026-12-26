@@ -42,8 +42,8 @@ Valve Data
 | Forward Breakover Voltage | `EBO` | 实数 [kV] | 正向击穿电压<br/>晶闸管正向击穿电压，当正向超过这个数值时，二极管将被正向击穿 |
 | Reverse Withstand Voltage | `RWV` | 实数 [kV] | 反向耐受电压<br/>晶闸管反向耐受电压，当反向超过这个数值时，二极管将被反向击穿 |
 | Protected Against Forward Breakover | `PFB` | 选择 | 击穿保护电压<br/>晶闸管的击穿保护电压，大于该值时闭锁 |
-| Snubber Resistance | `RD` | 实数 [Ω] | 缓冲电路电阻<br/>晶闸管并联RC缓冲电路的电阻，仅当“有无缓冲电路”选择"Yes"时有效 |
-| Snubber Capacitance | `CD` | 实数 [uF] | 缓冲电路电容<br/>晶闸管并联RC缓冲电路的电容，仅当“有无缓冲电路”选择"Yes"时有效 |
+| Snubber Resistance | `RD` | 实数 [Ω] | 缓冲电路电阻<br/>晶闸管并联 RC 缓冲电路的电阻，仅当“有无缓冲电路”选择"Yes"时有效 |
+| Snubber Capacitance | `CD` | 实数 [uF] | 缓冲电路电容<br/>晶闸管并联 RC 缓冲电路的电容，仅当“有无缓冲电路”选择"Yes"时有效 |
 
 #### Monitoring
 
@@ -51,10 +51,10 @@ Monitoring
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| Thyristor Voltage Vector \[kV\] | `VVolt` | 虚拟引脚（输出） | 晶闸管电压向量<br/>此处输入晶闸管电压向量信号量测信号的标签（6x1维），如 Vd |
-| Thyristor Current Vector \[kA\] | `VCurr` | 虚拟引脚（输出） | 晶闸管电流向量<br/>此处输入晶闸管电流向量信号量测信号的标签（6x1维），如 Id |
-| Measured Alpha Angle \[Rad\] | `AM` | 虚拟引脚（输出） | 触发角量测<br/>此处输入晶闸触发角信号量测信号的标签（1x1维），如 Alpha |
-| Measured Gamma Angle \[Rad\] | `GM` | 虚拟引脚（输出） | 熄弧角量测<br/>此处输入晶闸熄弧角信号量测信号的标签（1x1维），如 Gamma |
+| Thyristor Voltage Vector \[kV\] | `VVolt` | 虚拟引脚（输出） | 晶闸管电压向量<br/>此处输入晶闸管电压向量信号量测信号的标签（6x1 维），如 Vd |
+| Thyristor Current Vector \[kA\] | `VCurr` | 虚拟引脚（输出） | 晶闸管电流向量<br/>此处输入晶闸管电流向量信号量测信号的标签（6x1 维），如 Id |
+| Measured Alpha Angle \[Rad\] | `AM` | 虚拟引脚（输出） | 触发角量测<br/>此处输入晶闸触发角信号量测信号的标签（1x1 维），如 Alpha |
+| Measured Gamma Angle \[Rad\] | `GM` | 虚拟引脚（输出） | 熄弧角量测<br/>此处输入晶闸熄弧角信号量测信号的标签（1x1 维），如 Gamma |
 
 
 </slot>

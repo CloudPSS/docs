@@ -32,7 +32,7 @@ import React from './undraw_docusaurus_react.svg';
 
 ## 使用 `light/dark-mode-only` 适配特定主题
 
-类似地，使用 `#light-mode-only`（`className="light-mode-only"`） 和 `#dark-mode-only`（`className="dark-mode-only"`） 可以指定图片/组件只在特定主题下显示。
+类似地，使用 `#light-mode-only`（`className="light-mode-only"`）和 `#dark-mode-only`（`className="dark-mode-only"`）可以指定图片/组件只在特定主题下显示。
 
 如：
 

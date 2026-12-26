@@ -15,7 +15,7 @@ tags:
 */}
 
 CloudPSS EMTLab 的电磁暂态仿真内核以自研的 **扩展节点分析法** 为基础框架，同时兼容 Dommel 算法模型、改进节点分析法模型和状态空间模型。
-本文档主要介绍电磁暂态仿真的基础方法（Dommel算法），并使用含电压源的 RLC 网络介绍电磁暂态仿真的求解过程。研究型用户可通过本文档了解电磁暂态仿真模型的基础构建方法，方便编写自定义模型。
+本文档主要介绍电磁暂态仿真的基础方法（Dommel 算法），并使用含电压源的 RLC 网络介绍电磁暂态仿真的求解过程。研究型用户可通过本文档了解电磁暂态仿真模型的基础构建方法，方便编写自定义模型。
 
 ## 暂态过程
 ### 暂态过程分类
@@ -49,9 +49,9 @@ $$
 | 对比项 | 机电暂态仿真 | 电磁暂态仿真 |
 | :--- | :--- | :--- | 
 | 信号 |  相量 | 瞬时量 | 
-| 频率 | 低频(基频) | 高频 | 
+| 频率 | 低频（基频） | 高频 | 
 | 网络方程 | 代数方程（潮流约束） | 微分方程 | 
-| 仿真步长 | 时间步长大(典型值 10ms) | 时间步长小(us 级别) | 
+| 仿真步长 | 时间步长大（典型值 10ms） | 时间步长小（us 级别） | 
 | 计算量 | 小 | 大 | 
 | 准确性 | 低 | 高 |  
 
@@ -102,7 +102,7 @@ CloudPSS 所采用的 **扩展节点分析法** 是节点分析法的一种扩�
 -  **S1** 循环开始前，形成节点电导矩阵 $\boldsymbol G$；
 -  **S2** 初始化历史电流向量 $\boldsymbol I_{\mathrm {nh}} = 0$；
 -  **S3** 在每一次循环中，先计算各元件支路诺顿等效电流 $I_{\mathrm{h}}$，形成节点注入电流向量 $\boldsymbol I_{\mathrm {nh}}$；
--  **S4** 求解节点电压方程 $\boldsymbol Y\boldsymbol U_{\mathrm n}=\boldsymbol I_{\mathrm {nh}}$， 求得节点电压向量$\boldsymbol U_{\mathrm n}$；
+-  **S4** 求解节点电压方程 $\boldsymbol Y\boldsymbol U_{\mathrm n}=\boldsymbol I_{\mathrm {nh}}$，求得节点电压向量 $\boldsymbol U_{\mathrm n}$；
 -  **S5** 根据各个支路的差分方程求得这一时刻各支路的支路电压、电流，供下一次循环使用；
 -  **S6** 判断仿真时间是否到达终止时间时，如是，则仿真结束，否则返回 **S2**。
    
@@ -159,13 +159,13 @@ $$
    \begin{aligned}\mathbf{I}(t) & =\mathbf{G}_{\mathrm{eq}} \mathbf{U}(t)+\mathbf{I}_{\mathrm{h}}(t) & \\ & =  \mathbf{G}_{\mathrm{eq}} \mathbf{U}(t)+\mathbf{A} \mathbf{I}(t-\Delta t)+\mathbf{B} \mathbf{U}(t-\Delta t) & \end{aligned}  
    $$  
 
-   其中，$\mathbf{I}_{\mathrm{h}}(t)$ 为注入历史电流项；$\mathbf{G}_{\mathrm{eq}}$ 为模型的等效导纳矩阵；$\mathbf{A} $， $\mathbf{B}$为参数矩阵，通常为常数矩阵。模型数值收敛的必要条件是其零输入响应收敛。即当 $\mathbf{U}(t) = 0$ 时，上式收敛。此时，参数矩阵 $\mathbf{A}$ 应使得下式成立，否则会造成仿真发散。
+   其中，$\mathbf{I}_{\mathrm{h}}(t)$ 为注入历史电流项；$\mathbf{G}_{\mathrm{eq}}$ 为模型的等效导纳矩阵；$\mathbf{A} $，$\mathbf{B}$ 为参数矩阵，通常为常数矩阵。模型数值收敛的必要条件是其零输入响应收敛。即当 $\mathbf{U}(t) = 0$ 时，上式收敛。此时，参数矩阵 $\mathbf{A}$ 应使得下式成立，否则会造成仿真发散。
 
    $$
    \begin{aligned} & {\left[\lambda_{i i}\right]=\operatorname{eig}\{\mathbf{A}\}} \\ & {\left[\lambda_{i i}\right] \leq 1} \end{aligned}
    $$
 
-   其中，$\lambda_{i i}$ 为参数矩阵 $\mathbf{A}$ 的特征根，$\left[\lambda_{i i}\right]$为特征根组成的对角阵，$\operatorname{eig}\{\mathbf{A}\}$ 表示求 $\mathbf{A}$ 的特征根对角阵的运算。由此可知，不合理的元件参数设置会影响参数矩阵 $\mathbf{A}$ 的特征根，从而导致仿真的发散。
+   其中，$\lambda_{i i}$ 为参数矩阵 $\mathbf{A}$ 的特征根，$\left[\lambda_{i i}\right]$ 为特征根组成的对角阵，$\operatorname{eig}\{\mathbf{A}\}$ 表示求 $\mathbf{A}$ 的特征根对角阵的运算。由此可知，不合理的元件参数设置会影响参数矩阵 $\mathbf{A}$ 的特征根，从而导致仿真的发散。
 
       ![仿真结果发散 =x200](./bad-result.png)
 
@@ -173,6 +173,6 @@ $$
 CloudPSS EMTLab 使用什么方法处理数值振荡？
 
 :
-   梯形积分为 A-稳定数值积分方法（在某步长下零输入响应收敛到 0），但不是 L-稳定的（在步长 →∞ 时仍然收敛到 0），在仿真中可能会出现数值振荡。为了克服数值稳定问题，EMTLab 采用临界阻尼调整（Critical Damping Ajustment, CDA）方法，即在数值突变发生后的两个半步长（$\Delta t/2$）将积分方法变为后向欧拉法。通过采用步长为 $\Delta t/2$ 的后向欧拉法，导纳矩阵 $\mathbf{G}_{\mathrm{eq}}$ 与梯形积分法采用的矩阵相同，只需调整参数矩阵 $\mathbf{A}$， $\mathbf{B}$。
+   梯形积分为 A-稳定数值积分方法（在某步长下零输入响应收敛到 0），但不是 L-稳定的（在步长 →∞ 时仍然收敛到 0），在仿真中可能会出现数值振荡。为了克服数值稳定问题，EMTLab 采用临界阻尼调整（Critical Damping Ajustment, CDA）方法，即在数值突变发生后的两个半步长（$\Delta t/2$）将积分方法变为后向欧拉法。通过采用步长为 $\Delta t/2$ 的后向欧拉法，导纳矩阵 $\mathbf{G}_{\mathrm{eq}}$ 与梯形积分法采用的矩阵相同，只需调整参数矩阵 $\mathbf{A}$，$\mathbf{B}$。
 
    ![数值振荡 =x170](numerical-oscillation.png)   

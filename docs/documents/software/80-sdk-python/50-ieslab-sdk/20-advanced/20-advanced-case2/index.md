@@ -43,7 +43,7 @@ tags:
 + 实例方法    
     | 方法     | 功能 | 
     | ---------------- | :-----------: |     
-    | `dataManageModel.SetProjectPosition(longitude, latitude)`                |  将项目的经纬度位置坐标设置为 `longitude`， `latitude`  | 
+    | `dataManageModel.SetProjectPosition(longitude, latitude)`                |  将项目的经纬度位置坐标设置为 `longitude`，`latitude`  | 
     | `dataManageModel.GetAtmosData(startDate, endDate) `                |       获取在 `startDate` 到 `endDate` 之间的气象数据      | 
     | `dataManageModel.GetItemList(dataType)`                |  获取 `dataType` 类型对应所有数据项的列表  | 
     | `dataManageModel.AddDataItem(dataType, data) `                |       向 `dataType` 类型的数据库中添加内容为 `data` 的数据项       | 
@@ -90,7 +90,7 @@ if __name__ == '__main__':
     print('计算完成')
     ies_result = runner.result
 ```
-通过 `iesProject.dataManageModel.SetProjectPosition(longitude, latitude)` 方法设置项目的地理位置坐标。这一步非常重要,因为很多能源系统的性能与地理位置密切相关,如光伏发电受当地日照条件影响。
+通过 `iesProject.dataManageModel.SetProjectPosition(longitude, latitude)` 方法设置项目的地理位置坐标。这一步非常重要，因为很多能源系统的性能与地理位置密切相关，如光伏发电受当地日照条件影响。
 ```python showLineNumbers
     #获取与修改数据管理模块信息
     #设定项目经纬度位置坐标
@@ -104,7 +104,7 @@ if __name__ == '__main__':
     endDate = "2021-01-02"
     atmosData = iesProject.dataManageModel.GetAtmosData(startDate, endDate)
 ```
-`GetItemList('光伏')` 用于获取类型为 `光伏` 的所有设备数据列表。`AddDataItem('光伏', data_PV[0])` 用于添加一个新的光伏设备数据项,第二个参数为新数据对象。通过修改 `data_PV[0]['ratedParam']['MaximumPower']` 来更新最大功率参数。`UpdateDataItem(data_PV[1]['id'], data_PV[0])` 用于更新 id 为 `data_PV[1]['id']` 的数据项,第二个参数为更新后的数据对象。`DeleteDataItem(data_PV[-1]['id'])` 用于删除最后一个光伏设备数据项。在进行数据项的修改、更新和删除操作时，确保传递的参数正确，特别是数据项的 ID。
+`GetItemList('光伏')` 用于获取类型为 `光伏` 的所有设备数据列表。`AddDataItem('光伏', data_PV[0])` 用于添加一个新的光伏设备数据项，第二个参数为新数据对象。通过修改 `data_PV[0]['ratedParam']['MaximumPower']` 来更新最大功率参数。`UpdateDataItem(data_PV[1]['id'], data_PV[0])` 用于更新 id 为 `data_PV[1]['id']` 的数据项，第二个参数为更新后的数据对象。`DeleteDataItem(data_PV[-1]['id'])` 用于删除最后一个光伏设备数据项。在进行数据项的修改、更新和删除操作时，确保传递的参数正确，特别是数据项的 ID。
 ```python showLineNumbers
     #数据管理模块中的数据获取、修改、更新及删除
     data_PV = iesProject.dataManageModel.GetItemList('光伏')
@@ -170,17 +170,17 @@ Plot data:  defaultdict(<function IESResult.getPlotData.<locals>.<lambda> at 0x0
 
 
 ## 常见问题
-**Q1: 如果 `GetItemList` 方法返回空列表怎么办？**  
-A2: 确保项目中确实存在该类型的数据项。如果项目是新的或尚未添加任何设备数据项，则列表将为空。
+**Q1：如果 `GetItemList` 方法返回空列表怎么办？**  
+A2：确保项目中确实存在该类型的数据项。如果项目是新的或尚未添加任何设备数据项，则列表将为空。
 
-**Q2: 更新数据项时发生错误的原因是什么?**  
-A2: 很大可能是与原始数据项格式不匹配，请仔细核查。
+**Q2：更新数据项时发生错误的原因是什么？**  
+A2：很大可能是与原始数据项格式不匹配，请仔细核查。
 
-**Q3:如何修改数据项的其他属性?**  
-A3:只需根据数据项格式修改相应的键值对即可。
+**Q3：如何修改数据项的其他属性？**  
+A3：只需根据数据项格式修改相应的键值对即可。
 
-**Q4: 我想修改拓扑编辑模块中的元件其它参数，我不知道参数键名怎么办？**  
-A4: 参数项键名的获取方法如下：
+**Q4：我想修改拓扑编辑模块中的元件其它参数，我不知道参数键名怎么办？**  
+A4：参数项键名的获取方法如下：
 ![参数项键名](./parameter_key.png "参数项键名")
 
 ## 完整代码

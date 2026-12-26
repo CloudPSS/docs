@@ -35,8 +35,8 @@ SimStudio Client
 
 | 环境 | 描述 | MCP 接入地址 |
 | --- | --- | --- |
-| **公网平台** | **CloudPSS** 公网： `https://cloudpss.net` | `https://cloudpss.net/api/mcp` |
-| **私有部署** | 部署在私有服务器上，IP 地址例如： `http://10.42.0.1` | `http://10.42.0.1/api/mcp` |
+| **公网平台** | **CloudPSS** 公网：`https://cloudpss.net` | `https://cloudpss.net/api/mcp` |
+| **私有部署** | 部署在私有服务器上，IP 地址例如：`http://10.42.0.1` | `http://10.42.0.1/api/mcp` |
 
 :::tip
 下文中所有示例均使用公网平台地址 `https://cloudpss.net/api/mcp`，请根据实际环境替换为对应地址。私有部署无 https 服务，需使用**不支持 OpenAuth 接入**方法
@@ -53,7 +53,7 @@ import TabItem from '@theme/TabItem';
 
 **添加 MCP 服务器**
 
-方式一： CLI
+方式一：CLI
 
 在 Claude 命令行中执行以下命令：
 
@@ -95,7 +95,7 @@ claude mcp reset-project-choices：重置项目 .mcp.json 的信任确认
 
 **配置 MCP 服务器**
 
-方式一： CLI
+方式一：CLI
 
 ```bash
 opencode mcp add cloudpss-mcp --url https://cloudpss.net/api/mcp
@@ -184,7 +184,7 @@ http_headers = { "Authorization" = "Bearer 你的 SDK_TOKEN" }
 
 **OAuth 认证**
 
-**CloudPSS MCP**服务器支持 OAuth 认证。在 ChatGPT 命令行中执行以下命令完成登录授权
+**CloudPSS MCP** 服务器支持 OAuth 认证。在 ChatGPT 命令行中执行以下命令完成登录授权
 
 ```bash
 codex mcp login cloudpss-mcp
@@ -292,7 +292,7 @@ codex mcp login cloudpss-mcp
 - 勾选上对应的 MCP 权限，申请并获取 Token。
 
 :::info
-如何申请 SDK Token，详情参考 [SDK Token 管理](../../software/50-user-center/40-general-account-settings/30-sdk-token-managemment/index.md)页面
+如何申请 SDK Token，详情参考 [SDK Token 管理](../../software/50-user-center/40-general-account-settings/30-sdk-token-managemment/index.md) 页面
 :::
  
 2. 在请求头中携带 Token
@@ -344,7 +344,7 @@ MCP 配置成功后，打开 **SimStudio** 界面，鼠标单击右下角按钮�
 
 智能体不支持自动认证流程怎么办？
 
-:   请参考本文档[不支持 OpenAuth 接入](#接入流程)情况，使用 **CloudPSS SDK Token** 方式手动在请求头中完成认证。
+:   请参考本文档 [不支持 OpenAuth 接入](#接入流程) 情况，使用 **CloudPSS SDK Token** 方式手动在请求头中完成认证。
 
 ## 相关链接
 

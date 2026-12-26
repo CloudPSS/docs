@@ -29,7 +29,7 @@ tags:
 + 静态方法：
     | 方法     | 功能 | 
     | ---------------- | :-----------: | 
-    | `ModelTopology.fetch(hash, implementType, config, maximumDepth=None)`                |  通过项目 hash,获取项目拓扑实例  | 
+    | `ModelTopology.fetch(hash, implementType, config, maximumDepth=None)`                |  通过项目 hash，获取项目拓扑实例  | 
     | `ModelTopology.dump(topology, filePath, indent=None)`                |  保存拓扑到本地文件（JSON 格式）  | 
 
 
@@ -55,36 +55,36 @@ tags:
 
 1. 通过模型类获取
    
- + 使用`model.fetch`方法，获取项目实例
- + 使用`model.fetchTopology()`方法，获取项目拓扑实例
+ + 使用 `model.fetch` 方法，获取项目实例
+ + 使用 `model.fetchTopology()` 方法，获取项目拓扑实例
 
 2. 通过拓扑类获取
    
- + 使用`model.fetch`方法，获取项目实例
- + 使用`model.revision.hash`方法，获取当前版本项目的 hash
- + 使用`ModelTopology.fetch(hash, implementType, config, maximumDepth=None)`获取项目拓扑实例
+ + 使用 `model.fetch` 方法，获取项目实例
+ + 使用 `model.revision.hash` 方法，获取当前版本项目的 hash
+ + 使用 `ModelTopology.fetch(hash, implementType, config, maximumDepth=None)` 获取项目拓扑实例
   
 3. 通过版本类获取
    
- + 使用`model.fetch`方法，获取项目实例
- + 使用`model.revision`方法，获取项目的版本信息
- + 使用`modelRevision.fetchTopology(implementType, config, maximumDepth)`获取项目拓扑实例
+ + 使用 `model.fetch` 方法，获取项目实例
+ + 使用 `model.revision` 方法，获取项目的版本信息
+ + 使用 `modelRevision.fetchTopology(implementType, config, maximumDepth)` 获取项目拓扑实例
 
 #### 拓扑实例解析
 
- + 使用`modelTopology.components`方法获取项目摊平后的拓扑元件的参数和引脚信息
- + 使用`modelTopology.mappings`方法获取项目虚拟输入和虚拟输出引脚信息
+ + 使用 `modelTopology.components` 方法获取项目摊平后的拓扑元件的参数和引脚信息
+ + 使用 `modelTopology.mappings` 方法获取项目虚拟输入和虚拟输出引脚信息
 
 #### 拓扑 JSON 文件获取
 
- + 使用`ModelTopology.dump(topology, filePath, indent=None)`将拓扑实例保存为本地 JSON 文件
+ + 使用 `ModelTopology.dump(topology, filePath, indent=None)` 将拓扑实例保存为本地 JSON 文件
   
 
 ## 案例介绍
 
 ### 代码解析
 
-以[IEEE-3机9节点项目](../../../../20-emtlab/30-quick-start/10-start-from-template/index.md)为例，通过三个完整的案例来介绍如何基于上述 API 编写 Python 脚本获取项目拓扑实例并进行解析。
+以 [IEEE-3 机 9 节点项目](../../../../20-emtlab/30-quick-start/10-start-from-template/index.md) 为例，通过三个完整的案例来介绍如何基于上述 API 编写 Python 脚本获取项目拓扑实例并进行解析。
 
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
@@ -92,7 +92,7 @@ import TabItem from '@theme/TabItem';
 <Tabs>
 <TabItem value="js" label="通过模型类获取拓扑实例进行解析">
 
-+ 使用`model.fetch`方法，获取项目实例
++ 使用 `model.fetch` 方法，获取项目实例
 
 ```python title="获取IEEE 3机9节点项目实例" showLineNumbers
 
@@ -106,7 +106,7 @@ if __name__ == '__main__':
     model =  cloudpss.Model.fetch('model/Maxwell/IEEE')
     
 ```
-+ 使用`model.fetchTopology()`方法，获取项目拓扑实例
++ 使用 `model.fetchTopology()` 方法，获取项目拓扑实例
 
 ```python title="" showLineNumbers
     # 获取电磁暂态实现方式下，参数方案为1，仅展开 1 层嵌套模块
@@ -136,7 +136,7 @@ if __name__ == '__main__':
 
 <TabItem value="py" label="通过拓扑类获取拓扑实例进行解析">
 
-+ 使用`model.fetch`方法，获取项目实例
++ 使用 `model.fetch` 方法，获取项目实例
 
 ```python title="获取IEEE 3机9节点项目实例" showLineNumbers
 
@@ -150,13 +150,13 @@ if __name__ == '__main__':
     model =  cloudpss.Model.fetch('model/Maxwell/IEEE')
     
 ```
-+ 使用`model.revision.hash`方法，获取项目当前版本的 hash
++ 使用 `model.revision.hash` 方法，获取项目当前版本的 hash
 
 ```python title="" showLineNumbers
     hash = model.revision.hash
 ```
 
-+ 使用`ModelTopology.fetch()`方法，获取项目拓扑实例
++ 使用 `ModelTopology.fetch()` 方法，获取项目拓扑实例
 
 ```python title="" showLineNumbers
     # 获取潮流实现方式下，参数方案为1，仅展开 1 层嵌套模块
@@ -185,7 +185,7 @@ if __name__ == '__main__':
 </TabItem>
 <TabItem value="java" label="通过版本类获取拓扑实例进行解析">
 
-+ 使用`model.fetch`方法，获取项目实例
++ 使用 `model.fetch` 方法，获取项目实例
 
 ```python title="获取IEEE 3机9节点项目实例" showLineNumbers
 
@@ -199,13 +199,13 @@ if __name__ == '__main__':
     model =  cloudpss.Model.fetch('model/Maxwell/IEEE')
     
 ```
-+ 使用`model.revision`方法，获取项目的版本信息
++ 使用 `model.revision` 方法，获取项目的版本信息
 
 ```python title="" showLineNumbers
     modelRevision = model.revision
 ```
 
-+ 使用`modelRevision.fetchTopology()`方法，获取项目拓扑实例
++ 使用 `modelRevision.fetchTopology()` 方法，获取项目拓扑实例
 
 ```python title="" showLineNumbers
     # 获取潮流实现方式下，参数方案为1，仅展开 1 层嵌套模块
@@ -236,34 +236,34 @@ if __name__ == '__main__':
 
 ### 结果展示
 
-拓扑 JSON 文件包括`components`元件字典以及`mappings`虚拟引脚字典，如下图所示：
+拓扑 JSON 文件包括 `components` 元件字典以及 `mappings` 虚拟引脚字典，如下图所示：
 
 ![拓扑 JSON 文件](image-1.png)
 
-`components`获取到的是项目摊平后的所有元件字典，字典的 key 是每个元件的 key，value 是元件的参数和引脚信息字典，value 字典的数据结构如下：
+`components` 获取到的是项目摊平后的所有元件字典，字典的 key 是每个元件的 key，value 是元件的参数和引脚信息字典，value 字典的数据结构如下：
 
 | key     | value |  含义 |
 | ---------------- | :-----------: | :-----------: | 
 | `label` |   'NC-6'    | 元件的标签 |
 | `args` |   `{'Name':''}`  | 元件的参数卡字典 |
 | `pins` |   `{'0':'1'}`    | 元件每个引脚的编号字典，可通过搜索同名引脚，找到与该元件有连接关系的所有元件 |
-| `definition` |   'model/CloudPSS/ElectricalLable'    | 元件的定义与**rid**一致 |
+| `definition` |   'model/CloudPSS/ElectricalLable'    | 元件的定义与 **rid** 一致 |
 | `context` |   `{}`    | 元件的上下文信息 |
 | `props` |   `{'enabled': True}`    | 元件是否显示 |
-| `rid` |   'model/CloudPSS/ElectricalLable'   | 元件的**rid**与定义一致 |
+| `rid` |   'model/CloudPSS/ElectricalLable'   | 元件的 **rid** 与定义一致 |
 | `status` |   'type end'   | 元件的状态 |
 
-`mappings`获取到的项目虚拟输入和虚拟输出引脚字典数据结构如下：
+`mappings` 获取到的项目虚拟输入和虚拟输出引脚字典数据结构如下：
 
 | key     | value |  含义 |
 | ---------------- | :-----------: | :-----------: | 
 | `in` |   `{'@.@L2N': 51, '@.@S2M': 63}`    | 虚拟输入引脚的名称及引脚编号 |
 | `args` |   `{'Name':''}`    | 元件的参数卡字典 |
 | `pins` |   `{'0':'1'}`    | 元件的引脚卡字典 |
-| `definition` |   'model/CloudPSS/ElectricalLable'    | 元件的定义与**rid**一致 |
+| `definition` |   'model/CloudPSS/ElectricalLable'    | 元件的定义与 **rid** 一致 |
 | `context` |   `{}`    | 元件的上下文信息 |
 | `props` |   `{'enabled': True}`    | 元件是否显示 |
-| `rid` |   'model/CloudPSS/ElectricalLable'   | 元件的**rid**与定义一致 |
+| `rid` |   'model/CloudPSS/ElectricalLable'   | 元件的 **rid** 与定义一致 |
 | `status` |   'type end'   | 元件的状态 |
 
 ## 调试技巧
@@ -278,10 +278,10 @@ if __name__ == '__main__':
 :   如果封装的模块为拓扑实现，并有读取权限时可以获取。
 
 
-最大递归深度`maximumDepth`参数默认多少？可以将多重嵌套的模块内部元件信息全部获取吗？
+最大递归深度 `maximumDepth` 参数默认多少？可以将多重嵌套的模块内部元件信息全部获取吗？
 
-:   + `maximumDepth`参数默认为 None, 此时将项目中有读取权限的所有模块全部打开，摊平内部元件。
-    + 也可以配置`maximumDepth`参数，例如`maximumDepth = 2`，仅展开 2 层，嵌套层数超过 2 的元件无论是否有读写权限都不会被打开。
+:   + `maximumDepth` 参数默认为 None，此时将项目中有读取权限的所有模块全部打开，摊平内部元件。
+    + 也可以配置 `maximumDepth` 参数，例如 `maximumDepth = 2`，仅展开 2 层，嵌套层数超过 2 的元件无论是否有读写权限都不会被打开。
 
 ## 完整代码
 

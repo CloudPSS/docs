@@ -14,7 +14,7 @@ Configuration
 |:------ |:---- |:-----------:|:---- |
 | Name | `Name` | 文本 | 元件名称 |
 | N\.o\. Cables | `NCab` | 整数 | 线缆数量，需和端口连接方式保持一致。 |
-| External Electrical Connections | `CSAType` | 表格 | 端口连接方式（选择每条缆线含有的导体层，总导体层数量需与clo文件中的N.o. conductors参数保持一致。） |
+| External Electrical Connections | `CSAType` | 表格 | 端口连接方式（选择每条缆线含有的导体层，总导体层数量需与 clo 文件中的 N.o. conductors 参数保持一致。） |
 | Encompassing pipe conductor is | `EncP` | 选择 | 环绕管是否接地 |
 
 #### Numerical Configuration
@@ -23,16 +23,16 @@ Configuration
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| Lagrange\-N | `LagrangeN` | 整数 | 拉格朗日插值的级数，取1、3、5、7......，N=1时为线性插值。 |
-| Newton\-Cotes\-N | `NewtonCotesN` | 选择 | Newton-Cotes积分公式阶数，可选1、2、4 |
+| Lagrange\-N | `LagrangeN` | 整数 | 拉格朗日插值的级数，取 1、3、5、7......，N=1 时为线性插值。 |
+| Newton\-Cotes\-N | `NewtonCotesN` | 选择 | Newton-Cotes 积分公式阶数，可选 1、2、4 |
 
-#### Yc及H参数设定
+#### Yc 及 H 参数设定
 
-Yc及H参数设定
+Yc 及 H 参数设定
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| clo\_input | `clo_input` | 表格 | 输入pscad导出的clo文件 |
+| clo\_input | `clo_input` | 表格 | 输入 pscad 导出的 clo 文件 |
 
 #### Monitoring
 

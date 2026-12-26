@@ -13,7 +13,7 @@ Configuration
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | Source Name | `Name` | 文本 | 元件名称  <br/>  此处输入直流电压源的名称（可缺省） |
-| Is This Source Grounded? | `Grnd` | 选择 | 电压源一端是否接地？ <br/>  选择 `Yes` 或 `No` 以使电压源负端接地或不接地 |
+| Is This Source Grounded? | `Grnd` | 选择 | 电压源一端是否接地？<br/>  选择 `Yes` 或 `No` 以使电压源负端接地或不接地 |
 | Rated Voltage Magnitude | `Vm` | 实数 [kV] | 输出电压幅值 |
 | Resistance | `R` | 实数 [Ω] | 内阻  <br/>  电压源额定内阻 |
 | Start\-up Type | `Init` | 选择 | 启动方式 <br/>  选择电压源启动发式为 `Linear Ramp` 或 `Real Pole Ramp` |

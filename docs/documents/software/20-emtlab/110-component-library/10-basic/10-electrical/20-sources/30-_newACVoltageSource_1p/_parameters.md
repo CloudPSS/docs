@@ -13,10 +13,10 @@ Configuration
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | Source Name | `Name` | 文本 | 元件名称   <br/>  此处输入单相交流电压源的名称（可缺省） |
-| Is This Source Grounded? | `Grnd` | 选择 | 电压源一端是否接地？ <br/>  选择 `Yes` 或 `No` 以使电压源负端接地或不接地 |
+| Is This Source Grounded? | `Grnd` | 选择 | 电压源一端是否接地？<br/>  选择 `Yes` 或 `No` 以使电压源负端接地或不接地 |
 | Rated Voltage \(L\-G, RMS\) | `Vm` | 实数 [kV] | 相电压有效值 |
 | Function Type | `Func` | 选择 | 函数类型  <br/>  选择电压源为正弦表达式或余弦表达式 |
-| Initial Phase | `Ph` | 实数 [Deg] | 初始相位  <br/>  电压源在$t=0$时的相位 |
+| Initial Phase | `Ph` | 实数 [Deg] | 初始相位  <br/>  电压源在 $t=0$ 时的相位 |
 | Frequency | `f` | 实数 [Hz] | 频率  <br/>  电压源额定频率 |
 | Resistance | `R` | 实数 [Ω] | 内阻  <br/> 电压源额定内阻 |
 | Start\-up Type | `Init` | 选择 | 启动方式 <br/>  选择电压源启动发式为 `Linear Ramp` 或 `Real Pole Ramp` |

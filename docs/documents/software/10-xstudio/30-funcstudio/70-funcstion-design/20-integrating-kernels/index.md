@@ -138,7 +138,7 @@ b = cloudpss.utils.loadpydata(b); %使用 CloudPSS 提供的工具将 Python 数
 ```
 :::warning
 
-args 方法获取的参数是 Python 格式的数据，不能直接用于自己的 Matlab 算法，需要使用 cloudpss 提供的**loadpydata**方法转换为 Matlab 的数据格式。
+args 方法获取的参数是 Python 格式的数据，不能直接用于自己的 Matlab 算法，需要使用 cloudpss 提供的 **loadpydata** 方法转换为 Matlab 的数据格式。
 
 :::
 
@@ -160,7 +160,7 @@ c= a*b; %接入用户编写的自定义算法内核
 
 自定义算法内核计算出结果后，可以通过 FuncStudio 提供的格式化输出方法将结果发送到运行标签页的结果栏中显示。
 
-目前 FuncStudio SDK 提供了 log、plot、table 三种计算结果的格式化输出方法，详见[函数结果格式化输出](../30-formatting-output/index.md)
+目前 FuncStudio SDK 提供了 log、plot、table 三种计算结果的格式化输出方法，详见 [函数结果格式化输出](../30-formatting-output/index.md)
 
 例如：在乘法函数中，我们希望输出两个加数相加后的结果 c，可以使用 log 方法
 

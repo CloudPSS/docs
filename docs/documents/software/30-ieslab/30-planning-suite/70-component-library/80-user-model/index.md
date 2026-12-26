@@ -11,7 +11,7 @@ sidebar_position: 80
 | 查表达式写法：运算符、`sum`/`mean` 汇总、上下界怎么填、条件列、常见错误 | [自定义元件模型 DSL 语言参考](./10-user-model-dsl/index.md) |
 | 照着完整例子做一遍：塔式光热（CSP）从填表到出模型的全过程与配置说明    | [自定义元件模型 CSP 实例与配置指南](./20-csp-dsl/index.md)  |
 
-> **提示**：自定义元件内部的表达式（用 `sum(...) in 域` 汇总）与跨设备的**系统约束**（用 `@元件` 指定范围）是两套写法，不能混用；系统约束见[自定义系统约束 DSL 语言参考](../../60-optimization-module/40-user-global-constraints-dsl/index.md)。
+> **提示**：自定义元件内部的表达式（用 `sum(...) in 域` 汇总）与跨设备的**系统约束**（用 `@元件` 指定范围）是两套写法，不能混用；系统约束见 [自定义系统约束 DSL 语言参考](../../60-optimization-module/40-user-global-constraints-dsl/index.md)。
 
 import DocCardList from '@theme/DocCardList';
 

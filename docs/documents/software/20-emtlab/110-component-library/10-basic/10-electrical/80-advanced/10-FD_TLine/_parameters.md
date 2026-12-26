@@ -13,7 +13,7 @@ Configuration
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | Name | `Name` | 文本 | 元件名称 |
-| N\.o\. Conductors | `Ncon` | 整数 | 架空线等效导体数量，需和tlo文件保持一致。 |
+| N\.o\. Conductors | `Ncon` | 整数 | 架空线等效导体数量，需和 tlo 文件保持一致。 |
 
 #### Numerical Configuration
 
@@ -21,16 +21,16 @@ Configuration
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| Lagrange\-N | `LagrangeN` | 整数 | 拉格朗日插值的级数，取1、3、5、7......，N=1时为线性插值。 |
-| Newton\-Cotes\-N | `NewtonCotesN` | 选择 | Newton-Cotes积分公式阶数，可选1、2、4 |
+| Lagrange\-N | `LagrangeN` | 整数 | 拉格朗日插值的级数，取 1、3、5、7......，N=1 时为线性插值。 |
+| Newton\-Cotes\-N | `NewtonCotesN` | 选择 | Newton-Cotes 积分公式阶数，可选 1、2、4 |
 
-#### Yc及H参数设定
+#### Yc 及 H 参数设定
 
-Yc及H参数设定
+Yc 及 H 参数设定
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| tlo\_input | `tlo_input` | 表格 | 输入pscad导出的tlo文件 |
+| tlo\_input | `tlo_input` | 表格 | 输入 pscad 导出的 tlo 文件 |
 
 #### Monitoring
 

@@ -17,7 +17,7 @@ tags:
 | 查系统约束模板、比率守恒、松弛规则与自定义 DSL 语法        | [自定义系统约束 DSL 语言参考](./40-user-global-constraints-dsl/index.md) |
 | 查看结果、读懂图表、排查异常                               | [结果页面](./30-results-tab/index.md)    |
 
-> **建议阅读顺序**：先用[快速入门](../20-quick-start/index.md)跑通一个完整算例，再回到[基本原理](./10-fundamentals/index.md)理解模型在做什么；配置具体项目时查阅[计算方案配置](./20-job-config/index.md)，需要写模板或自定义系统约束时查[自定义系统约束 DSL 语言参考](./40-user-global-constraints-dsl/index.md)；**结果出来后务必按[结果正确性判定](./10-fundamentals/index.md#9-结果正确性判定)做校验，再按[优化调试技巧](./30-results-tab/index.md#优化调试技巧)排查异常**。
+> **建议阅读顺序**：先用 [快速入门](../20-quick-start/index.md) 跑通一个完整算例，再回到 [基本原理](./10-fundamentals/index.md) 理解模型在做什么；配置具体项目时查阅 [计算方案配置](./20-job-config/index.md)，需要写模板或自定义系统约束时查 [自定义系统约束 DSL 语言参考](./40-user-global-constraints-dsl/index.md)；**结果出来后务必按 [结果正确性判定](./10-fundamentals/index.md#9-结果正确性判定) 做校验，再按 [优化调试技巧](./30-results-tab/index.md#优化调试技巧) 排查异常**。
 
 ## 最佳食用指南
 
@@ -25,7 +25,7 @@ tags:
 
 1. 先想清楚要解决什么问题，把它抽象成一个优化模型，再用 IESLab 做规划优化。平台是求解工具——问题定义错了、模型抽象错了，再强的求解器也帮不上忙。
 2. 借助 AI 助手 + 本文档，可以更快理解平台和优化模型；向 AI 提问时把算例的现象（缺电/弃电/告警文案）和设置一并给它，回答会更准。
-3. AI 不能代替你的分析和决策。每次拿到结果，请先确认结果是否合理（无系统级缺电、弃电在可接受范围、无约束松弛告警）。更多判定方法与排障手册见[基本原理 · 结果正确性判定](./10-fundamentals/index.md#9-结果正确性判定)与[结果页面 · 优化调试技巧](./30-results-tab/index.md#优化调试技巧)。
+3. AI 不能代替你的分析和决策。每次拿到结果，请先确认结果是否合理（无系统级缺电、弃电在可接受范围、无约束松弛告警）。更多判定方法与排障手册见 [基本原理 · 结果正确性判定](./10-fundamentals/index.md#9-结果正确性判定) 与 [结果页面 · 优化调试技巧](./30-results-tab/index.md#优化调试技巧)。
 
 import DocCardList from '@theme/DocCardList';
 

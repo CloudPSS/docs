@@ -19,7 +19,7 @@ tags:
 
 * [AppStudio 工作台](../40-workbench/index.md) 用于构建应用项目
 
-* [AppStudio 应用设计](../50-app-design/index.md) 帮助用户掌握 AppStudio 提供的[资源控件及场景体系](../50-app-design/index.md)、[事件](../50-app-design/20-events/index.md)、[场景嵌套](../50-app-design/30-layered-scenes/index.md)、[应用预览](../50-app-design/40-app-preview/index.md)和[应用发布](../50-app-design/50-app-release/index.md)等强大的应用设计功能，方便用户构建、预览和发布应用项目
+* [AppStudio 应用设计](../50-app-design/index.md) 帮助用户掌握 AppStudio 提供的 [资源控件及场景体系](../50-app-design/index.md)、[事件](../50-app-design/20-events/index.md)、[场景嵌套](../50-app-design/30-layered-scenes/index.md)、[应用预览](../50-app-design/40-app-preview/index.md) 和 [应用发布](../50-app-design/50-app-release/index.md) 等强大的应用设计功能，方便用户构建、预览和发布应用项目
 
 **4. 控件库**
 

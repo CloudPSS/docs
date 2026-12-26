@@ -8,14 +8,14 @@ All changes will be overwritten by regeneration.
 
 | 引脚名 | 键名 | 类型 | 维度 | 描述 |
 |:------ |:---- |:----:|:----:|:---- |
-| C1 | `0` | 电气 | `sum([CSAType>=0])` × <samp>1</samp> | 所有的1侧中心导体电气端口向量 |
-| S1 | `1` | 电气 | `sum([CSAType>=1])` × <samp>1</samp> | 所有的1侧Sheath电气端口向量 |
-| A1 | `2` | 电气 | `sum([CSAType>=2])` × <samp>1</samp> | 所有的1侧Armour层电气端口向量 |
-| O1 | `3` | 电气 | `sum([CSAType>=3])` × <samp>1</samp> | 所有的1侧Outer Conductor层电气端口向量 |
-| C2 | `4` | 电气 | `sum([CSAType>=0])` × <samp>1</samp> | 所有的2侧中心导体电气端口向量 |
-| S2 | `5` | 电气 | `sum([CSAType>=1])` × <samp>1</samp> | 所有的2侧Sheath电气端口向量 |
-| A2 | `6` | 电气 | `sum([CSAType>=2])` × <samp>1</samp> | 所有的2侧Armour层电气端口向量 |
-| O2 | `7` | 电气 | `sum([CSAType>=3])` × <samp>1</samp> | 所有的2侧Outer Conductor层电气端口向量 |
-| P | `8` | 电气 | <samp>1</samp> × <samp>1</samp> | Encompassing pipe, 环绕管引脚 |
+| C1 | `0` | 电气 | `sum([CSAType>=0])` × <samp>1</samp> | 所有的 1 侧中心导体电气端口向量 |
+| S1 | `1` | 电气 | `sum([CSAType>=1])` × <samp>1</samp> | 所有的 1 侧 Sheath 电气端口向量 |
+| A1 | `2` | 电气 | `sum([CSAType>=2])` × <samp>1</samp> | 所有的 1 侧 Armour 层电气端口向量 |
+| O1 | `3` | 电气 | `sum([CSAType>=3])` × <samp>1</samp> | 所有的 1 侧 Outer Conductor 层电气端口向量 |
+| C2 | `4` | 电气 | `sum([CSAType>=0])` × <samp>1</samp> | 所有的 2 侧中心导体电气端口向量 |
+| S2 | `5` | 电气 | `sum([CSAType>=1])` × <samp>1</samp> | 所有的 2 侧 Sheath 电气端口向量 |
+| A2 | `6` | 电气 | `sum([CSAType>=2])` × <samp>1</samp> | 所有的 2 侧 Armour 层电气端口向量 |
+| O2 | `7` | 电气 | `sum([CSAType>=3])` × <samp>1</samp> | 所有的 2 侧 Outer Conductor 层电气端口向量 |
+| P | `8` | 电气 | <samp>1</samp> × <samp>1</samp> | Encompassing pipe，环绕管引脚 |
 
 </slot>

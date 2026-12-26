@@ -213,9 +213,9 @@ import TabItem from '@theme/TabItem';
 | Rated Power | MVA	 | 变压器每侧绕组的额定容量 | 用于标幺值转换为有名值 |
 | Winding #1 Rated Voltage (L-L, RMS) | kV | 绕组 #1 额定线电压有效值 | 用于标幺值转换为有名值和计算变压器变比 |
 | Winding #2 Rated Voltage (L-L, RMS) | kV | 绕组 #2 额定线电压有效值 | 用于计算变压器变比 |
-| Winding #1 Type |  | 绕组 #1 连接类型为星形(Y)或三角形(Delta) | 用于计算潮流中的移相角度 |
-| Winding #2 Type |  | 绕组 #2 连接类型为星形(Y)或三角形(Delta) | 用于计算潮流中的移相角度 |
-| Delta Lags or Leads Y |  | Delta绕组连接方式 | 选择 Delta 连接绕组电压超前或滞后 Y 连接绕组电压 30°，仅当有绕组为三角形连接时有效，用于计算潮流中的移相角度 |
+| Winding #1 Type |  | 绕组 #1 连接类型为星形（Y）或三角形（Delta） | 用于计算潮流中的移相角度 |
+| Winding #2 Type |  | 绕组 #2 连接类型为星形（Y）或三角形（Delta） | 用于计算潮流中的移相角度 |
+| Delta Lags or Leads Y |  | Delta 绕组连接方式 | 选择 Delta 连接绕组电压超前或滞后 Y 连接绕组电压 30°，仅当有绕组为三角形连接时有效，用于计算潮流中的移相角度 |
 | Positive Sequence Leakage Reactance | p.u. | 正序漏电抗 | 用于计算潮流中的线路电抗 |
 | Positive Sequence Leakage Resistance | p.u. | 正序漏电阻 | 用于计算潮流中的线路电阻 |
 | Tap Changer |  | 选择变压器分接头位置（无 / 绕组 1 / 绕组 2）| 用于计算变压器变比 |
@@ -236,10 +236,10 @@ import TabItem from '@theme/TabItem';
 | Winding #1 Rated Voltage (L-L, RMS) | kV | 绕组 #1 额定线电压有效值 | 用于求解中心母线与绕组 #1 间的变比 |
 | Winding #2 Rated Voltage (L-L, RMS) | kV | 绕组 #2 额定线电压有效值 | 用于求解中心母线与绕组 #2 间的变比 |
 | Winding #3 Rated Voltage (L-L, RMS) | kV | 绕组 #3 额定线电压有效值 | 用于求解中心母线与绕组 #2 间的变比 |
-| Winding #1 Type |  | 选择绕组 #1 的连接类型为星形(Y)或三角形(Delta) | 用于求解中心母线与绕组 #1 间的移相角度 |
-| Winding #2 Type |  | 选择绕组 #2 的连接类型为星形(Y)或三角形(Delta) | 用于求解中心母线与绕组 #2 间的移相角度 |
-| Winding #3 Type |  | 选择绕组 #3 的连接类型为星形(Y)或三角形(Delta) | 用于求解中心母线与绕组 #3 间的移相角度 |
-| Delta Lags or Leads Y |  | 选择Delta连接绕组电压超前或滞后Y连接绕组电压30°，仅当有绕组为三角形连接时起作用 | 用于求解中心母线与绕组间的移相角度 |
+| Winding #1 Type |  | 选择绕组 #1 的连接类型为星形（Y）或三角形（Delta） | 用于求解中心母线与绕组 #1 间的移相角度 |
+| Winding #2 Type |  | 选择绕组 #2 的连接类型为星形（Y）或三角形（Delta） | 用于求解中心母线与绕组 #2 间的移相角度 |
+| Winding #3 Type |  | 选择绕组 #3 的连接类型为星形（Y）或三角形（Delta） | 用于求解中心母线与绕组 #3 间的移相角度 |
+| Delta Lags or Leads Y |  | 选择 Delta 连接绕组电压超前或滞后 Y 连接绕组电压 30°，仅当有绕组为三角形连接时起作用 | 用于求解中心母线与绕组间的移相角度 |
 | Tap Changer |  | 选择变压器分接头位置（无 / 绕组 1 / 绕组 2） | 用于计算中心母线与绕组间的变比 |
 | Initial Tap Ratio |  | 填写变压器初始的分接头档位下的标幺值变比 | 用于计算中心母线与绕组间的变比 |
 | Center Bus Voltage Magnitude | p.u. | 中心节点电压幅值 | 用于设置中心母线的初始电压，潮流回写时修改该参数 |
@@ -321,7 +321,7 @@ import TabItem from '@theme/TabItem';
 有哪些常见的潮流仿真报错信息
 
 :
-  - 缺少 PV 节点或平衡节点，如下图:
+  - 缺少 PV 节点或平衡节点，如下图：
 
       ![算例不存在 PV 或 平衡节点](./lost-slack-bus.png)
 
@@ -379,11 +379,11 @@ import TabItem from '@theme/TabItem';
         - 若每次计算都填写该参数，会导致回写时重复叠加相位偏移，使 Delta 侧电压相位错误。
   
       **方法 2 & 3：强制变压器 Y-Y 接法**  
-      方法2：算例转换时强制修改，即在 PSASP-CloudPSS 算例转换时，勾选**变压器强制 Y(G) 接**选项。
+      方法 2：算例转换时强制修改，即在 PSASP-CloudPSS 算例转换时，勾选**变压器强制 Y(G) 接**选项。
 
       ![PSASP-CloudPSS 算例转换工具设置 =x400](./psasp2cloudpss.jpg)  
 
-      方法3：手动修改元件参数，在**实现标签页**中点击**元件表**，将三相双绕组变压器和三相三绕组变压器的 `Winding#1 Type` 和 `Winding#2 Type` 均设为 0。
+      方法 3：手动修改元件参数，在**实现标签页**中点击**元件表**，将三相双绕组变压器和三相三绕组变压器的 `Winding#1 Type` 和 `Winding#2 Type` 均设为 0。
 
       ![元件表设置 =x300](./component-setting.png)
 

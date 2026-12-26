@@ -21,7 +21,7 @@ FuncStudio 支持用户将算法内核的计算结果以特定的格式发送到
 
 log 方法的定义为：`def log(self, content, level='info', html=False, key=None):`
 
-包含 4 个参数: 
+包含 4 个参数： 
 
 |参数|类型|描述|
 |:--:|:--:|--|
@@ -168,7 +168,7 @@ job.log('消息内容3','info','false','log-1'); %相同 key 参数的消息只�
 
 plot 方法的定义为：`def plot(self, traces=[], layout={}, title='', key=None, verb='replace'):`
 
-包含 5 个参数: 
+包含 5 个参数： 
 
 |参数|类型|描述|
 |:--:|:--:|--|
@@ -315,7 +315,7 @@ FuncStudio 支持绘制 `plotly` 库提供的多样化图形，例如，`Sankey`
 
 不同的图形样式，其 `traces` 列表中的字典格式也是不一样的，使用时只需要参照 `plotly` 里面给定的 `data` 格式来定义图形数据字典，并写入 `traces` 列表内即可。
 
-例如，对于`type : "scatter"`的散点图，可以在`traces`的`data`参数里面添加`mode`和`line`参数，自定义线型，具体可以查看 [plotly 中 scatter 图的帮助文档](https://plotly.com/javascript/reference/scatter/)。
+例如，对于 `type : "scatter"` 的散点图，可以在 `traces` 的 `data` 参数里面添加 `mode` 和 `line` 参数，自定义线型，具体可以查看 [plotly 中 scatter 图的帮助文档](https://plotly.com/javascript/reference/scatter/)。
 
 
 ```py showLineNumbers
@@ -365,7 +365,7 @@ if __name__ == '__main__':
 |:--:|:--:|--|
 |`title`|字符串|轴标题|
 |`type`|字符串|轴类型，可选 `linear`、`log`、`date`|
-|`range`|列表/字符串|坐标轴的显示范围,例如 `[下限,上限]`，`auto`|
+|`range`|列表/字符串|坐标轴的显示范围，例如 `[下限,上限]`，`auto`|
 
 <Tabs>
 {/* 小tab分割线---- */}
@@ -545,7 +545,7 @@ job.plot({t3},layout,'fig3','c','prepend'); % prepend：向前追加数据
 
 在用户自定义算法内核中添加调用 FuncStudio SDK 提供的 `table` 方法的代码，实现在 FuncStudio 运行结果里面输出表格类消息。
 
-table 方法的定义为: `table(self, columns=[], title='', key=None, verb='replace')`
+table 方法的定义为：`table(self, columns=[], title='', key=None, verb='replace')`
 
 |参数|类型|描述|
 |:--:|:--:|--|

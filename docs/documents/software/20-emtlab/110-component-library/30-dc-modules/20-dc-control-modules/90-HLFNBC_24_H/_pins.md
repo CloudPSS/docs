@@ -17,6 +17,6 @@ All changes will be overwritten by regeneration.
 | ALPHA | `ALPHA` | 输入 | <samp>1</samp> × <samp>1</samp> | ALPHA |
 | ALPHA2 | `ALPHA2` | 输入 | <samp>1</samp> × <samp>1</samp> | ALPHA2 |
 | Thyrister Current Vector | `ThyCurrent` | 输出 | <samp>6</samp> × <samp>1</samp> | 晶闸管电流向量 |
-| Thyrister Current Vector 2 | `ThyCurrent2` | 输出 | <samp>6</samp> × <samp>1</samp> | 晶闸管电流向量2 |
+| Thyrister Current Vector 2 | `ThyCurrent2` | 输出 | <samp>6</samp> × <samp>1</samp> | 晶闸管电流向量 2 |
 
 </slot>

@@ -8,11 +8,11 @@ All changes will be overwritten by regeneration.
 
 | 引脚名 | 键名 | 类型 | 维度 | 描述 |
 |:------ |:---- |:----:|:----:|:---- |
-| AC1 \+ | `0` | 电气 | <samp>1</samp> × <samp>1</samp> | 交流侧接线端口1的正端(A端) |
-| AC1 \- | `1` | 电气 | <samp>1</samp> × <samp>1</samp> | 交流侧接线端口1的负端(B端) |
-| AC2 \+ | `2` | 电气 | <samp>1</samp> × <samp>1</samp> | 交流侧接线端口2的正端(C端) |
-| AC2 \- | `3` | 电气 | <samp>1</samp> × <samp>1</samp> | 交流侧接线端口2的负端(D端) |
-| GS | `4` | 输入 | <samp>8</samp> × <samp>1</samp> | 开关输入信号，按照开关1~8号依次排列 |
-| KB | `5` | 输入 | <samp>1</samp> × <samp>1</samp> | 模块闭锁信号输入端，输入0则闭锁全部开关信号，输入非零则不闭锁 |
+| AC1 \+ | `0` | 电气 | <samp>1</samp> × <samp>1</samp> | 交流侧接线端口 1 的正端（A 端） |
+| AC1 \- | `1` | 电气 | <samp>1</samp> × <samp>1</samp> | 交流侧接线端口 1 的负端（B 端） |
+| AC2 \+ | `2` | 电气 | <samp>1</samp> × <samp>1</samp> | 交流侧接线端口 2 的正端（C 端） |
+| AC2 \- | `3` | 电气 | <samp>1</samp> × <samp>1</samp> | 交流侧接线端口 2 的负端（D 端） |
+| GS | `4` | 输入 | <samp>8</samp> × <samp>1</samp> | 开关输入信号，按照开关 1~8 号依次排列 |
+| KB | `5` | 输入 | <samp>1</samp> × <samp>1</samp> | 模块闭锁信号输入端，输入 0 则闭锁全部开关信号，输入非零则不闭锁 |
 
 </slot>

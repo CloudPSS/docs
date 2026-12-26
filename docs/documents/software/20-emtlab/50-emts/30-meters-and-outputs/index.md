@@ -46,18 +46,18 @@ tags:
 
 ![填写引脚标签](./measure-control-signal-1.png)
 
-- 使用控制元件的**虚拟输出引脚**获取量测信号，即在 `Monitoring` 参数组下的参数框中填写量测信号名称。以锁相振荡器为例，在锁相振荡器的 `Monitoring` 参数组下填写量测信号名称,如下图所示。
+- 使用控制元件的**虚拟输出引脚**获取量测信号，即在 `Monitoring` 参数组下的参数框中填写量测信号名称。以锁相振荡器为例，在锁相振荡器的 `Monitoring` 参数组下填写量测信号名称，如下图所示。
 
 ![使用虚拟输出引脚获取量测信号](./measure-control-signal-2.png)
 
 :::info[虚拟引脚相关说明]
-SimStudio v4.3 之前的版本，**虚拟输出引脚**的信号标签必须是以 `#` 标签开头的字符串，如 `#I_R`、`#Ps` 等。**v4.3及之后的版本移除了上述限制，虚拟引脚与一般引脚的用法一致**。
+SimStudio v4.3 之前的版本，**虚拟输出引脚**的信号标签必须是以 `#` 标签开头的字符串，如 `#I_R`、`#Ps` 等。**v4.3 及之后的版本移除了上述限制，虚拟引脚与一般引脚的用法一致**。
 
 用户使用前，请先点击 SimStudio 左侧标签栏最下方的 **设置** 按钮，点击 **关于** 选项查看当前的版本号，并参考对应版本的命名标准。
 :::
 
 #### 输出通道
-通过上述信号量测方法获取到量测信号后，需要将量测信号接入**输出通道**元件。**输出通道**元件可理解为示波器的探头，所有量测信号都需要通过探头连接到示波器。**输出通道**元件需要填写的参数有 `Channel Name` 和 `Dim. of Input Signal`。 `Channel Name` 为信号名称，是对接入**输出通道**的量测信号进行命名。 `Dim. of Input Signal` 为量测信号的信号维数，比如阶跃信号发生器的输出为 1 维信号，三相交流电压源元件 `Monitoring` 参数组中的 `3 Phase Source Votage Vector` 所对应的信号为 3 维信号。更多元件的信号维数信息可在 [EMTLab 元件库](../../110-component-library/index.md) 帮助文档查看。
+通过上述信号量测方法获取到量测信号后，需要将量测信号接入**输出通道**元件。**输出通道**元件可理解为示波器的探头，所有量测信号都需要通过探头连接到示波器。**输出通道**元件需要填写的参数有 `Channel Name` 和 `Dim. of Input Signal`。`Channel Name` 为信号名称，是对接入**输出通道**的量测信号进行命名。`Dim. of Input Signal` 为量测信号的信号维数，比如阶跃信号发生器的输出为 1 维信号，三相交流电压源元件 `Monitoring` 参数组中的 `3 Phase Source Votage Vector` 所对应的信号为 3 维信号。更多元件的信号维数信息可在 [EMTLab 元件库](../../110-component-library/index.md) 帮助文档查看。
 
 ![输出通道参数 =x400](./output-channel.png)
 
@@ -87,7 +87,7 @@ SimStudio v4.3 之前的版本，**虚拟输出引脚**的信号标签必须是�
 | :--- | :--- | 
 | 示波器分组名称 | 代表了示波器窗口的名称；在结果页面，该名称在示波器窗口的图表标题进行显示 |
 | 采样频率 [Hz] | 示波器的采样频率，采样频率越高，单位时间的采样点越多；采样频率最大不超过 1 / 仿真积分步长 |
-| 窗口类型 | 示波器窗口类型，可选择 `Compressed Time Axis Window`、 `Global Time Axis Window`、 `Moving Time Axis Window` 和 `Oscilloscope Time Axis Window` 四种类型，每种类型的具体说明可见 [示波器窗口类型](./index.md#示波器窗口类型) |
+| 窗口类型 | 示波器窗口类型，可选择 `Compressed Time Axis Window`、`Global Time Axis Window`、`Moving Time Axis Window` 和 `Oscilloscope Time Axis Window` 四种类型，每种类型的具体说明可见 [示波器窗口类型](./index.md#示波器窗口类型) |
 | 窗口宽度 [s] | 窗口类型为 `Moving Time Axis Window` 或 `Oscilloscope Time Axis Window` 时的时间坐标轴范围 |
 | 示波器输出通道 | 选择需要在示波器窗口显示的**输出通道**信号名称 |
 
@@ -98,22 +98,22 @@ EMTLab 提供了四种示波器窗口类型，用户可选择每个示波器的�
 
 1. `Compressed Time Axis Window`：默认模式，时间坐标轴最大值随仿真时间变化，最小值为仿真开始时间不变，如下图所示。
 
-![Compressed Time Axis Window模式演示](./compressed-time-axis-window.gif)
+![Compressed Time Axis Window 模式演示](./compressed-time-axis-window.gif)
 
 2. `Global Time Axis Window`：时间坐标轴最大值为仿真结束时间不变，最小值为仿真开始时间不变，如下图所示。
 
-![Global Time Axis Window模式演示](./global-time-axis-window.gif)
+![Global Time Axis Window 模式演示](./global-time-axis-window.gif)
 
 3. `Moving Time Axis Window`：时间坐标轴最大值随仿真时间变化，时间坐标轴范围为参数 `Window Width` 指示的值，如下图所示。
 
-![Moving Time Axis Window模式演示](./moving-time-axis-window.gif)
+![Moving Time Axis Window 模式演示](./moving-time-axis-window.gif)
 
 4. `Oscilloscope Time Axis Window`：与示波器显示模式相近，仿真窗口时间轴范围为 `Window Width` 指示的值，如下图所示。
 
-![Oscilloscope Time Axis Window模式演示](./oscilloscope-time-axis-window.gif)
+![Oscilloscope Time Axis Window 模式演示](./oscilloscope-time-axis-window.gif)
 
 #### 示波器子图
-EMTLab 提供了示波器子图功能，**示波器分组名称**按照 **同名分组:子图高度** 的格式进行填写（例如`wr:1`和`wr:2`），可将2个示波器分组在同一个示波器窗口（`wr`）中按照高度比为1:2显示，如下图所示：
+EMTLab 提供了示波器子图功能，**示波器分组名称**按照 **`同名分组:子图高度`** 的格式进行填写（例如 `wr:1` 和 `wr:2`），可将 2 个示波器分组在同一个示波器窗口（`wr`）中按照高度比为 1:2 显示，如下图所示：
 
 ![示波器子图](./subgraph.png)
 
@@ -146,12 +146,12 @@ EMTLab 提供了示波器子图功能，**示波器分组名称**按照 **同名
 
 如需保存示波器窗口内的信号数据，可点击**下载图表为 CSV 格式**，导出的 CSV 数据格式如下，第一列为图表的 x 轴，即仿真时间，第二列为图表的 y 轴，即该仿真时间点的信号值。
 
-![CSV格式](./csv-format.png)
+![CSV 格式](./csv-format.png)
 
 :::info[输出通道及其配置相关说明]
 
-SimStudio v4.3 之后,新增了**X-Y输出通道**，支持用户自定义X轴、Y轴数据，详情见
-[X-Y输出通道](docs/documents/software/20-emtlab/110-component-library/10-basic/40-output/10-output/20-XYChannel/index.md)。
+SimStudio v4.3 之后，新增了 **X-Y 输出通道**，支持用户自定义 X 轴、Y 轴数据，详情见
+[X-Y 输出通道](docs/documents/software/20-emtlab/110-component-library/10-basic/40-output/10-output/20-XYChannel/index.md)。
 
 :::
 
@@ -173,11 +173,11 @@ import TabItem from '@theme/TabItem';
 
 - 模板中使用了两种量测方法，分别是通过量测元件（电压表）获取量测信号，和通过元件的**虚拟输出引脚**获取量测信号。
 
-![通过电压表量测7号母线电压 =x250](./measure-1-1.png)
+![通过电压表量测 7 号母线电压 =x250](./measure-1-1.png)
 
 ![通过虚拟引脚获取同步电机量测信号 =x400](./measure-2-1.png) 
 
-- 在**实现标签页**，拖拽**输出通道**元件，将维数设置为 3 维，将**输出通道**与 1 号母线相连，测量1号母线电压信号。
+- 在**实现标签页**，拖拽**输出通道**元件，将维数设置为 3 维，将**输出通道**与 1 号母线相连，测量 1 号母线电压信号。
 
 ![直接量测电气信号 =x350](./measure-3.png)
 

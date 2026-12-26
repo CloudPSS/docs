@@ -11,7 +11,7 @@ All changes will be overwritten by regeneration.
 | Stator Port | `0` | 电气 | <samp>3</samp> × <samp>1</samp> | 定子端引脚（单线图） |
 | Neutral Point | `1` | 电气 | <samp>1</samp> × <samp>1</samp> | 中性点引脚 |
 | Input Speed \[p\.u\.\] | `2` | 输入 | <samp>1</samp> × <samp>1</samp> | 转速信号输入引脚，转速控制模式 |
-| Control Switch Signal | `3` | 输入 | <samp>1</samp> × <samp>1</samp> | 切换控制模式，0为转速控制，1为转矩控制 |
+| Control Switch Signal | `3` | 输入 | <samp>1</samp> × <samp>1</samp> | 切换控制模式，0 为转速控制，1 为转矩控制 |
 | Input Torque \[p\.u\.\] | `4` | 输入 | <samp>1</samp> × <samp>1</samp> | 转矩信号输入引脚，转矩控制模式 |
 
 </slot>

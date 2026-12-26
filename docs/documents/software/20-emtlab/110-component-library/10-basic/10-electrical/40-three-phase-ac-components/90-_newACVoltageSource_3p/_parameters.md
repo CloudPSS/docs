@@ -16,7 +16,7 @@ Configuration
 | Is Star Point Grounded? | `Grnd` | 选择 | 电压源中性点是否接地？<br/>选择“Yes”或“No”以使电压源负端接地或不接地 |
 | Rated Voltage \(L\-L, RMS\) | `Vm` | 实数 [kV] | 线电压有效值<br/>电压源额定线电压有效值 |
 | Function Type | `Func` | 选择 | 函数类型<br/>选择电压源为正弦表达式或余弦表达式 |
-| Initial Phase | `Ph` | 实数 [Deg] | 初始相位<br/>电压源在t=0时的相位 |
+| Initial Phase | `Ph` | 实数 [Deg] | 初始相位<br/>电压源在 t=0 时的相位 |
 | Frequency | `f` | 实数 [Hz] | 频率<br/>电压源额定频率 |
 | Resistance | `R` | 实数 [Ω] | 内阻<br/>电压源额定内阻 |
 | Start\-up Type | `Init` | 选择 | 启动方式<br/>选择电压源启动发式为“Linear Ramp”或“Real Pole Ramp” |
@@ -56,12 +56,12 @@ Monitoring
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| 3 Phase Source Voltage Vector \[kV\] | `V` | 虚拟引脚（输出） | 电压源端电压<br/>此处输入电压源电压量测信号的标签（3×1维），如 Vabc |
-| 3 Phase Source Current Vector \[kA\] | `I` | 虚拟引脚（输出） | 电压源输出电流<br/>此处输入电压源输出电流量测信号的标签（3×1维），如 Iabc |
-| RMS Source Voltage \[kV\] | `Vrms` | 虚拟引脚（输出） | 电压源电压均方根值<br/>此处输入电压源电压均方根值量测信号的标签（1×1维），如 Vrms |
-| RMS Source Current \[kA\] | `Irms` | 虚拟引脚（输出） | 电压源电流均方根值<br/>此处输入电压源电流均方根值量测信号的标签（1×1维），如 Irms |
-| Active Power \[MW\] | `P` | 虚拟引脚（输出） | 有功功率<br/>此处输入电压源有功功率量测信号的标签（1×1维），如 P |
-| Reactive Power \[MVar\] | `Q` | 虚拟引脚（输出） | 无功功率<br/>此处输入电压源无功功率量测信号的标签（1×1维），如 Q |
+| 3 Phase Source Voltage Vector \[kV\] | `V` | 虚拟引脚（输出） | 电压源端电压<br/>此处输入电压源电压量测信号的标签（3×1 维），如 Vabc |
+| 3 Phase Source Current Vector \[kA\] | `I` | 虚拟引脚（输出） | 电压源输出电流<br/>此处输入电压源输出电流量测信号的标签（3×1 维），如 Iabc |
+| RMS Source Voltage \[kV\] | `Vrms` | 虚拟引脚（输出） | 电压源电压均方根值<br/>此处输入电压源电压均方根值量测信号的标签（1×1 维），如 Vrms |
+| RMS Source Current \[kA\] | `Irms` | 虚拟引脚（输出） | 电压源电流均方根值<br/>此处输入电压源电流均方根值量测信号的标签（1×1 维），如 Irms |
+| Active Power \[MW\] | `P` | 虚拟引脚（输出） | 有功功率<br/>此处输入电压源有功功率量测信号的标签（1×1 维），如 P |
+| Reactive Power \[MVar\] | `Q` | 虚拟引脚（输出） | 无功功率<br/>此处输入电压源无功功率量测信号的标签（1×1 维），如 Q |
 
 
 </slot>

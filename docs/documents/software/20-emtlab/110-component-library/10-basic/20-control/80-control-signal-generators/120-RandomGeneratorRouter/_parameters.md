@@ -13,8 +13,8 @@ Configuration
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
 | Generating Frequency | `Freq` | 实数 [Hz] | 随机数生成频率 |
-| Random Function Type | `type` | 选择 | 随机数函数种类<br/> 选择随机数函数种类为 `Uniform Int Distribution`、 `Uniform Real Distribution` 、`Weibull Distribution`、`Normal Distribution` 或 `Binomial Distribution` |
-| Enable Random Seed? | `Seed` | 选择 | 是否启用随机种子? |
+| Random Function Type | `type` | 选择 | 随机数函数种类<br/> 选择随机数函数种类为 `Uniform Int Distribution`、`Uniform Real Distribution`、`Weibull Distribution`、`Normal Distribution` 或 `Binomial Distribution` |
+| Enable Random Seed? | `Seed` | 选择 | 是否启用随机种子？ |
 
 #### Function Parameters
 
@@ -22,8 +22,8 @@ Function Parameters
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| Lower Bound of Range | `a_0` | 实数 | 随机数的下限，仅当函数种类为 `Uniform Int Distribution`、`Uniform Real Distribution` 或 `Weibull Distribution`时有效 |
-| Upper Bound of Range | `b_0` | 实数 | 随机数的上限，仅当函数种类为 `Uniform Int Distribution`、`Uniform Real Distribution` 或 `Weibull Distribution`时有效 |
+| Lower Bound of Range | `a_0` | 实数 | 随机数的下限，仅当函数种类为 `Uniform Int Distribution`、`Uniform Real Distribution` 或 `Weibull Distribution` 时有效 |
+| Upper Bound of Range | `b_0` | 实数 | 随机数的上限，仅当函数种类为 `Uniform Int Distribution`、`Uniform Real Distribution` 或 `Weibull Distribution` 时有效 |
 | Mean / Expected value | `mean` | 实数 | 平均值/期望值，仅当仅当函数种类为 `Normal Distribution` 时有效 |
 | Standard Deviation | `stddev` | 实数 | 标准差，仅当仅当函数种类为 `Normal Distribution` 时有效 |
 | Times of Bernoulli Experiment | `t` | 实数 | 伯努利试验次数，仅当函数种类为 `Binomial Distribution` 时有效 |

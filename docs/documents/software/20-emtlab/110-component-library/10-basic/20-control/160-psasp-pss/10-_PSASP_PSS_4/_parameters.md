@@ -6,9 +6,9 @@ All changes will be overwritten by regeneration.
 
 <slot class="model-parameters">
 
-#### PSS模型（SI）
+#### PSS 模型（SI）
 
-PSS模型（SI）
+PSS 模型（SI）
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
@@ -27,9 +27,9 @@ PSS模型（SI）
 | T12 | `T12` | 实数 [s] | T12 |
 | 输入量选择 | `INP` | 选择 | 输入量选择 |
 
-#### PSS模型（SI\+）
+#### PSS 模型（SI\+）
 
-PSS模型（SI+）
+PSS 模型（SI+）
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
@@ -42,7 +42,7 @@ PSS模型（SI+）
 | T4 | `T4` | 实数 [s] | T4 |
 | Vsmax | `Vsmax` | 实数 [p\.u\.] | Vsmax |
 | Vsmin | `Vsmin` | 实数 [p\.u\.] | Vsmin |
-| KMVA | `KMVA` | 实数 [MVA] | SI卡中Kr的基准容量（MVA） |
+| KMVA | `KMVA` | 实数 [MVA] | SI 卡中 Kr 的基准容量（MVA） |
 
 
 </slot>

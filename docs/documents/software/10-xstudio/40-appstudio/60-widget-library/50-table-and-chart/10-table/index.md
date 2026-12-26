@@ -24,15 +24,15 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 整体
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
-| 尺寸 | `size` |  | 选择尺寸 | 选择 | 选择表格整体尺寸，尺寸类型包括： Small、Medium、Large、Extra Large，默认为 Medium |
-| 快捷样式 | `quickStyle` |  | 选择快捷样式 | 选择 | 选择表格快捷样式，快捷样式类型包括： 默认、纯蓝、深色、黑橙、黑灰、白灰 |
+| 尺寸 | `size` |  | 选择尺寸 | 选择 | 选择表格整体尺寸，尺寸类型包括：Small、Medium、Large、Extra Large，默认为 Medium |
+| 快捷样式 | `quickStyle` |  | 选择快捷样式 | 选择 | 选择表格快捷样式，快捷样式类型包括：默认、纯蓝、深色、黑橙、黑灰、白灰 |
 
 ### 表头样式
 
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 表头高度 | `style/--cwe-custom-table-head-height` | px | 表头高度 | 常量 | 输入表头高度，默认 20 px |
 | 背景颜色 | `style/--cwe-custom-table-thead-background-color` |  | 选择背景颜色 | 颜色选择器 | 点击背景颜色，弹出颜色选择器自定义颜色 |
@@ -47,7 +47,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 表格体样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 背景颜色 | `style/--cwe-custom-table-tbody-background-color` |  | 选择背景颜色 | 颜色选择器 | 点击背景颜色，弹出颜色选择器自定义颜色  |
 | 文字字体 | `style/--cwe-custom-table-cell-font-family` |  | 选择文字字体 | 选择 | 文字字体样式，字体类型包括：默认、宋体、黑体、楷体、微软雅黑、Georgia、Palatino Linotype、Times New Roman、Arial、Arial Black、Verdana、Courier New、Trebuchet MS |
@@ -64,14 +64,14 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 内容
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 列定义 | `head` |  | 列定义 | 表格 | 点击 `编辑数据`，弹出控件列定义内容表格 |
 | 值 | `value` |  | 值 | 表格 | 点击 `编辑数据`，弹出控件值内容表格 |
 
 ### 事件
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 切换 | `@change` |  | 当输入结束时触发 | 函数 | 采用更新方式触发函数，当输入结束时触发 |
 
@@ -79,7 +79,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 上方从左到右，依次是撤销（`Ctrl` `Z`），重做（`Ctrl` `Y`），在上方插入行（`Ctrl` `I`），在下方插入行（`Ctrl` `Alt` `I`），删除行（`Ctrl` `D`），导入 CSV，导出 CSV
 
-下方显示的是表格控件列定义:
+下方显示的是表格控件列定义：
 - 列名称
 - 列宽度
 - 是否可编辑：是或否；默认为否
@@ -91,7 +91,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 上方从左到右，依次是撤销（`Ctrl` `Z`），重做（`Ctrl` `Y`），在上方插入行（`Ctrl` `I`），在下方插入行（`Ctrl` `Alt` `I`），删除行（`Ctrl` `D`），导入 CSV，导出 CSV
 
-下方显示的是表格控件值:
+下方显示的是表格控件值：
 
 ![表格值](table-values.png "表格值")
 

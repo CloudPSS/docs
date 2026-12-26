@@ -16,7 +16,7 @@ Configuration
 | Rated Armature Voltage | `UaB` | 实数 [kV] | 额定电枢电压<br/>直流电机额定电枢电压 |
 | Rated Armature Current | `IaB` | 实数 [kA] | 额定电枢电流<br/>直流电机额定电枢电流 |
 | Rated Field Current | `IfB` | 实数 [kA] | 额定励磁电流<br/>直流电机额定励磁电流 |
-| Speed at which Magetizing data is specified | `wrm` | 实数 [p\.u\.] | 确定电磁感应关系曲线时的转速<br/>在确定电磁感应关系曲线时采用的转速，一般填写默认值1即可 |
+| Speed at which Magetizing data is specified | `wrm` | 实数 [p\.u\.] | 确定电磁感应关系曲线时的转速<br/>在确定电磁感应关系曲线时采用的转速，一般填写默认值 1 即可 |
 | Magnetizing Data | `MagnetizingDataType` | 选择 | 电磁感应曲线形式<br/>目前只可选择指数曲线形式。 |
 | Armature Reaction | `ArmatureReactionType` | 选择 | 电枢响应类型选择<br/>目前只可选择忽略电枢响应。 |
 
@@ -46,8 +46,8 @@ Rotor Equation
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| Control Type | `Control` | 选择 | 选择控制类型<br/>选择Speed Control（转速控制）或Torque Control（转矩控制）模式 |
-| Inertia Constant | `Tj` | 实数 [s] | 发电机转子惯性时间常数<br/>此处应填写惯性时间常数 $T_J=2H$，其中$H$为惯性常数（北美和欧洲参数形式） |
+| Control Type | `Control` | 选择 | 选择控制类型<br/>选择 Speed Control（转速控制）或 Torque Control（转矩控制）模式 |
+| Inertia Constant | `Tj` | 实数 [s] | 发电机转子惯性时间常数<br/>此处应填写惯性时间常数 $T_J=2H$，其中 $H$ 为惯性常数（北美和欧洲参数形式） |
 | Damping Constant | `Dm` | 实数 [s] | 机械阻尼时间常数 |
 
 #### Monitoring

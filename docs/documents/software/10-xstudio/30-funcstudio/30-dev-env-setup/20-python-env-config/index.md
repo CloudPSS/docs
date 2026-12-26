@@ -106,7 +106,7 @@ cd C:\py37env1
 
 3.创建虚拟环境
    
-在命令窗口中输入并执行如下命令:
+在命令窗口中输入并执行如下命令：
    
 ```py showLineNumbers
 virtualenv -p D:\python3.7\python.exe cloudpss
@@ -129,7 +129,7 @@ virtualenv -p D:\python3.7\python.exe cloudpss
 
 5.安装 CloudPSS SDK
    
-在命令窗口中执行如下命令:
+在命令窗口中执行如下命令：
 
 ```py showLineNumbers
 pip install cloudpss

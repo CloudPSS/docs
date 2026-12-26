@@ -397,7 +397,7 @@ dslab.dataManageModel.GetItemExtra(kind, uuid)
 - `kind`: [String][String] 数据的种类标识，包含：光伏、光伏曲线、风机、风机曲线、燃气、燃气曲线、水电、水电曲线、火电、火电曲线、生物质发电、生物质发电曲线、垃圾电厂、垃圾电厂曲线、传输线、变压器、开关、负荷分类、负荷用户、储能设备、储能运行策略、上网电价、输配电价、常数电价、阶梯电价、分时电价、分时阶梯电价
 - `data`:  [Dict][Dict] 添加的数据内容，其数据结构应满足对应数据项的结构要求
 - `extra`: [List][List] 添加的基准出力曲线、负荷曲线、策略曲线数据
-- Returns: 返回新添加数据项的 ID，如果数据结构不满足要求，抛出异常
+- Returns：返回新添加数据项的 ID，如果数据结构不满足要求，抛出异常
 
 向 kind 类型的数据库中添加内容为 data 的数据项。
 
@@ -441,7 +441,7 @@ dslab.dataManageModel.DeleteDataItem(id, kind)
 
 - 实例方法
 - `kind`: [String][String] 数据的种类标识，包含：光伏、光伏曲线、风机、风机曲线、燃气、燃气曲线、水电、水电曲线、火电、火电曲线、生物质发电、生物质发电曲线、垃圾电厂、垃圾电厂曲线、传输线、变压器、开关、负荷分类、负荷用户、储能设备、储能运行策略、上网电价、输配电价、常数电价、阶梯电价、分时电价、分时阶梯电价
-- `data`: [Dict][Dict] 添加的数据内容，其数据结构应满足对应数据项的结构要求，例如: `{'id': '', 'data': {}, 'extra': []}`
+- `data`: [Dict][Dict] 添加的数据内容，其数据结构应满足对应数据项的结构要求，例如：`{'id': '', 'data': {}, 'extra': []}`
 - Returns: [List][List] 返回该种类下所有数据项的列表
 
 更新 kind 对应的负荷曲线等数据
@@ -464,7 +464,7 @@ project.dataManageModel.UpdateItemExtra(kind, data)
 - 实例方法
 - `locationId`: [String][String] 定位点 id
 - `date`: [String][String] 时间，格式为'YYYY-MM-DD'
-- Returns: [List][List] 返回当前项目位置对应时间范围内的气象数据序列，每个元素用字典进行表示，字典的key即区分不同的气象数据项（如风速、太阳辐照等）以及标识当前时间点
+- Returns: [List][List] 返回当前项目位置对应时间范围内的气象数据序列，每个元素用字典进行表示，字典的 key 即区分不同的气象数据项（如风速、太阳辐照等）以及标识当前时间点
 
 获取日期在 date 的气象数据
 
@@ -477,7 +477,7 @@ dslab.dataManageModel.GetAtmosData(locationId, date)
 ### `dataManageModel.LocationGet()`
 
 - 实例方法
-- Returns: [List][List] 返回气象定位点数据，包含id，经度坐标，纬度坐标，定位点名称
+- Returns: [List][List] 返回气象定位点数据，包含 id，经度坐标，纬度坐标，定位点名称
 
 获取气象定位点数据。
 
@@ -505,7 +505,7 @@ dslab.dataManageModel.LocationCreate(name=None, longitude=None, latitude=None)
 ### `dataManageModel.LocationUpdate(id, name=None, longitude=None, latitude=None)`
 
 - 实例方法
-- `id`: [String][String] 定位点id
+- `id`: [String][String] 定位点 id
 - `name`: [String][String] 定位点名称，可选
 - `longitude`: [Float][Float] 可选，表示经度，范围为气象数据源的经度范围
 - `latitude`: [Float][Float] 可选，表示纬度，范围为气象数据源的纬度范围
@@ -521,7 +521,7 @@ dslab.dataManageModel.LocationUpdate(id, name=None, longitude=None, latitude=Non
 ### `dataManageModel.LocationDelete(id)`
 
 - 实例方法
-- `id`: [String][String] 定位点id
+- `id`: [String][String] 定位点 id
 
 删除气象定位点。
 

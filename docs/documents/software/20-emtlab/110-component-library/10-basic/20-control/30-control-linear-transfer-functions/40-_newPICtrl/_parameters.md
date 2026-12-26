@@ -12,9 +12,9 @@ Configuration
 
 | 参数名 | 键名 | 类型 [单位] | 描述 |
 |:------ |:---- |:-----------:|:---- |
-| Name | `Name` | 文本 | 元件名称<br/>此处输入PI控制器的名称（可缺省） |
-| Proportional Gain | `Gain` | 实数 | 比例增益<br/>PI控制器的比例系数 |
-| Integral Time Constant | `Tc` | 实数 [s] | 积分时间常数<br/>PI控制器的积分时间常数 |
+| Name | `Name` | 文本 | 元件名称<br/>此处输入 PI 控制器的名称（可缺省） |
+| Proportional Gain | `Gain` | 实数 | 比例增益<br/>PI 控制器的比例系数 |
+| Integral Time Constant | `Tc` | 实数 [s] | 积分时间常数<br/>PI 控制器的积分时间常数 |
 | Limit Output? | `Lim` | 选择 | 是否限制输出<br/>选择是否限制该环节的输出，可配置为 `Fixed Limits` 或 `Dynamic Limits` |
 | Initial Output of Integrator | `Init` | 实数 | 积分器初始输出值 |
 | Resettable? | `Reset` | 选择 | 积分其是否可重置？ |

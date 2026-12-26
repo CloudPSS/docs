@@ -98,13 +98,13 @@ EMTLab 的电磁暂态仿真中电气系统的启动主要包含两种方式：*
 使用斜坡启动前，需要对**同步发电机**和**三相交流电压源**进行参数设置。
 
 #### 同步发电机
-对于同步发动机的参数设置，建议选择 `Source to Machine` 或 `Ramping Equivalent Voltage`的启动方式。以下是对这两种启动方式的说明：
+对于同步发动机的参数设置，建议选择 `Source to Machine` 或 `Ramping Equivalent Voltage` 的启动方式。以下是对这两种启动方式的说明：
 
 - 在 `Source to Machine` 启动过程中，电机为理想电压源。启动至稳态后，通过指定 `Source to Machine Signal` 将电压源切换至电机。
 - 在 `Ramping Equivalent Voltage` 启动过程中，电机为恒定的导纳矩阵和恒定频率与幅值的交流注入电流源构成，其本质是带有内阻的三相电压源。在 `Source to Machine Signal` 之前，该电压源使用的导纳矩阵为 EMTP 下电机模型的等效导纳矩阵，电流源为对应的补偿值。启动至稳态后，通过指定 `Source to Machine Signal` 将电压源切换至电机。
 
 #### 三相交流电压源
-三相交流电压源的 `Configuration` 参数组中，`Function Type` 需设置为 `Cosine`。启动时间根据交流系统的频率来确定，通常为 3 个工频周波，比如 50Hz 系统选择 0.06s，60Hz 系统选择0.05s。
+三相交流电压源的 `Configuration` 参数组中，`Function Type` 需设置为 `Cosine`。启动时间根据交流系统的频率来确定，通常为 3 个工频周波，比如 50Hz 系统选择 0.06s，60Hz 系统选择 0.05s。
 
 </TabItem>
 
@@ -125,15 +125,15 @@ EMTLab 的电磁暂态仿真中电气系统的启动主要包含两种方式：*
 
 ![同步发电机初始化设置 =x350](./setting1.png)
 
-需要说明的是，同步发电机的**相电压**基值(L-G, RMS)与所连母线的**线电压**基值(L-L, RMS)匹配正确，否则填入的节点电压幅值（p.u.）应换算到同步电机的基值电压下。
+需要说明的是，同步发电机的**相电压**基值（L-G, RMS）与所连母线的**线电压**基值（L-L, RMS）匹配正确，否则填入的节点电压幅值（p.u.）应换算到同步电机的基值电压下。
 
 #### 三相交流电压源
-三相交流电压源的 `Configuration` 参数组中，`Function Type` 需设置为 `Cosine`；`Initial Phase [Deg]`、和`Rated Voltage (L-L, RMS) [kV]`在**潮流数据回写**后自动填入；启动方式 `Start-up Type` 选择`Linear Ramp`，`Voltage Ramp Up Time [s]` 设置为 0。
+三相交流电压源的 `Configuration` 参数组中，`Function Type` 需设置为 `Cosine`；`Initial Phase [Deg]`、和 `Rated Voltage (L-L, RMS) [kV]` 在**潮流数据回写**后自动填入；启动方式 `Start-up Type` 选择 `Linear Ramp`，`Voltage Ramp Up Time [s]` 设置为 0。
 
 ![三相交流电压源启动参数设置](./setting2.png)
 
 #### 母线
-母线的 `Configuration` 参数组中，交流系统额定频率填入`Rated Frequency [Hz]`；`Ramping Time (s)` 一项可留空；`Voltage Magnitude [p.u.]` 和 `Voltage Angle [Deg]`在**潮流数据回写**后自动填入；潮流计算所用的线电压基值填入`Bus Voltage (L-L, RMS) [kV]`。
+母线的 `Configuration` 参数组中，交流系统额定频率填入 `Rated Frequency [Hz]`；`Ramping Time (s)` 一项可留空；`Voltage Magnitude [p.u.]` 和 `Voltage Angle [Deg]` 在**潮流数据回写**后自动填入；潮流计算所用的线电压基值填入 `Bus Voltage (L-L, RMS) [kV]`。
 
 ![母线启动参数设置](./setting3.png)
 
@@ -187,7 +187,7 @@ EMTLab 的电磁暂态仿真中电气系统的启动主要包含两种方式：*
                 ![有功出力大于额定容量](./invalid-parameter-4.png)
 
     **其他易错点**
-      1. 三相交流电压源相角基准：如果算例中有含有**三相交流电压源**，在潮流回写数据后，需要将三相交流电压源的 `Configuration` 参数组中的`Function Type` 设置为 `Cosine`，否则会因为相角问题导致电磁暂态仿真与潮流计算的结果不一致。还需注意的是，**三相交流电压源**的启动时间 `Tramp` 通常设置为 3 个工频周波，比如 50Hz 系统设置为 0.06s，60Hz 系统设置为 0.05s。
+      1. 三相交流电压源相角基准：如果算例中有含有**三相交流电压源**，在潮流回写数据后，需要将三相交流电压源的 `Configuration` 参数组中的 `Function Type` 设置为 `Cosine`，否则会因为相角问题导致电磁暂态仿真与潮流计算的结果不一致。还需注意的是，**三相交流电压源**的启动时间 `Tramp` 通常设置为 3 个工频周波，比如 50Hz 系统设置为 0.06s，60Hz 系统设置为 0.05s。
 
         ![三相交流电压源参数设置](./set-voltage-source-parameter.png)
 

@@ -31,13 +31,13 @@ tags:
 
     | 参数     | 含义 |  注意事项 |
     | ---------------- | :-----------: |  :-----------: |
-    | `definition` |   元件的RID    |     每一类元件的 RID 是唯一且固定的，可在 SimStudio 工作台的**元件信息**中获取     | 
+    | `definition` |   元件的 RID    |     每一类元件的 RID 是唯一且固定的，可在 SimStudio 工作台的**元件信息**中获取     | 
     | `label`                |  元件的标签  |  可置空，不可缺省    |
     | `args`                |       元件的参数       |   可在 SimStudio 工作台的**元件参数卡**中获取，只需要列写需要修改值的参数，其他参数为默认值    |
     | `pins`         |      元件的引脚       |  可以通过输入相同的引脚名来指定元件之间的连接关系    |
-    | `canvas`         |      元件所在的图纸  ID       |  可缺省，默认为 `'canvas_0'`  |
+    | `canvas`         |      元件所在的图纸 ID       |  可缺省，默认为 `'canvas_0'`  |
     | `position`         |      元件的位置坐标       |  可缺省，默认为 `{'x': 0, 'y': 0}`  |
-    | `size`         |      元件的大小       |  可缺省，但默认为`{'width': 1, 'height': 1}`，可在 SimStudio 工作台的**元件格式卡**中获取元件的默认大小数据进行配置  |
+    | `size`         |      元件的大小       |  可缺省，但默认为 `{'width': 1, 'height': 1}`，可在 SimStudio 工作台的**元件格式卡**中获取元件的默认大小数据进行配置  |
 
 ## 案例介绍
 
@@ -46,7 +46,7 @@ tags:
 ### 代码解析
 
 
-使用`Model.fetch`方法获取一个空白普通电力系统模型项目实例（需要提前在 SimStudio 中提前构建空白的普通电力系统模型项目）
+使用 `Model.fetch` 方法获取一个空白普通电力系统模型项目实例（需要提前在 SimStudio 中提前构建空白的普通电力系统模型项目）
 
 ```python title="获取一个空白普通电力系统模型项目实例" showLineNumbers
 
@@ -60,7 +60,7 @@ if __name__ == '__main__':
     model =  cloudpss.Model.fetch('model/Maxwell/BLank_Commom')
 ```
 
-调用 `model.addComponent(definition, label, args, pins, canvas=None, position=None, size=None)` 方法给项目实例添加元件。以构建一个简单的[RLC电路的电磁暂态仿真模型](../../../../20-emtlab/30-quick-start/20-start-from-scratch/index.md)为例，添加单相交流电压源、电阻、电感、电容、接地点等电气元件。
+调用 `model.addComponent(definition, label, args, pins, canvas=None, position=None, size=None)` 方法给项目实例添加元件。以构建一个简单的 [RLC 电路的电磁暂态仿真模型](../../../../20-emtlab/30-quick-start/20-start-from-scratch/index.md) 为例，添加单相交流电压源、电阻、电感、电容、接地点等电气元件。
 
 ```python title="添加电气元件代码" showLineNumbers
 
@@ -189,7 +189,7 @@ if __name__ == '__main__':
     )
 ```
 
-添加完元件后，在电磁暂态计算方案中配置输出通道，并保存项目实例，此时 SimStudio 工作台中该项目会同步更新。具体的，通过`model.jobs[0]['args']['output_channels']`来获取电磁暂态计算方案的输出通道，是一个含多个示波器分组的列表，每个示波器分组包含如下 5 个参数：
+添加完元件后，在电磁暂态计算方案中配置输出通道，并保存项目实例，此时 SimStudio 工作台中该项目会同步更新。具体的，通过 `model.jobs[0]['args']['output_channels']` 来获取电磁暂态计算方案的输出通道，是一个含多个示波器分组的列表，每个示波器分组包含如下 5 个参数：
 
 | 参数键名     | 含义 |  注意事项 |
 | ---------------- | :-----------: |  :-----------: |
@@ -267,7 +267,7 @@ if __name__ == '__main__':
 
 自动构建的模型不能进行电磁暂态仿真如何解决？
 
-:   可以在 SimStuido  工作台打开该项目，检查状态栏是否有错误提示，根据错误提示修改脚本，确保构建的模型没有拓扑错误。
+:   可以在 SimStuido 工作台打开该项目，检查状态栏是否有错误提示，根据错误提示修改脚本，确保构建的模型没有拓扑错误。
 
 ## 完整代码
 

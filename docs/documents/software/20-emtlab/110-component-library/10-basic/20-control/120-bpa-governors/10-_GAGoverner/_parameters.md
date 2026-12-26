@@ -19,13 +19,13 @@ All changes will be overwritten by regeneration.
 | Pmax | `Pmax` | 实数 [p\.u\.] | 最大原动机输出功率（油动机最大行程或调门最大开度） |
 | Pmin | `Pmin` | 实数 [p\.u\.] | 最小原动机输出功率（油动机最小行程或调门最小开度） |
 | T1 | `T1` | 实数 [s] | 油动机行程反馈环节（LVDT）时间（秒） |
-| Kp | `Kp` | 实数 [p\.u\.] | PID模块比例放大环节倍数 |
-| Kd \(Td\) | `Kd` | 实数 [p\.u\.] | PID模块微分环节倍数 |
-| Ki | `Ki` | 实数 [p\.u\.] | PID模块积分环节倍数 |
-| INTG\_MAX | `INTG_MAX` | 实数 [p\.u\.] | PID模块积分环节限幅最大值 |
-| INTG\_MIN | `INTG_MIN` | 实数 [p\.u\.] | PID模块积分环节限幅最小值 |
-| PID\_MAX | `PID_MAX` | 实数 [p\.u\.] | PID模块输出的限幅最大值 |
-| PID\_MIN | `PID_MIN` | 实数 [p\.u\.] | PID模块输出的限幅最小值 |
+| Kp | `Kp` | 实数 [p\.u\.] | PID 模块比例放大环节倍数 |
+| Kd \(Td\) | `Kd` | 实数 [p\.u\.] | PID 模块微分环节倍数 |
+| Ki | `Ki` | 实数 [p\.u\.] | PID 模块积分环节倍数 |
+| INTG\_MAX | `INTG_MAX` | 实数 [p\.u\.] | PID 模块积分环节限幅最大值 |
+| INTG\_MIN | `INTG_MIN` | 实数 [p\.u\.] | PID 模块积分环节限幅最小值 |
+| PID\_MAX | `PID_MAX` | 实数 [p\.u\.] | PID 模块输出的限幅最大值 |
+| PID\_MIN | `PID_MIN` | 实数 [p\.u\.] | PID 模块输出的限幅最小值 |
 
 #### 电液伺服系统模型（GA\+）
 

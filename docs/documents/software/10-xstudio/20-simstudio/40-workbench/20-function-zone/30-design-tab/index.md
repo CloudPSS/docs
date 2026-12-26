@@ -32,8 +32,8 @@ SimStudio 默认提供基于拓扑图的可视化建模方案。用户采用类�
 
 :::warning[功能可能受限]
 **代码实现**仅在 EMTLab 电磁暂态仿真功能下可用。功能帮助参见：
-+ EMTLab - 电磁暂态仿真 - [自定义Octave元件](../../../../../20-emtlab/50-emts/50-user-defined/10-octave-control/index.md)
-+ EMTLab - 电磁暂态仿真 - [自定义Python元件](../../../../../20-emtlab/50-emts/50-user-defined/20-python-control/index.md) 
++ EMTLab - 电磁暂态仿真 - [自定义 Octave 元件](../../../../../20-emtlab/50-emts/50-user-defined/10-octave-control/index.md)
++ EMTLab - 电磁暂态仿真 - [自定义 Python 元件](../../../../../20-emtlab/50-emts/50-user-defined/20-python-control/index.md) 
 :::
 
 ![代码实现界面](./1-1.png)
@@ -44,9 +44,9 @@ SimStudio 默认提供基于拓扑图的可视化建模方案。用户采用类�
 在 EMTLab SimStudio 工作台中，**模型类型**选择为**元件**时，SimStudio 提供提供外部导入实现方式。用户可直接上传在外部平台已经编译好的二进制模型。
 
 :::warning[功能可能受限]
-**外部导入实现**仅在EMTLab电磁暂态仿真功能下可用。功能帮助参见：
-+ EMTLab - 电磁暂态仿真 - [自定义S-function元件](../../../../../20-emtlab/50-emts/50-user-defined/30-s-function-control/index.md)
-+ EMTLab - 电磁暂态仿真 - 自定义C/C++元件（CloudPSS 原生实现）（暂未开放）
+**外部导入实现**仅在 EMTLab 电磁暂态仿真功能下可用。功能帮助参见：
++ EMTLab - 电磁暂态仿真 - [自定义 S-function 元件](../../../../../20-emtlab/50-emts/50-user-defined/30-s-function-control/index.md)
++ EMTLab - 电磁暂态仿真 - 自定义 C/C++元件（CloudPSS 原生实现）（暂未开放）
 :::
 
 ![外部导入实现界面](./1-2.png)
@@ -74,7 +74,7 @@ SimStudio 默认提供基于拓扑图的可视化建模方案。用户采用类�
 
 EMTLab SimStudio 工作台中的**多实现选择栏**主要包括**拓扑**、**电磁暂态**和**潮流**三类。
 + **拓扑**：支持拓扑实现；
-+ **电磁暂态**：支持内置实现、2种代码实现（自定义Python元件、自定义Octave元件）和2种外部导入实现（自定义S-function元件、CloudPSS原生实现）；
++ **电磁暂态**：支持内置实现、2 种代码实现（自定义 Python 元件、自定义 Octave 元件）和 2 种外部导入实现（自定义 S-function 元件、CloudPSS 原生实现）；
 + **潮流**：支持潮流实现。
 
 上述三类实现可同时存在，但**每类实现仅能存在一个**。
@@ -140,7 +140,7 @@ EMTLab SimStudio 工作台中的**多实现选择栏**主要包括**拓扑**、*
 根据选中元素的不同，属性栏显示不同可配置选项。
 + 选中**某一元件**，属性栏显示当前元件的基本信息和可配置选项，包括：
   + **元件标签**（`Label`）：位于属性栏最上方。可以自由更改，不同元件的标签名可以重复。
-  + **元件名称**和**元件资源ID**（`RID`）：点击右侧的复制按钮，可复制当前元件的`RID`。
+  + **元件名称**和**元件资源 ID**（`RID`）：点击右侧的复制按钮，可复制当前元件的 `RID`。
   + **元件帮助**按钮：点击可跳转该元件的帮助页，仅对 CloudPSS 官方提供元件有效。
   + **参数卡**：用于配置与模型有效性、参数、连接关系有关的选项。参数卡的详细说明参见 [参数卡](./30-param-panel/index.md) 帮助页。
   + **格式卡**：用于配置与图形显示有关的选项。元件格式配置的详细说明参见 [格式卡](./40-style-panel/index.md) 帮助页。

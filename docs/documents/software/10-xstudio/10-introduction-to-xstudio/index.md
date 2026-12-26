@@ -6,7 +6,7 @@ tags:
 - introduce
 ---
 
-欢迎使用**CloudPSS XStudio 平台**。
+欢迎使用 **CloudPSS XStudio 平台**。
 
 ## XStudio 介绍
 

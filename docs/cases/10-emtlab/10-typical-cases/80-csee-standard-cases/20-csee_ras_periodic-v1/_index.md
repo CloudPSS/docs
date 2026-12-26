@@ -18,7 +18,7 @@ tags:
 
 ## 使用方法说明
 **动态功角稳定**标准模型的适用范围：
-   + 建议步长范围：1–50 μs  
+   + 建议步长范围：1–50μs  
    + 设置的故障时间建议在 2s 之后  
 
 ## 算例介绍
@@ -44,12 +44,12 @@ CloudPSS 上该算例的系统拓扑如下。
 
 | 类型  | 数目 |   | 备注 |
 |:----: |:----:|:---:|:----:|
-| 交流线路 | 26 条 | 500 kV | 交流输电网架 17 条 |
-| ^ | ^ | 220 kV  | 新能源送出线路 9 条 |
-| 两绕组变压器 | 25 台 | 20/525 kV | 常规机组升压变 7 台 |
-| ^ | ^ | 0.4/38.5 kV | 光伏箱变 5 台 |
+| 交流线路 | 26 条 | 500kV | 交流输电网架 17 条 |
+| ^ | ^ | 220kV  | 新能源送出线路 9 条 |
+| 两绕组变压器 | 25 台 | 20/525kV | 常规机组升压变 7 台 |
+| ^ | ^ | 0.4/38.5kV | 光伏箱变 5 台 |
 | ^ | ^ | 0.69/38.5kV | 风机箱变 4 台 |
-| ^ | ^ | 38.5/230 kV | 新能源场站升压变 9 台 |
+| ^ | ^ | 38.5/230kV | 新能源场站升压变 9 台 |
 | 三绕组变压器 | 13 台 | 电压/kV | 525/230/37 |
 | 直流线路 | 1 回 | 额定电压/kV | ±500 |
 | ^ | ^ | 额定功率/MW  | 800 |
@@ -85,14 +85,14 @@ CloudPSS 上该算例的系统拓扑如下。
 
 **新能源与直流模型说明**
 
-系统中共有 4 组风机机组（其中 2 组为直驱风机风场，剩余 2 组为双馈风机风场），5 组光伏机组，1 回直流。 算例中的直驱风机风场采用 [直驱风机01型-标准封装模型](../../20-wind-power-system/30-wtg_pmsg_f/10-wtg_pmsg_01-avm-stdm-v2/index.md)，双馈风机风场采用 [双馈风机01型-标准封装模型](../../20-wind-power-system/40-wtg_dfig_f/10-wtg_dfig_01-avm-stdm-v1/index.md)，光伏机组采用 [光伏发电01型-标准封装模型](../../30-photovoltaic-power-system/30-pvs_f/10-pvs_01-avm-stdm-v1/index.md)，每一回直流由 2 个 [LCC直流（单极）](../../../../../documents/software/20-emtlab/110-component-library/30-dc-modules/10-dc-electrical-modules/20-DCLine_sp/index.md) 模型构成。
+系统中共有 4 组风机机组（其中 2 组为直驱风机风场，剩余 2 组为双馈风机风场），5 组光伏机组，1 回直流。算例中的直驱风机风场采用 [直驱风机 01 型-标准封装模型](../../20-wind-power-system/30-wtg_pmsg_f/10-wtg_pmsg_01-avm-stdm-v2/index.md)，双馈风机风场采用 [双馈风机 01 型-标准封装模型](../../20-wind-power-system/40-wtg_dfig_f/10-wtg_dfig_01-avm-stdm-v1/index.md)，光伏机组采用 [光伏发电 01 型-标准封装模型](../../30-photovoltaic-power-system/30-pvs_f/10-pvs_01-avm-stdm-v1/index.md)，每一回直流由 2 个 [LCC 直流（单极）](../../../../../documents/software/20-emtlab/110-component-library/30-dc-modules/10-dc-electrical-modules/20-DCLine_sp/index.md) 模型构成。
 
 
 
 ## 算例仿真测试
 
 
-当线路B11 (525kV) - B01 (525kV)发生三永故障触发N-1时，区域功角失稳。
+当线路 B11 (525kV) - B01 (525kV) 发生三永故障触发 N-1 时，区域功角失稳。
 
 ![系统相对功角_CloudPSS](./cloudpss_csee_ras_periodic.png "系统相对功角_CloudPSS")
 
@@ -108,7 +108,7 @@ CloudPSS 上该算例的系统拓扑如下。
 点击打开算例地址：[**CSEE-RAS**](http://cloudpss-calculate.local.ddns.cloudpss.net/model/open-cloudpss/CSEE-RAS-std-v1b1)
 
 
-[^CSEE-RAS]:徐式蕴,李宗翰,赵兵,等.新型电力系统标准算例(一)：功角稳定CSEE-RAS[J].中国电机工程学报,2024,44(15):5973-5985.DOI:10.13334/j.0258-8013.pcsee.230534.
+[^CSEE-RAS]:徐式蕴，李宗翰，赵兵，等.新型电力系统标准算例（一）：功角稳定 CSEE-RAS[J].中国电机工程学报，2024,44(15):5973-5985.DOI:10.13334/j.0258-8013.pcsee.230534.
 
 原算例下载链接：https://github.com/lbl-hub/CSEE
 参考文献下载：[点击下载](../10-csee_ras_aperiodic-v1/_新型电力系统标准算例(一)：功角稳定CSEE-RAS.pdf)

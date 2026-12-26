@@ -28,14 +28,14 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 布局 | `layout` |  | 选择控件布局 | 选择 | 垂直或者水平布局，默认为垂直 |
 | 安静 | `quiet` |  | 选择是否安静 | 选择 | 选择**是**或者**否**，默认为**否**状态 |
 
 ### 标签样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 文字字体 | `style/font-family` |  | 选择文字字体 | 选择 | 标签文字字体样式，字体类型包括：默认、宋体、黑体、楷体、微软雅黑、Georgia、Palatino Linotype、Times New Roman、Arial、Arial Black、Verdana、Courier New、Trebuchet MS |
 | 文字字号 | `style/--spectrum-global-dimension-font-size-100` |  | 输入文字字号 | 常量 | 输入文字字号 |
@@ -44,7 +44,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 输入框及其内容样式
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 文字字体 | `style/--spectrum-alias-body-text-font-family` |  | 选择文字字体 | 选择 | 输入框内容文字字体样式，字体类型包括：默认、宋体、黑体、楷体、微软雅黑、Georgia、Palatino Linotype、Times New Roman、Arial、Arial Black、Verdana、Courier New、Trebuchet MS |
 | 文字字号 | `style/--spectrum-textfield-m-text-size` |  | 输入文字字号 | 常量 | 输入文字字号 |
@@ -54,7 +54,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 内容
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 标签 | `label` |  | 输入内容标签 | 常量 | 输入框控件文字标签 |
 | 输入格式 | `type` |  | 选择输入格式 | 选择 | 输入格式：字符串、实数、整数 |
@@ -66,7 +66,7 @@ import CommonStyle from '../../60-grid/_common-style.md'
 
 ### 事件
 
-| 参数名 | 键值 (key) | 单位 | 备注 | 类型 | 描述 |
+| 参数名 | 键值（key） | 单位 | 备注 | 类型 | 描述 |
 | :--- | :--- | :--- | :--: | :--- | :--- |
 | 输入 | `@input` |  | 输入时触发事件 | 函数 | 采用输入方式触发，只要控件内容发生变化，控件的值就会实时更新 |
 | 更改 | `@change` |  | 输入结束时触发事件 | 函数 | 采用更新方式触发，失去焦点后控件的值才会更新 |
@@ -83,9 +83,9 @@ AppStudio 为输入框控件配置了向导功能，选中输入框控件，在�
 | 属性配置 | 类型 | 功能描述 |
 | :--- | :--- | :--- |
 | 绑定资源 | 选择 | 选择资源标签页内添加的模型资源 |
-| 绑定信号 | 选择 | 绑定方向为`输入`时，选择模型资源中输入通道；绑定方向为`输出`时，选择模型资源中输出通道 |
+| 绑定信号 | 选择 | 绑定方向为 `输入` 时，选择模型资源中输入通道；绑定方向为 `输出` 时，选择模型资源中输出通道 |
 | 绑定方向 | 选择 | `输入`：作为实时仿真的模拟量输入控件；`输出`：作为实时仿真的模拟量输出控件，此时输入框为只读 |
-| 触发事件 | 选择 | 仅当绑定方向为`输入`时可选。`输入`：用户输入过程中触发；`更改`：输入结束，失去控件焦点时触发 |
+| 触发事件 | 选择 | 仅当绑定方向为 `输入` 时可选。`输入`：用户输入过程中触发；`更改`：输入结束，失去控件焦点时触发 |
 
 
 ## 案例介绍
@@ -143,7 +143,7 @@ import TabItem from '@theme/TabItem';
 
 ![示例函数详情](example-function-details.png "示例函数详情")
 
-![更改输入框A属性](change-input-box-a-attributes.png "更改输入框A属性")
+![更改输入框 A 属性](change-input-box-a-attributes.png "更改输入框A属性")
 
 ![事件属性详情对比](event-attribute-details-comparison.png "事件属性详情对比")
 
@@ -161,7 +161,7 @@ import TabItem from '@theme/TabItem';
 
 {/* 输入框控件提供**向导**功能，会将向导中设置的方案按照特定的表达式**自动写入**输入控件的属性输入框中，帮助用户快速将实时仿真模型的虚拟输入输出端口值与输入框的值进行绑定。 */}
 
-1. 在资源标签页内添加需要进行实时仿真的 SimStudio 模型资源，具体的模型资源添加方法参见[资源标签页](../../../40-workbench/20-function-zone/20-asset-tab/index.md)。
+1. 在资源标签页内添加需要进行实时仿真的 SimStudio 模型资源，具体的模型资源添加方法参见 [资源标签页](../../../40-workbench/20-function-zone/20-asset-tab/index.md)。
 
 2. 可通过向导功能进行**实时仿真输入输出**的属性配置
    
@@ -192,7 +192,7 @@ import TabItem from '@theme/TabItem';
 
 {/* ![将输出信号的向导配置通过表达式写入输入框控件的属性输入框](./param-list1.png) */}
 
-具体的操作流程参见[实时仿真案例](../../../70-case-study/50-emt-rt-apps/index.md)。
+具体的操作流程参见 [实时仿真案例](../../../70-case-study/50-emt-rt-apps/index.md)。
 
   {/* ![向导界面 =x600](./guide.png) */}
 

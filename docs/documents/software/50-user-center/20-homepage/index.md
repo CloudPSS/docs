@@ -28,7 +28,7 @@ tags:
 
 + **IESLab 2 规划优化**
 
-+ **源网荷储协同(DSLab)**
++ **源网荷储协同（DSLab）**
 
 + **CloudPSS Docs**
 

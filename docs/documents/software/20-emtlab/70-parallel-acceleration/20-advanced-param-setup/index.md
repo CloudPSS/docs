@@ -21,7 +21,7 @@ EMTLab 提供的并行计算高级参数设置功能。
 
 ### 计算选项与适用范围
 
-针对用户不同仿真场景的使用需求，EMTLab 提供了**常规**、 **分网并行**、 **CPU Turbo** 与 **CPU Super Turbo** 等 4 种计算选项。对于新能源单机模型、三机九节点算例等**小规模算例**，推荐选择常规计算选项进行仿真；对于**含长传输线的大规模系统**（如省级电网模型），推荐选择分网并行、 CPU Turbo 与 CPU Super Turbo 等三种采用计算选项进行仿真加速；对于**不具备分网条件的大规模系统**（如仅包含较短集电线的新能源场站模型），推荐选择 [CPU Turbo](#CPU Turbo计算选项配置) 或 [CPU Super Turbo](#CPU Super Turbo计算选项配置) 等 2 种计算选项进行仿真加速。
+针对用户不同仿真场景的使用需求，EMTLab 提供了**常规**、**分网并行**、**CPU Turbo** 与 **CPU Super Turbo** 等 4 种计算选项。对于新能源单机模型、三机九节点算例等**小规模算例**，推荐选择常规计算选项进行仿真；对于**含长传输线的大规模系统**（如省级电网模型），推荐选择分网并行、CPU Turbo 与 CPU Super Turbo 等三种采用计算选项进行仿真加速；对于**不具备分网条件的大规模系统**（如仅包含较短集电线的新能源场站模型），推荐选择 [CPU Turbo](#cpu-turbo-计算选项配置) 或 [CPU Super Turbo](#cpu-super-turbo-计算选项配置) 等 2 种计算选项进行仿真加速。
 
 
 <table>
@@ -134,7 +134,7 @@ EMTLab 提供的并行计算高级参数设置功能。
 
 <span id="jump2"> </span>
 
-### CPU Turbo计算选项配置
+### CPU Turbo 计算选项配置
 
 <Tabs>
 <TabItem value="para-cpu1" label="基本设置">
@@ -147,7 +147,7 @@ EMTLab 提供的并行计算高级参数设置功能。
 
     ![电磁暂态仿真基本设置 =x350](./20-basic-setting.png)
 
-- 在**高级设置**中选择**CPU Turbo**计算选项。
+- 在**高级设置**中选择 **CPU Turbo** 计算选项。
 
     ![计算选项配置](./40-Calculation-Options-Configuration.png)
 
@@ -190,7 +190,7 @@ EMTLab 提供的并行计算高级参数设置功能。
 
 <span id="jump3"> </span>
 
-### CPU Super Turbo计算选项配置
+### CPU Super Turbo 计算选项配置
 
 <Tabs>
 <TabItem value="para-super1" label="基本设置">
@@ -203,7 +203,7 @@ EMTLab 提供的并行计算高级参数设置功能。
 
     ![电磁暂态仿真基本设置 =x350](./20-basic-setting.png)
 
-- 在**高级设置**中选择**CPU Super Turbo**计算选项。
+- 在**高级设置**中选择 **CPU Super Turbo** 计算选项。
 
     ![计算选项配置](./40-Calculation-Options-Configuration.png)
 
@@ -250,8 +250,8 @@ EMTLab 提供的并行计算高级参数设置功能。
 
 | 参数名 | 含义 | 说明 |
 | :--- | :--- | :--- | 
-| 核心数 | 仿真使用的 CPU 核心数 | 计算选项选择**分网并行**、 **CPU Turbo** 或 **CPU Super Turbo** 时可设置，代表 CPU 核心数，默认值为 1。 |
-| 电气核心数 | 计算电气系统时使用的 CPU 核心数 | **控制系统与电气系统并行**开关开启时可设置，设置计算电气系统的 CPU 核心数, 如果**电气核心数** = **核心数**，代表控制系统与电气系统串行。 |
+| 核心数 | 仿真使用的 CPU 核心数 | 计算选项选择**分网并行**、**CPU Turbo** 或 **CPU Super Turbo** 时可设置，代表 CPU 核心数，默认值为 1。 |
+| 电气核心数 | 计算电气系统时使用的 CPU 核心数 | **控制系统与电气系统并行**开关开启时可设置，设置计算电气系统的 CPU 核心数，如果**电气核心数** = **核心数**，代表控制系统与电气系统串行。 |
 | 控制系统与电气系统并行 | 并行开关 | 电磁暂态仿真中控制系统与电气系统并行计算。 |
 | 配置负载均衡策略 | 负载均衡策略配置开关 | 如果不开启，采用自动负载均衡策略；如果开启，可在负载均衡策略表进行配置。 |
 | 是否输出分块信息 | 输出分块信息开关 | 在仿真过程中输出分块信息 |
@@ -274,7 +274,7 @@ EMTLab 提供的并行计算高级参数设置功能。
 
 1. **自动写入负载均衡信息**
   
-   1. 在**运行标签页**新建**交直流电网拓扑分析**计算方案，并在**基本设置**中选择需要进行拓扑分析的**电磁暂态仿真**计算方案。详见[交直流电网拓扑分析](../../90-topology-analysis/index.md)帮助文档。
+   1. 在**运行标签页**新建**交直流电网拓扑分析**计算方案，并在**基本设置**中选择需要进行拓扑分析的**电磁暂态仿真**计算方案。详见 [交直流电网拓扑分析](../../90-topology-analysis/index.md) 帮助文档。
 
         ![新建交直流电网拓扑分析方案](./70-Creating-new-topology-analysis-configurations.png)
 
@@ -301,11 +301,11 @@ CloudPSS EMTLAB 支持在仿真过程中输出分块信息以及将分区结果�
 
     ![启用输出分块信息](./150-Enable-output-of-segmented-information.png)
 
-- 开启**是否输出分块信息**选项后可以输出**电气节点统计**、**控制节点统计**以及**CPU分区表**等信息。
+- 开启**是否输出分块信息**选项后可以输出**电气节点统计**、**控制节点统计**以及 **CPU 分区表**等信息。
 
     ![仿真结果-输出分块信息](./170-sim-result-enable-output.png)
 
-- 关闭**是否输出分块信息**选项后将不会输出**控制节点统计**以及**CPU分区表**等信息。
+- 关闭**是否输出分块信息**选项后将不会输出**控制节点统计**以及 **CPU 分区表**等信息。
 
     ![仿真结果-不输出分块信息](./160-sim-result-disable-output.png)
 
@@ -313,9 +313,9 @@ CloudPSS EMTLAB 支持在仿真过程中输出分块信息以及将分区结果�
 
     ![显示分网结果](./180-Display-network-segmentation-results.png)
  
-    ![IEEE-39节点系统（分网前）](./190-Topology-before-network-segmentation.png)
+    ![IEEE-39 节点系统（分网前）](./190-Topology-before-network-segmentation.png)
  
-    ![IEEE-39节点系统（分网后）](./200-Topology-after-network-segmentation.png)
+    ![IEEE-39 节点系统（分网后）](./200-Topology-after-network-segmentation.png)
 
 </TabItem>
 </Tabs>
@@ -329,7 +329,7 @@ CloudPSS EMTLAB 支持在仿真过程中输出分块信息以及将分区结果�
   
    1. 在 **CloudPSS SimStudio** 个人中心打开 **IEEE-39 节点标准测试系统算例**。
 
-        ![IEEE-39节点标准测试系统算例](210-IEEE-39.png)
+        ![IEEE-39 节点标准测试系统算例](210-IEEE-39.png)
 
    1. 选择**运行标签页**新建电磁暂态仿真方案进行参数配置。
 
@@ -339,7 +339,7 @@ CloudPSS EMTLAB 支持在仿真过程中输出分块信息以及将分区结果�
 
    1. 点击**运行设置**中**计算资源配置**选项，根据仿真效率需求选择需要使用的 CPU 核数。
 
-        ![配置需要使用的CPU核数](./50-Queue-and-logical-core-setup.png)
+        ![配置需要使用的 CPU 核数](./50-Queue-and-logical-core-setup.png)
 
    1. 在**高级设置**中选择**分网并行**，并填写使用的核心数，**核心数需要小于等于计算资源中配置的值**。
 
@@ -368,12 +368,12 @@ CloudPSS EMTLAB 支持在仿真过程中输出分块信息以及将分区结果�
 3. **效率对比**
 
 
-   1. 对于 **IEEE39 节点标准测试算例**，由于**CPU单核性能已经足够**，因此采用并行仿真的**加速比**仅为 **1.5** 左右。
+   1. 对于 **IEEE39 节点标准测试算例**，由于 **CPU 单核性能已经足够**，因此采用并行仿真的**加速比**仅为 **1.5** 左右。
 
 
-        ![采用常规计算方案-IEEE39节点算例](./230-Simulation-results-of-general-scheme.png)
+        ![采用常规计算方案-IEEE39 节点算例](./230-Simulation-results-of-general-scheme.png)
 
-        ![采用分网并行-IEEE39节点算例](./240-Simulation-results-of-network-segmentation-scheme.png)
+        ![采用分网并行-IEEE39 节点算例](./240-Simulation-results-of-network-segmentation-scheme.png)
 
 
    1. 对于包含十一万电气与控制节点的**大规模交直流电网算例**，分网后 1s 仿真的物理过程从 **884s** 提升到了 **30s** 左右，**加速比**约为 **29**。
@@ -391,7 +391,7 @@ CloudPSS EMTLAB 支持在仿真过程中输出分块信息以及将分区结果�
   
    1. 在 **CloudPSS SimStudio** 个人中心打开 **IEEE-39 节点标准测试系统算例**。
 
-        ![IEEE-39节点标准测试系统算例](./210-IEEE-39.png)
+        ![IEEE-39 节点标准测试系统算例](./210-IEEE-39.png)
 
    1. 在**运行标签页**新建电磁暂态仿真方案进行参数配置。
 
@@ -401,11 +401,11 @@ CloudPSS EMTLAB 支持在仿真过程中输出分块信息以及将分区结果�
 
    1. 点击**运行设置**中**计算资源配置**选项，根据仿真效率需求选择需要使用的 CPU 核数。
 
-        ![配置需要使用的CPU核数](./50-Queue-and-logical-core-setup.png)
+        ![配置需要使用的 CPU 核数](./50-Queue-and-logical-core-setup.png)
 
-   1. 在**高级设置**中选择 **CPU Turbo** 或**CPU Super Turbo**，并填写使用的核心数，**核心数需要小于等于计算资源中配置的值**。
+   1. 在**高级设置**中选择 **CPU Turbo** 或 **CPU Super Turbo**，并填写使用的核心数，**核心数需要小于等于计算资源中配置的值**。
 
-        ![CPU Turbo配置](./60-Core-Configuration.png)
+        ![CPU Turbo 配置](./60-Core-Configuration.png)
 
 1. **拓扑分析**
 
@@ -429,11 +429,11 @@ CloudPSS EMTLAB 支持在仿真过程中输出分块信息以及将分区结果�
 
 2. **效率对比**
 
-   1. 对于 **IEEE39 节点标准测试算例**，由于**CPU单核性能已经足够**，因此采用并行仿真的**加速比**仅为 **1.5** 左右。
+   1. 对于 **IEEE39 节点标准测试算例**，由于 **CPU 单核性能已经足够**，因此采用并行仿真的**加速比**仅为 **1.5** 左右。
 
-        ![采用常规计算方案-IEEE39节点算例](./230-Simulation-results-of-general-scheme.png)
+        ![采用常规计算方案-IEEE39 节点算例](./230-Simulation-results-of-general-scheme.png)
 
-        ![CPU Turbo-IEEE39节点算例](./250-Simulation-results-of-CPU-Turbo.png)
+        ![CPU Turbo-IEEE39 节点算例](./250-Simulation-results-of-CPU-Turbo.png)
 
    2. 对于包含十一万电气与控制节点的**大规模交直流电网算例**，采用 CPU Turbo 加速后 1s 仿真的物理过程从 **884s** 提升到了 **22s** 左右，**加速比**约为 **40**。
 
@@ -458,8 +458,8 @@ CloudPSS EMTLAB 支持在仿真过程中输出分块信息以及将分区结果�
 如何选取合适逻辑核心数量？
 :   对于新能源单机模型、三机九节点算例等小规模算例，选用单核进行仿真即可；对于新能源场站模型，一般选取 4 核、8 核即可；对于大规模省级电网，需要综合考虑设备的核数以及同时使用的人数，对于 32 核的仿真设备，一般选择 16 核即可达到较高效率。
 
-电磁暂态仿真报错: `Error: +/- Seq. Travel Time is less than the integration time step. Decrease the time step or use Lumped π-Model instead.`
-:  由于传输线解耦需要电气信号在传输线中的传播延时 $τ$ 大于一个仿真步长 $ΔT$ ，若传输线较短，需要减小仿真步长。
+电磁暂态仿真报错：`Error: +/- Seq. Travel Time is less than the integration time step. Decrease the time step or use Lumped π-Model instead.`
+:  由于传输线解耦需要电气信号在传输线中的传播延时 $τ$ 大于一个仿真步长 $ΔT$，若传输线较短，需要减小仿真步长。
 
 交直流电网拓扑分析方案报错：`选择一个电磁暂态仿真方案="args":"@debug":"","@priority":0,"@queue":1,"@tres":"cpu=1.`
 

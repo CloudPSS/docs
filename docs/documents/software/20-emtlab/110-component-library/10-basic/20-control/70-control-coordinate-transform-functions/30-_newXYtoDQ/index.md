@@ -41,7 +41,7 @@ $\begin{bmatrix}U_\alpha\\U_\beta\end{bmatrix}=\begin{bmatrix}\mathrm{cos}\theta
 
 ![坐标位置](./XYtoDQ2.png)
 
-当选择 **d 轴滞后 a 相 90度**时，其相对位置为图所示。计算公式为：
+当选择 **d 轴滞后 a 相 90 度**时，其相对位置为图所示。计算公式为：
 + **αβ到 dq 变换**
 <center>
 $\begin{bmatrix}U_\mathrm{d}\\U_\mathrm{q}\end{bmatrix}=\begin{bmatrix}\mathrm{sin}\theta&-\mathrm{cos}\theta\\\mathrm{cos}\theta&\mathrm{sin}\theta\end{bmatrix}\begin{bmatrix}U_\alpha\\U_\beta\end{bmatrix}$
