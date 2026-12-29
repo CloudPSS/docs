@@ -281,7 +281,7 @@ codex mcp login cloudpss-mcp
 
 </TabItem>
 
-<TabItem value="case7" label="不支持 OpenAuth 接入">
+<TabItem value="case7" label="非 OpenAuth 接入 MCP 服务器">
 
 **CloudPSS MCP** 服务支持通过身份认证流程完成登录授权。如果当前智能体不支持该认证流程，可使用 [SDK Token](../../software/50-user-center/40-general-account-settings/30-sdk-token-managemment/index.md) 方式进行认证。
 
